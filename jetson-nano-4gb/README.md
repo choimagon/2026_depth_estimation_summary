@@ -8,19 +8,45 @@
 |---|---:|---:|
 | FlexDepth-Nano | 9.07 | 110.3 |
 | FD-Depth-NYU | 7.00 | 142.8 |
+| DepthART-S-mobilenet | 6.86 | 145.7 |
 | FlexDepth-Small | 6.76 | 147.9 |
 | FD-Depth-KITTI | 4.71 | 212.5 |
-| ZipDepth | 3.09 | 323.7 |
-| DepthART-S-mobilenet | 2.94 | 339.9 |
+| ZipDepth | 3.13 | 319.1 |
 | Delta | 2.52 | 396.8 |
-| LPCVC-Sailor-Moon | 1.77 | 564.6 |
-| DepthART-S-relative | 1.75 | 572.9 |
+| LPCVC-Sailor-Moon | 2.08 | 481.7 |
+| DepthART-S-relative | 1.73 | 577.2 |
 | Depth Anything V2 Small | 1.49 | 669.9 |
 | Depth Anything V2 Small Hypersim | 1.48 | 675.3 |
 | Metric3D v2 Small | 0.53 | 1,877.1 |
 | DepthART-S-outdoor | 0.39 | 2,592.2 |
 | Omnidata v2 | 0.37 | 2,712.4 |
 | DepthART-S-indoor | 0.22 | 4,573.7 |
+| Distill-Any-Depth-Small | 0.21 | 4,713.7 |
+
+## 전체 기법 공통 35장 평균
+
+모든 기법이 처리한 데이터셋은 NYUv2, iBims-1, HAMMER, KITTI, DDAD, DIODE, TUM-fr3-walking_xyz다. 아래 표는 각 기법의 같은 35장만 다시 집계해, 40장 측정을 마치지 못한 기법까지 비교한다.
+
+| 기법·체크포인트 | 평균 FPS | 평균 ms/장 |
+|---|---:|---:|
+| FlexDepth-Nano | 10.09 | 99.1 |
+| FlexDepth-Small | 7.30 | 137.0 |
+| DepthART-S-mobilenet | 7.23 | 138.3 |
+| FD-Depth-NYU | 7.00 | 142.8 |
+| FD-Depth-KITTI | 4.70 | 212.5 |
+| ZipDepth | 3.09 | 323.9 |
+| Delta | 2.50 | 400.1 |
+| LPCVC-Sailor-Moon | 2.08 | 481.0 |
+| DepthART-S-relative | 1.73 | 578.3 |
+| Depth Anything V2 Small | 1.59 | 628.2 |
+| Depth Anything V2 Small Hypersim | 1.56 | 642.8 |
+| Metric3D v2 Small | 0.53 | 1,891.5 |
+| DepthART-S-outdoor | 0.37 | 2,706.0 |
+| Omnidata v2 | 0.37 | 2,721.3 |
+| Distill-Any-Depth-Small | 0.21 | 4,833.6 |
+| DepthART-S-indoor | 0.20 | 4,896.2 |
+| UniK3D-S | 0.09 | 11,202.6 |
+| Depth-Pro-2-S | 0.06 | 17,689.7 |
 
 ## 입력 이미지 크기별 FPS
 
@@ -30,10 +56,10 @@
 |---|---:|---:|---:|---:|---:|---:|---:|
 | FlexDepth-Nano | 14.03 | 14.80 | 13.91 | 11.55 | 9.90 | 6.87 | 2.19 |
 | FD-Depth-NYU | 7.07 | 7.04 | 7.00 | 6.98 | 6.98 | 7.01 | 6.99 |
+| DepthART-S-mobilenet | 8.70 | 8.30 | 8.09 | 7.68 | 7.10 | 5.77 | 0.74 |
 | FlexDepth-Small | 9.13 | 9.28 | 8.92 | 7.84 | 6.98 | 5.35 | 1.93 |
 | FD-Depth-KITTI | 4.75 | 4.72 | 4.71 | 4.71 | 4.71 | 4.71 | 4.71 |
 | ZipDepth | 4.25 | 3.36 | 4.20 | 3.32 | 3.25 | 3.16 | 2.72 |
-| DepthART-S-mobilenet | 8.70 | 8.30 | 8.09 | 7.68 | 7.10 | 5.77 | 0.74 |
 | Delta | 2.94 | 2.92 | 2.92 | 2.90 | 2.84 | 2.73 | 2.26 |
 | LPCVC-Sailor-Moon | 2.08 | 2.08 | 2.10 | 2.07 | 2.07 | 2.06 | 2.05 |
 | DepthART-S-relative | 1.99 | 1.93 | 1.91 | 1.91 | 1.76 | 1.79 | 0.50 |
@@ -43,7 +69,9 @@
 | DepthART-S-outdoor | 0.69 | 0.44 | 0.68 | 0.44 | 0.43 | 0.42 | 0.24 |
 | Omnidata v2 | 0.37 | 0.37 | 0.37 | 0.38 | 0.38 | 0.38 | 0.38 |
 | DepthART-S-indoor | 0.57 | 0.34 | 0.57 | 0.34 | 0.34 | 0.33 | 0.15 |
-| UniK3D-S | — | — | 0.12 | — | — | — | — |
+| Distill-Any-Depth-Small | 0.54 | 0.32 | 0.53 | 0.30 | 0.25 | 0.24 | 0.07 |
+| UniK3D-S | 0.12 | 0.12 | 0.12 | 0.12 | 0.11 | 0.07 | — |
+| Depth-Pro-2-S | 2.35 | 0.66 | 0.44 | 0.21 | 0.11 | 0.01 | — |
 
 <details>
 <summary>이미지 크기별 평균 처리 시간(ms/장)</summary>
@@ -52,10 +80,10 @@
 |---|---:|---:|---:|---:|---:|---:|---:|
 | FlexDepth-Nano | 71.3 | 67.6 | 71.9 | 86.6 | 101.0 | 145.5 | 455.9 |
 | FD-Depth-NYU | 141.4 | 142.1 | 142.8 | 143.3 | 143.3 | 142.6 | 143.1 |
+| DepthART-S-mobilenet | 114.9 | 120.5 | 123.6 | 130.2 | 140.9 | 173.3 | 1,352.8 |
 | FlexDepth-Small | 109.5 | 107.7 | 112.1 | 127.5 | 143.2 | 187.1 | 516.9 |
 | FD-Depth-KITTI | 210.7 | 211.7 | 212.2 | 212.4 | 212.4 | 212.2 | 212.5 |
 | ZipDepth | 235.1 | 297.3 | 237.9 | 301.5 | 307.3 | 316.2 | 367.5 |
-| DepthART-S-mobilenet | 114.9 | 120.5 | 123.6 | 130.2 | 140.9 | 173.3 | 1,352.8 |
 | Delta | 340.5 | 342.7 | 343.0 | 344.6 | 352.6 | 365.9 | 442.1 |
 | LPCVC-Sailor-Moon | 480.4 | 481.5 | 476.6 | 482.3 | 483.3 | 486.1 | 487.4 |
 | DepthART-S-relative | 502.8 | 517.1 | 522.3 | 523.3 | 569.0 | 557.6 | 1,980.8 |
@@ -65,7 +93,9 @@
 | DepthART-S-outdoor | 1,454.4 | 2,286.7 | 1,464.9 | 2,297.4 | 2,315.8 | 2,357.4 | 4,176.5 |
 | Omnidata v2 | 2,685.2 | 2,692.3 | 2,690.1 | 2,651.7 | 2,646.0 | 2,649.4 | 2,651.2 |
 | DepthART-S-indoor | 1,766.8 | 2,931.4 | 1,763.4 | 2,952.4 | 2,957.8 | 3,005.4 | 6,487.7 |
-| UniK3D-S | — | — | 8,118.0 | — | — | — | — |
+| Distill-Any-Depth-Small | 1,861.1 | 3,159.0 | 1,886.0 | 3,343.5 | 4,014.0 | 4,118.0 | 13,608.0 |
+| UniK3D-S | 8,039.0 | 8,290.8 | 8,118.0 | 8,300.8 | 9,105.1 | 13,922.3 | — |
+| Depth-Pro-2-S | 424.9 | 1,511.2 | 2,259.0 | 4,819.0 | 9,473.7 | 67,646.6 | — |
 
 </details>
 
@@ -89,8 +119,13 @@ FlexDepth-Nano와 Small은 640×192, FD-Depth-NYU는 320×256, FD-Depth-KITTI는
 ZipDepth는 짧은 변 384 기준으로 종횡비를 유지하고 32픽셀 단위로 조정한다. Distill-Any-Depth는 짧은 변 518 기준으로 14픽셀 단위로 조정한다. DepthART 실내·실외 모델은 입력 종횡비와 카메라 내부표정을 유지해 각각 640×480, 448×448을 하한으로 조정한다.
 FlexDepth, Delta, DepthART-S-mobilenet은 원본 가중치로 변환한 TorchScript를 Nano에서 실행했다. DepthART의 TinyViM 모델은 저자 코드가 제공하는 PyTorch selective scan 경로를 사용했다.
 DepthART 실내·실외 모델은 PyTorch 1.10에서 쿼리를 128개씩 나눠 어텐션을 계산했다. Distill-Any-Depth도 전체 어텐션 행렬을 한 번에 계산하면 KITTI에서 시스템 메모리 부족으로 종료되어 같은 방식으로 나눠 측정했다.
+Depth Pro 2-S와 UniK3D-S는 Nano의 PyTorch 1.10에서 실행할 수 있도록 해상도별 TorchScript로 변환했다. Depth Pro 2-S는 원본 크기와 초점거리 추정 헤드를 유지했고, UniK3D-S는 해상도 레벨 9와 자체 카메라 추정을 사용했다. 그래프 로딩과 최초 예열은 시간에서 제외했다. 640×480 대조 장면에서 변환한 6개 모델의 출력과 원 구현의 CPU FP32 출력을 격자 표본으로 비교했다. 평균 절대 오차를 원 출력 절댓값의 평균으로 나눈 값은 모두 0.001% 미만이었다.
+Depth-Pro-2-S의 HAMMER, DDAD, 1920x1080 조건은 보드 메모리 한도에서 실행하기 위해 cuDNN을 끄고 같은 FP32 가중치로 측정했다.
+UniK3D-S의 KITTI, HAMMER, DDAD, 1920x1080 조건은 보드 메모리 한도에서 실행하기 위해 cuDNN을 끄고 같은 FP32 가중치로 측정했다.
+Depth-Pro-2-S의 HAMMER, DDAD, 1920x1080 조건은 해제된 GPU 메모리를 즉시 반환하도록 PyTorch CUDA 메모리 캐시도 껐다.
 
 - **MG-Mono** · 평가 프로젝트에 공식 체크포인트가 없고 저자 배포 링크가 오류 117을 반환해 미측정했다.
+- **Depth Pro 2-S · UniK3D-S** · 2026년 12월 5일 22시 47분(KST)에 실험을 종료했다. 두 모델은 7개 데이터셋의 35장과 320×240부터 1920×1080까지 6개 해상도에서 5장씩 측정을 마쳤다. ETH3D 원본과 3840×2160은 완료값이 없어 평균에서 제외했다.
 
 ## 12월 4일 측정 상세
 
@@ -121,9 +156,8 @@ MoGe-2 (moge-2-vits-normal)과 UniDepthV2 ViT-S/14의 공식 코드는 Python 3.
 
 기법별 평균, 해상도별 FPS, 프레임별 측정값은 [Jetson Nano 깊이 추정 속도 실측 엑셀](Jetson%20Nano%20%EA%B9%8A%EC%9D%B4%20%EC%B6%94%EC%A0%95%20%EC%86%8D%EB%8F%84%20%EC%8B%A4%EC%B8%A1.xlsx)에 수록했다.
 
-
 ## 실험 원자료
 
 [입력 RGB와 프레임 ID](inputs) · [기존 모델 측정 및 보드 코드](legacy) · [경량 모델 측정과 진단 로그](lightweight/results) · [추론 코드](lightweight) · [기준 출력](reference) · [가중치 파일 해시](checkpoints.sha256)
 
-자료 회수 시각은 2026-12-05 20:50 KST다. 40장 모두를 측정한 15개 설정의 평균을 표시했다. 수집 시점의 부분 실행과 추가 진단도 [실행 기록](lightweight/results)에 담았다.
+2026년 12월 5일 22시 47분(KST)에 측정을 종료했다. 프레임별 원본 JSONL에는 각 조건에서 완료한 5장의 개별 시간이 들어 있다. 첫 데이터셋을 다시 예열해 측정한 모델은 같은 폴더의 `.steady.jsonl` 값을 집계에 사용했다.

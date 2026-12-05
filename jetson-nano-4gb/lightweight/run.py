@@ -14,6 +14,10 @@ cv2.setNumThreads(1)
 torch.set_num_threads(2)
 assert torch.cuda.get_device_capability()==(5,3)
 print(time.strftime('%FT%T'),torch.cuda.get_device_name(),model,flush=True)
+group_arg=os.environ.get('NANO_GROUP')
+large_pro=model=='Depth-Pro-2-S' and group_arg in ('HAMMER','DDAD','ETH3D','1920x1080','3840x2160')
+large_uni=model=='UniK3D-S' and group_arg in ('HAMMER','DDAD','ETH3D','1920x1080','3840x2160')
+if os.environ.get('NANO_DISABLE_CUDNN')=='1' or large_pro or large_uni:torch.backends.cudnn.enabled=False
 infer=make(model)
 gc.collect()
 ctypes.CDLL('libc.so.6').malloc_trim(0)
@@ -35,7 +39,7 @@ def read(row, size):
 
 def measure(row,size):
     rgb,k=read(row,size)
-    if hasattr(infer,"prepare"):infer.prepare(rgb,k)
+    if hasattr(infer,"prepare"):infer.prepare(rgb,k,extra_warmup=not (size and row["role"]=="warmup"))
     torch.cuda.synchronize()
     start=time.perf_counter()
     with torch.inference_mode():
@@ -52,6 +56,8 @@ def measure(row,size):
     assert out.ndim==2 and valid,('invalid depth',out.shape,float(finite.mean()),int(np.isnan(out).sum()))
     if size==(640,480) and row["role"]=="warmup":
         np.save(str(root/"results"/(model+".control.npy")),out[::8,::8])
+    if model in ('Depth-Pro-2-S','UniK3D-S'):
+        print('frame',row['role'],row['id'],round(ms,1),flush=True)
     return ms
 
 groups=[('dataset',ds,rows,None) for ds,rows in manifest.items()]
@@ -74,7 +80,7 @@ for group,name,rows,size in groups:
     try:
         for i in range(3 if group=="dataset" and name=="NYUv2" else 2 if size else 1):measure(rows[0],size)
         values=[measure(row,size) for row in rows[1:]]
-        rec=dict(model=model,group=group,name=name,ids=[r['id'] for r in rows[1:]],ms=values)
+        rec=dict(model=model,group=group,name=name,cudnn=torch.backends.cudnn.enabled,cuda_cache=os.environ.get('PYTORCH_NO_CUDA_MEMORY_CACHING')!='1',ids=[r['id'] for r in rows[1:]],ms=values)
         with target.open('a') as f:f.write(json.dumps(rec)+'\n')
         print(name,round(sum(values)/len(values),1),flush=True)
     except Exception as err:

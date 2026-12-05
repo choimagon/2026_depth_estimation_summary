@@ -4,9 +4,11 @@
     "FlexDepth-Nano와 Small은 640×192, FD-Depth-NYU는 320×256, FD-Depth-KITTI는 640×192, Delta는 384×384, DepthART-S-relative와 MobileNet은 448×448 네트워크 입력을 사용했다. Sailor Moon은 RGB를 640×480으로 맞춘 뒤 모델 내부에서 434×322로 조정한다.",
     "ZipDepth는 짧은 변 384 기준으로 종횡비를 유지하고 32픽셀 단위로 조정한다. Distill-Any-Depth는 짧은 변 518 기준으로 14픽셀 단위로 조정한다. DepthART 실내·실외 모델은 입력 종횡비와 카메라 내부표정을 유지해 각각 640×480, 448×448을 하한으로 조정한다.",
     "FlexDepth, Delta, DepthART-S-mobilenet은 원본 가중치로 변환한 TorchScript를 Nano에서 실행했다. DepthART의 TinyViM 모델은 저자 코드가 제공하는 PyTorch selective scan 경로를 사용했다.",
-    "DepthART 실내·실외 모델은 PyTorch 1.10에서 쿼리를 128개씩 나눠 어텐션을 계산했다. Distill-Any-Depth도 전체 어텐션 행렬을 한 번에 계산하면 KITTI에서 시스템 메모리 부족으로 종료되어 같은 방식으로 나눠 측정했다."
+    "DepthART 실내·실외 모델은 PyTorch 1.10에서 쿼리를 128개씩 나눠 어텐션을 계산했다. Distill-Any-Depth도 전체 어텐션 행렬을 한 번에 계산하면 KITTI에서 시스템 메모리 부족으로 종료되어 같은 방식으로 나눠 측정했다.",
+    "Depth Pro 2-S와 UniK3D-S는 Nano의 PyTorch 1.10에서 실행할 수 있도록 해상도별 TorchScript로 변환했다. Depth Pro 2-S는 원본 크기와 초점거리 추정 헤드를 유지했고, UniK3D-S는 해상도 레벨 9와 자체 카메라 추정을 사용했다. 그래프 로딩과 최초 예열은 시간에서 제외했다. 640×480 대조 장면에서 변환한 6개 모델의 출력과 원 구현의 CPU FP32 출력을 격자 표본으로 비교했다. 평균 절대 오차를 원 출력 절댓값의 평균으로 나눈 값은 모두 0.001% 미만이었다."
   ],
   "missing": {
-    "MG-Mono": "평가 프로젝트에 공식 체크포인트가 없고 저자 배포 링크가 오류 117을 반환해 미측정했다."
+    "MG-Mono": "평가 프로젝트에 공식 체크포인트가 없고 저자 배포 링크가 오류 117을 반환해 미측정했다.",
+    "Depth Pro 2-S · UniK3D-S": "2026년 12월 5일 22시 47분(KST)에 실험을 종료했다. 두 모델은 7개 데이터셋의 35장과 320×240부터 1920×1080까지 6개 해상도에서 5장씩 측정을 마쳤다. ETH3D 원본과 3840×2160은 완료값이 없어 평균에서 제외했다."
   }
 }

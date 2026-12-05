@@ -4,4 +4,9 @@ cd ~/mcslam-light-1205
 export PYTHONPATH=$HOME/mcslam-jetson-depth/lib
 export LD_LIBRARY_PATH=$HOME/mcslam-jetson-depth/native/usr/lib/aarch64-linux-gnu
 export OPENBLAS_CORETYPE=ARMV8 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=2 MALLOC_ARENA_MAX=1
+if [[ "$1" == "Depth-Pro-2-S" ]]; then
+    case "${NANO_GROUP:-}" in
+        HAMMER|DDAD|ETH3D|1920x1080|3840x2160) export PYTORCH_NO_CUDA_MEMORY_CACHING=1 ;;
+    esac
+fi
 exec flock $HOME/mcslam-jetson-depth/bench.lock python3 -u run.py "$1"

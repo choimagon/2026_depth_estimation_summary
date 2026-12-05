@@ -16,5 +16,7 @@ for p in [Path('weights')/(n+'.pt') for n in sys.argv[1:]]:
                     if p.stem=='Depth-Pro-2-S':s=re.sub(r'torch._upsample_bilinear2d_aa\((\w+), \[480, 640\], False, None\)',r'\1',s)
                 s=re.sub(r'torch.pad\((\w+), (\[[^\]]+\]), "constant", ([-.0-9]+)\)',r'torch.constant_pad_nd(\1, \2, \3)',s)
                 s=re.sub(r'torch.pad\((\w+), (\[[^\]]+\]), "replicate"\)',r'torch.replication_pad2d(\1, \2)',s)
+                if p.stem.startswith('Depth-Pro-2-S') and '/depth_pro_2/network/fov' in n:
+                    s=re.sub(r'(?m)^( +\w+ = )(torch.cat\(.+\))$',r'\1torch.to(\2, 6)',s)
                 data=s.encode()
             out.writestr(n,data)

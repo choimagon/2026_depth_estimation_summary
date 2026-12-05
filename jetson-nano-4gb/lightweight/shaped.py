@@ -1,5 +1,5 @@
 from pathlib import Path
-import os,sys,gc,zipfile,runpy
+import os,sys,gc,zipfile,runpy,ctypes
 import torch
 from torch import nn
 def load_shaped(name):
@@ -7,7 +7,7 @@ def load_shaped(name):
     root=Path.cwd()/'weights'
     loaded=[None,None]
     def call(rgb,k):return loaded[1](torch.from_numpy(rgb).permute(2,0,1).cuda())
-    def prepare(rgb,k):
+    def prepare(rgb,k,extra_warmup=True):
         h,w=rgb.shape[:2]
         shape='%dx%d'%(w,h)
         if shape==loaded[0]:return
@@ -30,8 +30,11 @@ def load_shaped(name):
             src.unlink()
         net=torch.jit.load(str(model_file),map_location='cuda:0').eval()
         loaded[:]=[shape,net]
+        gc.collect()
+        ctypes.CDLL('libc.so.6').malloc_trim(0)
         with torch.inference_mode():
-            for _ in range(2):call(rgb,k)
+            if extra_warmup:
+                for _ in range(2):call(rgb,k)
         torch.cuda.synchronize()
     call.prepare=prepare
     return call

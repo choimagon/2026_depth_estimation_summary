@@ -9,6 +9,7 @@
 #   https://github.com/rwightman/pytorch-image-models/tree/master/timm/models/vision_transformer.py
 
 import logging
+import torch
 
 from torch import Tensor
 from torch import nn
@@ -51,12 +52,12 @@ class Attention(nn.Module):
         qkv = self.qkv(x).reshape(B, N, 3, self.num_heads, C // self.num_heads).permute(2, 0, 3, 1, 4)
 
         q, k, v = qkv[0] * self.scale, qkv[1], qkv[2]
-        attn = q @ k.transpose(-2, -1)
-
-        attn = attn.softmax(dim=-1)
-        attn = self.attn_drop(attn)
-
-        x = (attn @ v).transpose(1, 2).reshape(B, N, C)
+        keys=k.transpose(-2,-1)
+        parts=[]
+        for query in q.split(128,dim=-2):
+            weights=self.attn_drop((query @ keys).softmax(dim=-1))
+            parts.append(weights @ v)
+        x=torch.cat(parts,dim=-2).transpose(1,2).reshape(B,N,C)
         x = self.proj(x)
         x = self.proj_drop(x)
         return x
