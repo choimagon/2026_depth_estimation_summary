@@ -1,0 +1,17 @@
+device NVIDIA Tegra X1 1.10.0
+~/mcslam-jetson-depth/lib/torch/nn/functional.py:3635: UserWarning: Default upsampling behavior when mode=bilinear is changed to align_corners=False since 0.4.0. Please specify align_corners=True if the old behavior is desired. See the documentation of nn.Upsample for details.
+  "See the documentation of nn.Upsample for details.".format(mode)
+start Omnidata-v2 320 240
+done Omnidata-v2 320 240
+start Omnidata-v2 640 360
+done Omnidata-v2 640 360
+start Omnidata-v2 640 480
+done Omnidata-v2 640 480
+start Omnidata-v2 960 540
+done Omnidata-v2 960 540
+start Omnidata-v2 1280 720
+done Omnidata-v2 1280 720
+start Omnidata-v2 1920 1080
+done Omnidata-v2 1920 1080
+start Omnidata-v2 3840 2160
+done Omnidata-v2 3840 2160

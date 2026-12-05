@@ -1,0 +1,15 @@
+device NVIDIA Tegra X1 1.10.0
+xFormers not available
+xFormers not available
+~/mcslam-jetson-depth/lib/torch/nn/functional.py:3635: UserWarning: Default upsampling behavior when mode=bicubic is changed to align_corners=False since 0.4.0. Please specify align_corners=True if the old behavior is desired. See the documentation of nn.Upsample for details.
+  "See the documentation of nn.Upsample for details.".format(mode)
+~/mcslam-jetson-depth/lib/torch/nn/functional.py:3680: UserWarning: The default behavior for interpolate/upsample with float scale_factor changed in 1.6.0 to align with other frameworks/libraries, and now uses scale_factor directly, instead of relying on the computed output size. If you wish to restore the old behavior, please set recompute_scale_factor=True. See the documentation of nn.Upsample for details. 
+  "The default behavior for interpolate/upsample with float scale_factor changed "
+NYUv2
+iBims-1
+HAMMER
+KITTI
+DDAD
+DIODE
+ETH3D
+TUM-fr3-walking_xyz

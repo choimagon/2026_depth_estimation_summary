@@ -1,0 +1,13 @@
+device NVIDIA Tegra X1 1.10.0
+Traceback (most recent call last):
+  File "measure.py", line 77, in <module>
+    infer = load_model()
+  File "measure.py", line 53, in load_model
+    net.load_state_dict(torch.load('omni-state.pth',map_location='cpu'))
+  File "~/mcslam-jetson-depth/lib/torch/serialization.py", line 594, in load
+    with _open_file_like(f, 'rb') as opened_file:
+  File "~/mcslam-jetson-depth/lib/torch/serialization.py", line 230, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+  File "~/mcslam-jetson-depth/lib/torch/serialization.py", line 211, in __init__
+    super(_open_file, self).__init__(open(name, mode))
+FileNotFoundError: [Errno 2] No such file or directory: 'omni-state.pth'

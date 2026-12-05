@@ -1,0 +1,245 @@
+{
+  "document": "monocular_slam_depth_model_survey.docx",
+  "sha256": "0455ca479542a4b3ab3477238468b0a72629622cd714a4c48471a6eb878d2751",
+  "systems": [
+    {
+      "system": "CNN-SLAM",
+      "survey_method": "Laina CNN (RGB 1장)",
+      "evaluation_scope": "Laina NYU·Make3D",
+      "references": [
+        "https://arxiv.org/abs/1704.03489"
+      ]
+    },
+    {
+      "system": "CodeSLAM",
+      "survey_method": "자체 학습 depth code (RGB 1장)",
+      "evaluation_scope": "별도 depth-code 모델 · 공식 가중치 미확인",
+      "references": [
+        "https://arxiv.org/abs/1804.00874"
+      ]
+    },
+    {
+      "system": "DeepFactors",
+      "survey_method": "자체 VAE depth code (RGB 1장)",
+      "evaluation_scope": "공식 ScanNet 가중치의 zero code와 RGB 예측 코드",
+      "references": [
+        "https://arxiv.org/abs/2001.05049"
+      ]
+    },
+    {
+      "system": "ORB-SLAM3",
+      "survey_method": "없음 (단안 모드)",
+      "evaluation_scope": "다중 프레임 삼각측량",
+      "references": [
+        "https://arxiv.org/abs/2007.11898"
+      ]
+    },
+    {
+      "system": "DROID-SLAM",
+      "survey_method": "자체 recurrent correspondence (시계열)",
+      "evaluation_scope": "다중 프레임 대응 및 Dense BA",
+      "references": [
+        "https://arxiv.org/abs/2108.10869"
+      ]
+    },
+    {
+      "system": "NeRF-SLAM",
+      "survey_method": "DROID 계열 기하 깊이 + 불확실성",
+      "evaluation_scope": "DROID 계열 다중 프레임 및 지도 깊이",
+      "references": [
+        "https://arxiv.org/abs/2210.13641"
+      ]
+    },
+    {
+      "system": "GO-SLAM",
+      "survey_method": "학습 대응점 기반 시계열 기하 깊이",
+      "evaluation_scope": "다중 프레임 대응 및 전역 BA",
+      "references": [
+        "https://openaccess.thecvf.com/content/ICCV2023/html/Zhang_GO-SLAM_Global_Optimization_for_Consistent_3D_Instant_Reconstruction_ICCV_2023_paper.html"
+      ]
+    },
+    {
+      "system": "NICER-SLAM",
+      "survey_method": "Omnidata depth/normal prior",
+      "evaluation_scope": "Omnidata 깊이 prior",
+      "references": [
+        "https://arxiv.org/abs/2302.03594"
+      ]
+    },
+    {
+      "system": "HI-SLAM",
+      "survey_method": "학습 단안 depth prior (모델명 미확인)",
+      "evaluation_scope": "Omnidata 계열 · 원문 §III-A와 참고문헌 24 · 정확한 버전 미확인",
+      "references": [
+        "https://arxiv.org/html/2310.04787"
+      ]
+    },
+    {
+      "system": "MonoGS",
+      "survey_method": "별도 모델 없음 (단안 모드)",
+      "evaluation_scope": "단안 Gaussian 지도 최적화",
+      "references": [
+        "https://arxiv.org/abs/2312.06741"
+      ]
+    },
+    {
+      "system": "GlORIE-SLAM",
+      "survey_method": "Omnidata (RGB 1장)",
+      "evaluation_scope": "Omnidata 깊이 prior",
+      "references": [
+        "https://arxiv.org/html/2403.19549"
+      ]
+    },
+    {
+      "system": "MoD-SLAM",
+      "survey_method": "MiDaS/DPT + ZoeDepth (fine-tuned)",
+      "evaluation_scope": "ZoeDepth·DPT와 별도 fine-tuning · 동일 가중치 미확인",
+      "references": [
+        "https://arxiv.org/html/2402.03762"
+      ]
+    },
+    {
+      "system": "MGS-SLAM",
+      "survey_method": "Fast MVS (keyframe window)",
+      "evaluation_scope": "Fast MVS keyframe window",
+      "references": [
+        "https://arxiv.org/abs/2405.06241"
+      ]
+    },
+    {
+      "system": "Splat-SLAM",
+      "survey_method": "Omnidata (RGB 1장)",
+      "evaluation_scope": "Omnidata 깊이 prior",
+      "references": [
+        "https://arxiv.org/html/2405.16544"
+      ]
+    },
+    {
+      "system": "HI-SLAM2",
+      "survey_method": "Omnidata (기본); Metric3D/DA V2/ZoeDepth 비교",
+      "evaluation_scope": "Omnidata 및 비교 Metric3D V1/V2·DA V2·ZoeDepth",
+      "references": [
+        "https://arxiv.org/html/2411.17982"
+      ]
+    },
+    {
+      "system": "DROID-Splat",
+      "survey_method": "Metric3D 계열; ZoeDepth/Depth Anything 지원",
+      "evaluation_scope": "Metric3D·ZoeDepth·Depth Anything V1/V2",
+      "references": [
+        "https://arxiv.org/abs/2411.17660"
+      ]
+    },
+    {
+      "system": "MASt3R-SLAM",
+      "survey_method": "MASt3R (2-view pointmap)",
+      "evaluation_scope": "MASt3R 원 모델의 공식 동일 RGB 복제 모드",
+      "references": [
+        "https://arxiv.org/abs/2412.12392"
+      ]
+    },
+    {
+      "system": "VGGT-SLAM",
+      "survey_method": "VGGT (다중 프레임 geometry)",
+      "evaluation_scope": "VGGT 원 모델의 공식 단일 뷰",
+      "references": [
+        "https://arxiv.org/abs/2505.12549"
+      ]
+    },
+    {
+      "system": "WildGS-SLAM",
+      "survey_method": "Metric3Dv2 (RGB 1장)",
+      "evaluation_scope": "Metric3D v2",
+      "references": [
+        "https://openaccess.thecvf.com/content/CVPR2025/html/Zheng_WildGS-SLAM_Monocular_Gaussian_Splatting_SLAM_in_Dynamic_Environments_CVPR_2025_paper.html"
+      ]
+    },
+    {
+      "system": "UDGS-SLAM",
+      "survey_method": "UniDepth (ViT-L)",
+      "evaluation_scope": "UniDepth ViT-L",
+      "references": [
+        "https://doi.org/10.1016/j.array.2025.100400"
+      ]
+    },
+    {
+      "system": "GigaSLAM",
+      "survey_method": "UniDepth (RGB 1장)",
+      "evaluation_scope": "UniDepth",
+      "references": [
+        "https://arxiv.org/abs/2503.08071"
+      ]
+    },
+    {
+      "system": "MSGS-SLAM",
+      "survey_method": "Metric3Dv2 (RGB 1장)",
+      "evaluation_scope": "Metric3D v2",
+      "references": [
+        "https://www.mdpi.com/2073-8994/17/9/1576"
+      ]
+    },
+    {
+      "system": "ConfidentSplat",
+      "survey_method": "Omnidata ViT (RGB 1장)",
+      "evaluation_scope": "Omnidata ViT",
+      "references": [
+        "https://arxiv.org/html/2509.16863"
+      ]
+    },
+    {
+      "system": "DropD-SLAM",
+      "survey_method": "UniDepthV2 기본; DA V2 등 비교",
+      "evaluation_scope": "UniDepth V2·DA V2·Depth Pro·Metric3D v2·Video DA 정적 모드",
+      "references": [
+        "https://arxiv.org/html/2510.06216"
+      ]
+    },
+    {
+      "system": "PRISM-SLAM",
+      "survey_method": "Depth Anything 3",
+      "evaluation_scope": "DA3 계열",
+      "references": [
+        "https://arxiv.org/abs/2605.19257"
+      ]
+    },
+    {
+      "system": "MoGe2-SLAM",
+      "survey_method": "MoGe-2 + 카메라 높이/지면",
+      "evaluation_scope": "MoGe-2",
+      "references": [
+        "https://www.mdpi.com/1424-8220/26/20/6388"
+      ]
+    },
+    {
+      "system": "DASH-SLAM",
+      "survey_method": "Depth Anything 3 metric",
+      "evaluation_scope": "DA3Metric",
+      "references": [
+        "https://arxiv.org/abs/2611.10239"
+      ]
+    },
+    {
+      "system": "UniGS-SLAM",
+      "survey_method": "DA3 Nested Giant-Large (다중 프레임)",
+      "evaluation_scope": "DA3Nested · 단일 뷰 입력",
+      "references": [
+        "https://arxiv.org/html/2611.02051"
+      ]
+    },
+    {
+      "system": "MCGS-SLAM*",
+      "survey_method": "Metric3Dv2 (카메라별 RGB 1장)",
+      "evaluation_scope": "Metric3D v2를 개별 RGB에 적용",
+      "references": [
+        "https://arxiv.org/html/2509.14191v4"
+      ]
+    }
+  ],
+  "sections_reviewed": [
+    "1. SLAM 시스템별 깊이 획득 방식",
+    "2. 모델 단독 깊이 정확도",
+    "3. SLAM 적용 후 깊이 오차",
+    "4. 깊이 모델 교체 및 보정",
+    "5. 모델 선택 및 실험 설계"
+  ]
+}

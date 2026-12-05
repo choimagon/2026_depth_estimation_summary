@@ -1,0 +1,212 @@
+[
+  {
+    "experiment": "legacy",
+    "model": "AdaBins",
+    "revision": "0952d91e9e762be310bb4cd055cbfe2448c0ce20",
+    "repository": "https://github.com/shariqfarooq123/AdaBins.git",
+    "patch": null
+  },
+  {
+    "experiment": "legacy",
+    "model": "DA3",
+    "revision": "3d835ec1a5802d64a8b8b15f817a1ab54809bfe4",
+    "repository": "https://github.com/ByteDance-Seed/Depth-Anything-3.git",
+    "patch": null
+  },
+  {
+    "experiment": "legacy",
+    "model": "DAV1",
+    "revision": "1d03336771fe09c5398ffdd211441e33941a97dc",
+    "repository": "https://github.com/LiheYoung/Depth-Anything.git",
+    "patch": null
+  },
+  {
+    "experiment": "legacy",
+    "model": "DAV2",
+    "revision": "a561b849ebae10a6f5ef49e26c83cbbcd36c71bf",
+    "repository": "https://github.com/DepthAnything/Depth-Anything-V2.git",
+    "patch": null
+  },
+  {
+    "experiment": "legacy",
+    "model": "DPT",
+    "revision": "cd3fe90bb4c48577535cc4d51b602acca688a2ee",
+    "repository": "https://github.com/isl-org/DPT.git",
+    "patch": null
+  },
+  {
+    "experiment": "legacy",
+    "model": "DeepFactors",
+    "revision": "bffc78afe8bd1e1673ab26878350450949ff3e56",
+    "repository": "https://github.com/jczarnowski/DeepFactors.git",
+    "patch": null
+  },
+  {
+    "experiment": "legacy",
+    "model": "DepthPro",
+    "revision": "9e65e4dbe9568d23c546fcec53302b10445e109e",
+    "repository": "https://github.com/apple/ml-depth-pro.git",
+    "patch": null
+  },
+  {
+    "experiment": "legacy",
+    "model": "Laina",
+    "revision": "4212943719de2ce7e287a289e9fb2b4b54bc2417",
+    "repository": "https://github.com/irolaina/FCRN-DepthPrediction.git",
+    "patch": null
+  },
+  {
+    "experiment": "legacy",
+    "model": "MASt3R",
+    "revision": "f5209afc300cec36239a7ac992263f36847bbba0",
+    "repository": "https://github.com/naver/mast3r.git",
+    "patch": null
+  },
+  {
+    "experiment": "legacy",
+    "model": "Metric3D",
+    "revision": "eb5b6fac0dc155e4e52f576e304fbf11655ff339",
+    "repository": "https://github.com/YvanYin/Metric3D.git",
+    "patch": null
+  },
+  {
+    "experiment": "legacy",
+    "model": "MiDaS",
+    "revision": "454597711a62eabcbf7d1e89f3fb9f569051ac9b",
+    "repository": "https://github.com/isl-org/MiDaS.git",
+    "patch": "code/gpu/legacy/patches/MiDaS.patch"
+  },
+  {
+    "experiment": "legacy",
+    "model": "MoGe",
+    "revision": "74fbce054ebed49800de42d0ad0e83495065719a",
+    "repository": "https://github.com/microsoft/MoGe.git",
+    "patch": null
+  },
+  {
+    "experiment": "legacy",
+    "model": "UniDepth",
+    "revision": "8d8cfe4c7ee15297099983607febf0d4f32eb3d6",
+    "repository": "https://github.com/lpiccinelli-eth/UniDepth.git",
+    "patch": null
+  },
+  {
+    "experiment": "legacy",
+    "model": "VGGT",
+    "revision": "a288dd0f14786c93483e45524328726ab7b1b4ce",
+    "repository": "https://github.com/facebookresearch/vggt.git",
+    "patch": null
+  },
+  {
+    "experiment": "legacy",
+    "model": "VideoDepthAnything",
+    "revision": "4f5ae23172ba60fd7bc11ef671cca678842c7072",
+    "repository": "https://github.com/DepthAnything/Video-Depth-Anything.git",
+    "patch": null
+  },
+  {
+    "experiment": "legacy",
+    "model": "ZoeDepth",
+    "revision": "d87f17b2f5fdcb174cf4fb115491f4a6c60de152",
+    "repository": "https://github.com/isl-org/ZoeDepth.git",
+    "patch": null
+  },
+  {
+    "experiment": "legacy",
+    "model": "gen-efficientnet",
+    "revision": "771ce082b2ce6d033f55b3d47c1f77389ad3c180",
+    "repository": "https://github.com/rwightman/gen-efficientnet-pytorch.git",
+    "patch": null
+  },
+  {
+    "experiment": "legacy",
+    "model": "omnidata-sparse",
+    "revision": "f69ff3aedf983cb34c490a0afd0d29fdd83f6a1c",
+    "repository": "https://github.com/EPFL-VILAB/omnidata.git",
+    "patch": null
+  },
+  {
+    "experiment": "legacy",
+    "model": "utils3d-moge",
+    "revision": "62f09d58509485564e24d5d9f6aac9ee9ebc0c37",
+    "repository": "https://github.com/EasternJournalist/utils3d-moge.git",
+    "patch": null
+  },
+  {
+    "experiment": "legacy",
+    "model": "xformers-nystrom",
+    "revision": "1e065bcaca65af9e07fa6743f6fec50c92762d7e",
+    "repository": "https://github.com/facebookresearch/xformers.git",
+    "patch": null
+  },
+  {
+    "experiment": "lightweight",
+    "model": "Delta",
+    "revision": "7e09bc35e6ff26fc178753aa62e8c9dccfe4344b",
+    "repository": "https://github.com/GitGud-f/Delta.git",
+    "patch": null
+  },
+  {
+    "experiment": "lightweight",
+    "model": "DepthART",
+    "revision": "b307c123f19051e2d969960bba93ee3684874b90",
+    "repository": "https://github.com/xuefeng-cvr/DepthART.git",
+    "patch": null
+  },
+  {
+    "experiment": "lightweight",
+    "model": "DepthPro2",
+    "revision": "aa389cbb0b74341664ed663a0966c859905cd6c0",
+    "repository": "https://github.com/apple-aiml-research/ml-depth-pro-2.git",
+    "patch": null
+  },
+  {
+    "experiment": "lightweight",
+    "model": "DistillAnyDepth",
+    "revision": "6d8f415392eafb49c96a38cc4dedbd09a1607f50",
+    "repository": "https://github.com/Westlake-AGI-Lab/Distill-Any-Depth.git",
+    "patch": null
+  },
+  {
+    "experiment": "lightweight",
+    "model": "FD-Depth",
+    "revision": "c2431aa9233e5b1631ce4cd1a01a8720dcf05ca5",
+    "repository": "https://github.com/starsleep/FD-Depth.git",
+    "patch": null
+  },
+  {
+    "experiment": "lightweight",
+    "model": "FlexDepth",
+    "revision": "b04ae3a52a49d70aca5300ec32d74aa210393c64",
+    "repository": "https://github.com/startnew/flexdepth.git",
+    "patch": null
+  },
+  {
+    "experiment": "lightweight",
+    "model": "MGMono",
+    "revision": "afada4426993f34761113efe86af5080a3451cb9",
+    "repository": "https://github.com/PENGFly2022/MGMono.git",
+    "patch": null
+  },
+  {
+    "experiment": "lightweight",
+    "model": "SailorMoon",
+    "revision": "d0c0351648643650386952bceb850dfa2ba6c7b4",
+    "repository": "https://github.com/chen7545/LPCVC2025_SailorMoon_Track3.git",
+    "patch": null
+  },
+  {
+    "experiment": "lightweight",
+    "model": "UniK3D",
+    "revision": "29f7862f3c3ee79c53ef0153dfc901ce511df575",
+    "repository": "https://github.com/lpiccinelli-eth/UniK3D.git",
+    "patch": null
+  },
+  {
+    "experiment": "lightweight",
+    "model": "ZipDepth",
+    "revision": "91f3fd21e131641f51e8d35736d1958350180e3a",
+    "repository": "https://github.com/fabiotosi92/ZipDepth.git",
+    "patch": null
+  }
+]

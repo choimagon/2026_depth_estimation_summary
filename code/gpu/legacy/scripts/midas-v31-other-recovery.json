@@ -1,0 +1,26 @@
+[
+  {
+    "path": "checkpoints/dpt_next_vit_large_384.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v3_1/dpt_next_vit_large_384.pt?download=1",
+    "size": 289745661,
+    "check_zip": true
+  },
+  {
+    "path": "checkpoints/dpt_swin2_base_384.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v3_1/dpt_swin2_base_384.pt?download=1",
+    "size": 436259527,
+    "check_zip": true
+  },
+  {
+    "path": "checkpoints/dpt_swin_large_384.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v3_1/dpt_swin_large_384.pt?download=1",
+    "size": 867404101,
+    "check_zip": true
+  },
+  {
+    "path": "checkpoints/dpt_swin2_large_384.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v3_1/dpt_swin2_large_384.pt?download=1",
+    "size": 880390791,
+    "check_zip": true
+  }
+]

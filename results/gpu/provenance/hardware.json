@@ -1,0 +1,16 @@
+{
+  "cpu": "AMD Ryzen 5 5600 6-Core Processor",
+  "cores": 6,
+  "threads": 12,
+  "ram_bytes": 16642461696,
+  "gpu": "NVIDIA GeForce GTX 1660 SUPER",
+  "vram_mib": 6144,
+  "driver": "595.99.02",
+  "os": "Ubuntu 22.04.5 LTS",
+  "kernel": "6.8.0-149-generic",
+  "python": "3.11.15",
+  "python_path": "~/depth_est_light_2025/gpu-env/bin/python",
+  "torch": "2.7.1+cu118",
+  "torch_cuda": "11.8",
+  "root": "~/depth_est_light_2025"
+}

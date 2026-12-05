@@ -1,0 +1,4 @@
+[
+ {"file":"naver--MASt3R-metric/config.json","url":"https://huggingface.co/naver/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric/resolve/06e7259f34c3060f322df5cb0c7b9094f57e41fc/config.json"},
+ {"file":"naver--MASt3R-metric/model.safetensors","url":"https://huggingface.co/naver/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric/resolve/06e7259f34c3060f322df5cb0c7b9094f57e41fc/model.safetensors","sha256":"0a615eb05fa9db654050aa655945ee5696e7c6c1b7f93f1ee8c37249010f6feb"}
+]

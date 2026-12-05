@@ -1,0 +1,13 @@
+2026-12-05T20:11:46 NVIDIA Tegra X1 Distill-Any-Depth-Small
+xFormers not available
+xFormers not available
+Traceback (most recent call last):
+  File "run.py", line 16, in <module>
+    infer=make(model)
+  File "~/mcslam-light-1205/loading.py", line 19, in make
+    return load_other(name)
+  File "~/mcslam-light-1205/other_models.py", line 37, in load_other
+    from depth_anything_v2.dpt import DepthAnythingV2
+  File "~/mcslam-light-1205/models/DistillAnyDepth/distillanydepth/depth_anything_v2/dpt.py", line 11, in <module>
+    class ImageProjModel(ModelMixin, ConfigMixin):
+NameError: name 'ModelMixin' is not defined

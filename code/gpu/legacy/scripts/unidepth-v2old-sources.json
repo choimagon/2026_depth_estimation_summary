@@ -1,0 +1,20 @@
+[
+  {
+    "file": "lpiccinelli--unidepth-v2old-vits14/config.json",
+    "url": "https://huggingface.co/lpiccinelli/unidepth-v2old-vits14/resolve/ca4787f2467dabe27a5f4be7d7ba840f72dc0a96/config.json"
+  },
+  {
+    "file": "lpiccinelli--unidepth-v2old-vits14/model.safetensors",
+    "url": "https://huggingface.co/lpiccinelli/unidepth-v2old-vits14/resolve/ca4787f2467dabe27a5f4be7d7ba840f72dc0a96/model.safetensors",
+    "sha256": "f278910c51c27fb37ea8794286670a1ad5d2bade7019fbd1def6664ed5753186"
+  },
+  {
+    "file": "lpiccinelli--unidepth-v2old-vitl14/config.json",
+    "url": "https://huggingface.co/lpiccinelli/unidepth-v2old-vitl14/resolve/662e7e00aaed5f02f83c71c33ee42ddd02e978f2/config.json"
+  },
+  {
+    "file": "lpiccinelli--unidepth-v2old-vitl14/model.safetensors",
+    "url": "https://huggingface.co/lpiccinelli/unidepth-v2old-vitl14/resolve/662e7e00aaed5f02f83c71c33ee42ddd02e978f2/model.safetensors",
+    "sha256": "13952af59d28d21d4de5873f8b8bf6d679c5dd031dbf7f9e5818cbeca579f6af"
+  }
+]

@@ -1,0 +1,846 @@
+{
+  "DA-V2-Small": {
+    "adapter": "dav2",
+    "args": [
+      "vits"
+    ],
+    "kind": "invdepth",
+    "camera": "RGB",
+    "source": "https://github.com/DepthAnything/Depth-Anything-V2"
+  },
+  "DA-V2-Small-hypersim": {
+    "adapter": "dav2",
+    "args": [
+      "vits",
+      "hypersim"
+    ],
+    "kind": "metric",
+    "camera": "RGB",
+    "source": "https://github.com/DepthAnything/Depth-Anything-V2"
+  },
+  "DA-V2-Small-vkitti": {
+    "adapter": "dav2",
+    "args": [
+      "vits",
+      "vkitti"
+    ],
+    "kind": "metric",
+    "camera": "RGB",
+    "source": "https://github.com/DepthAnything/Depth-Anything-V2"
+  },
+  "DA-V2-Base": {
+    "adapter": "dav2",
+    "args": [
+      "vitb"
+    ],
+    "kind": "invdepth",
+    "camera": "RGB",
+    "source": "https://github.com/DepthAnything/Depth-Anything-V2"
+  },
+  "DA-V2-Base-hypersim": {
+    "adapter": "dav2",
+    "args": [
+      "vitb",
+      "hypersim"
+    ],
+    "kind": "metric",
+    "camera": "RGB",
+    "source": "https://github.com/DepthAnything/Depth-Anything-V2"
+  },
+  "DA-V2-Base-vkitti": {
+    "adapter": "dav2",
+    "args": [
+      "vitb",
+      "vkitti"
+    ],
+    "kind": "metric",
+    "camera": "RGB",
+    "source": "https://github.com/DepthAnything/Depth-Anything-V2"
+  },
+  "DA-V2-Large": {
+    "adapter": "dav2",
+    "args": [
+      "vitl"
+    ],
+    "kind": "invdepth",
+    "camera": "RGB",
+    "source": "https://github.com/DepthAnything/Depth-Anything-V2"
+  },
+  "DA-V2-Large-hypersim": {
+    "adapter": "dav2",
+    "args": [
+      "vitl",
+      "hypersim"
+    ],
+    "kind": "metric",
+    "camera": "RGB",
+    "source": "https://github.com/DepthAnything/Depth-Anything-V2"
+  },
+  "DA-V2-Large-vkitti": {
+    "adapter": "dav2",
+    "args": [
+      "vitl",
+      "vkitti"
+    ],
+    "kind": "metric",
+    "camera": "RGB",
+    "source": "https://github.com/DepthAnything/Depth-Anything-V2"
+  },
+  "DA-V2-Giant": {
+    "adapter": "dav2",
+    "args": [
+      "vitg"
+    ],
+    "kind": "invdepth",
+    "camera": "RGB",
+    "source": "https://github.com/DepthAnything/Depth-Anything-V2",
+    "status": "공식 가중치 미공개",
+    "reason": "공식 모델 표의 다운로드 상태 Coming soon"
+  },
+  "ZoeDepth-N": {
+    "adapter": "hf_depth",
+    "args": [
+      "Intel--zoedepth-nyu",
+      true
+    ],
+    "kind": "metric",
+    "camera": "RGB",
+    "source": "https://github.com/isl-org/ZoeDepth"
+  },
+  "ZoeDepth-K": {
+    "adapter": "hf_depth",
+    "args": [
+      "Intel--zoedepth-kitti",
+      true
+    ],
+    "kind": "metric",
+    "camera": "RGB",
+    "source": "https://github.com/isl-org/ZoeDepth"
+  },
+  "ZoeDepth-NK": {
+    "adapter": "hf_depth",
+    "args": [
+      "Intel--zoedepth-nyu-kitti",
+      true
+    ],
+    "kind": "metric",
+    "camera": "RGB",
+    "source": "https://github.com/isl-org/ZoeDepth"
+  },
+  "Depth-Pro-RGB": {
+    "adapter": "depth_pro",
+    "args": [],
+    "kind": "metric",
+    "camera": "RGB (자체 초점거리 추정)",
+    "source": "https://github.com/apple/ml-depth-pro"
+  },
+  "Metric3D-V1-Tiny": {
+    "adapter": "metric3d",
+    "args": [
+      "metric3d_convnext_tiny",
+      "convtiny_hourglass_v1.pth",
+      "v1"
+    ],
+    "kind": "metric",
+    "camera": "RGB + 제공 fx",
+    "source": "https://github.com/YvanYin/Metric3D"
+  },
+  "Metric3D-V1-Large": {
+    "adapter": "metric3d",
+    "args": [
+      "metric3d_convnext_large",
+      "convlarge_hourglass_0.3_150_step750k_v1.1.pth",
+      "v1"
+    ],
+    "kind": "metric",
+    "camera": "RGB + 제공 fx",
+    "source": "https://github.com/YvanYin/Metric3D"
+  },
+  "Metric3D-V2-Small": {
+    "adapter": "metric3d",
+    "args": [
+      "metric3d_vit_small",
+      "metric_depth_vit_small_800k.pth",
+      "v2"
+    ],
+    "kind": "metric",
+    "camera": "RGB + 제공 fx",
+    "source": "https://github.com/YvanYin/Metric3D"
+  },
+  "Metric3D-V2-Large": {
+    "adapter": "metric3d",
+    "args": [
+      "metric3d_vit_large",
+      "metric_depth_vit_large_800k.pth",
+      "v2"
+    ],
+    "kind": "metric",
+    "camera": "RGB + 제공 fx",
+    "source": "https://github.com/YvanYin/Metric3D"
+  },
+  "Metric3D-V2-Giant2": {
+    "adapter": "metric3d",
+    "args": [
+      "metric3d_vit_giant2",
+      "metric_depth_vit_giant2_800k.pth",
+      "v2"
+    ],
+    "kind": "metric",
+    "camera": "RGB + 제공 fx",
+    "source": "https://github.com/YvanYin/Metric3D"
+  },
+  "moge-vitl": {
+    "adapter": "moge",
+    "args": [
+      "v1",
+      "Ruicheng--moge-vitl/model.pt"
+    ],
+    "kind": "depth",
+    "camera": "RGB (자체 FOV 추정)",
+    "source": "https://github.com/microsoft/MoGe"
+  },
+  "moge-2-vits-normal": {
+    "adapter": "moge",
+    "args": [
+      "v2",
+      "Ruicheng--moge-2-vits-normal/model.pt"
+    ],
+    "kind": "metric",
+    "camera": "RGB (자체 FOV 추정)",
+    "source": "https://github.com/microsoft/MoGe"
+  },
+  "moge-2-vitb-normal": {
+    "adapter": "moge",
+    "args": [
+      "v2",
+      "Ruicheng--moge-2-vitb-normal/model.pt"
+    ],
+    "kind": "metric",
+    "camera": "RGB (자체 FOV 추정)",
+    "source": "https://github.com/microsoft/MoGe"
+  },
+  "moge-2-vitl-normal": {
+    "adapter": "moge",
+    "args": [
+      "v2",
+      "Ruicheng--moge-2-vitl-normal/model.pt"
+    ],
+    "kind": "metric",
+    "camera": "RGB (자체 FOV 추정)",
+    "source": "https://github.com/microsoft/MoGe"
+  },
+  "moge-2-vitl": {
+    "adapter": "moge",
+    "args": [
+      "v2",
+      "Ruicheng--moge-2-vitl/model.pt"
+    ],
+    "kind": "metric",
+    "camera": "RGB (자체 FOV 추정)",
+    "source": "https://github.com/microsoft/MoGe"
+  },
+  "unidepth-v1-cnvnxtl": {
+    "adapter": "unidepth",
+    "args": [
+      "v1",
+      "lpiccinelli--unidepth-v1-cnvnxtl"
+    ],
+    "kind": "metric",
+    "camera": "RGB (자체 카메라 추정)",
+    "source": "https://github.com/lpiccinelli-eth/UniDepth"
+  },
+  "unidepth-v1-vitl14": {
+    "adapter": "unidepth",
+    "args": [
+      "v1",
+      "lpiccinelli--unidepth-v1-vitl14"
+    ],
+    "kind": "metric",
+    "camera": "RGB (자체 카메라 추정)",
+    "source": "https://github.com/lpiccinelli-eth/UniDepth"
+  },
+  "unidepth-v2-vits14": {
+    "adapter": "unidepth",
+    "args": [
+      "v2",
+      "lpiccinelli--unidepth-v2-vits14"
+    ],
+    "kind": "metric",
+    "camera": "RGB (자체 카메라 추정)",
+    "source": "https://github.com/lpiccinelli-eth/UniDepth"
+  },
+  "unidepth-v2-vitb14": {
+    "adapter": "unidepth",
+    "args": [
+      "v2",
+      "lpiccinelli--unidepth-v2-vitb14"
+    ],
+    "kind": "metric",
+    "camera": "RGB (자체 카메라 추정)",
+    "source": "https://github.com/lpiccinelli-eth/UniDepth"
+  },
+  "unidepth-v2-vitl14": {
+    "adapter": "unidepth",
+    "args": [
+      "v2",
+      "lpiccinelli--unidepth-v2-vitl14"
+    ],
+    "kind": "metric",
+    "camera": "RGB (자체 카메라 추정)",
+    "source": "https://github.com/lpiccinelli-eth/UniDepth"
+  },
+  "DA3-SMALL": {
+    "adapter": "da3",
+    "args": [
+      "depth-anything--DA3-SMALL",
+      false
+    ],
+    "kind": "depth",
+    "camera": "RGB",
+    "source": "https://github.com/ByteDance-Seed/Depth-Anything-3"
+  },
+  "DA3-BASE": {
+    "adapter": "da3",
+    "args": [
+      "depth-anything--DA3-BASE",
+      false
+    ],
+    "kind": "depth",
+    "camera": "RGB",
+    "source": "https://github.com/ByteDance-Seed/Depth-Anything-3"
+  },
+  "DA3-LARGE-1.1": {
+    "adapter": "da3",
+    "args": [
+      "depth-anything--DA3-LARGE-1.1",
+      false
+    ],
+    "kind": "depth",
+    "camera": "RGB",
+    "source": "https://github.com/ByteDance-Seed/Depth-Anything-3"
+  },
+  "DA3-LARGE": {
+    "adapter": "da3",
+    "args": [
+      "depth-anything--DA3-LARGE",
+      false
+    ],
+    "kind": "depth",
+    "camera": "RGB",
+    "source": "https://github.com/ByteDance-Seed/Depth-Anything-3"
+  },
+  "DA3-GIANT-1.1": {
+    "adapter": "da3",
+    "args": [
+      "depth-anything--DA3-GIANT-1.1",
+      false
+    ],
+    "kind": "depth",
+    "camera": "RGB",
+    "source": "https://github.com/ByteDance-Seed/Depth-Anything-3"
+  },
+  "DA3-GIANT": {
+    "adapter": "da3",
+    "args": [
+      "depth-anything--DA3-GIANT",
+      false
+    ],
+    "kind": "depth",
+    "camera": "RGB",
+    "source": "https://github.com/ByteDance-Seed/Depth-Anything-3"
+  },
+  "DA3NESTED-GIANT-LARGE-1.1": {
+    "adapter": "da3",
+    "args": [
+      "depth-anything--DA3NESTED-GIANT-LARGE-1.1",
+      false
+    ],
+    "kind": "metric",
+    "camera": "RGB",
+    "source": "https://github.com/ByteDance-Seed/Depth-Anything-3"
+  },
+  "DA3NESTED-GIANT-LARGE": {
+    "adapter": "da3",
+    "args": [
+      "depth-anything--DA3NESTED-GIANT-LARGE",
+      false
+    ],
+    "kind": "metric",
+    "camera": "RGB",
+    "source": "https://github.com/ByteDance-Seed/Depth-Anything-3"
+  },
+  "DA3METRIC-LARGE": {
+    "adapter": "da3",
+    "args": [
+      "depth-anything--DA3METRIC-LARGE",
+      true
+    ],
+    "kind": "metric",
+    "camera": "RGB + 제공 fx, fy",
+    "source": "https://github.com/ByteDance-Seed/Depth-Anything-3"
+  },
+  "DA3MONO-LARGE": {
+    "adapter": "da3",
+    "args": [
+      "depth-anything--DA3MONO-LARGE",
+      false
+    ],
+    "kind": "depth",
+    "camera": "RGB",
+    "source": "https://github.com/ByteDance-Seed/Depth-Anything-3"
+  },
+  "MiDaS-dpt_beit_large_512": {
+    "adapter": "midas",
+    "args": [
+      "dpt_beit_large_512"
+    ],
+    "kind": "invdepth",
+    "camera": "RGB",
+    "source": "https://github.com/isl-org/MiDaS"
+  },
+  "MiDaS-dpt_beit_large_384": {
+    "adapter": "midas",
+    "args": [
+      "dpt_beit_large_384"
+    ],
+    "kind": "invdepth",
+    "camera": "RGB",
+    "source": "https://github.com/isl-org/MiDaS"
+  },
+  "MiDaS-dpt_beit_base_384": {
+    "adapter": "midas",
+    "args": [
+      "dpt_beit_base_384"
+    ],
+    "kind": "invdepth",
+    "camera": "RGB",
+    "source": "https://github.com/isl-org/MiDaS"
+  },
+  "MiDaS-dpt_swin2_large_384": {
+    "adapter": "midas",
+    "args": [
+      "dpt_swin2_large_384"
+    ],
+    "kind": "invdepth",
+    "camera": "RGB",
+    "source": "https://github.com/isl-org/MiDaS"
+  },
+  "MiDaS-dpt_swin2_base_384": {
+    "adapter": "midas",
+    "args": [
+      "dpt_swin2_base_384"
+    ],
+    "kind": "invdepth",
+    "camera": "RGB",
+    "source": "https://github.com/isl-org/MiDaS"
+  },
+  "MiDaS-dpt_swin2_tiny_256": {
+    "adapter": "midas",
+    "args": [
+      "dpt_swin2_tiny_256"
+    ],
+    "kind": "invdepth",
+    "camera": "RGB",
+    "source": "https://github.com/isl-org/MiDaS"
+  },
+  "MiDaS-dpt_swin_large_384": {
+    "adapter": "midas",
+    "args": [
+      "dpt_swin_large_384"
+    ],
+    "kind": "invdepth",
+    "camera": "RGB",
+    "source": "https://github.com/isl-org/MiDaS"
+  },
+  "MiDaS-dpt_next_vit_large_384": {
+    "adapter": "midas",
+    "args": [
+      "dpt_next_vit_large_384"
+    ],
+    "kind": "invdepth",
+    "camera": "RGB",
+    "source": "https://github.com/isl-org/MiDaS"
+  },
+  "MiDaS-dpt_levit_224": {
+    "adapter": "midas",
+    "args": [
+      "dpt_levit_224"
+    ],
+    "kind": "invdepth",
+    "camera": "RGB",
+    "source": "https://github.com/isl-org/MiDaS"
+  },
+  "MiDaS-dpt_large_384": {
+    "adapter": "midas",
+    "args": [
+      "dpt_large_384"
+    ],
+    "kind": "invdepth",
+    "camera": "RGB",
+    "source": "https://github.com/isl-org/MiDaS"
+  },
+  "MiDaS-dpt_hybrid_384": {
+    "adapter": "midas",
+    "args": [
+      "dpt_hybrid_384"
+    ],
+    "kind": "invdepth",
+    "camera": "RGB",
+    "source": "https://github.com/isl-org/MiDaS"
+  },
+  "MiDaS-midas_v21_384": {
+    "adapter": "midas",
+    "args": [
+      "midas_v21_384"
+    ],
+    "kind": "invdepth",
+    "camera": "RGB",
+    "source": "https://github.com/isl-org/MiDaS"
+  },
+  "MiDaS-midas_v21_small_256": {
+    "adapter": "midas",
+    "args": [
+      "midas_v21_small_256"
+    ],
+    "kind": "invdepth",
+    "camera": "RGB",
+    "source": "https://github.com/isl-org/MiDaS"
+  },
+  "DPT-Hybrid-nyu": {
+    "adapter": "dpt_metric",
+    "args": [
+      "nyu"
+    ],
+    "kind": "metric",
+    "camera": "RGB",
+    "source": "https://github.com/isl-org/DPT"
+  },
+  "DPT-Hybrid-kitti": {
+    "adapter": "dpt_metric",
+    "args": [
+      "kitti"
+    ],
+    "kind": "metric",
+    "camera": "RGB",
+    "source": "https://github.com/isl-org/DPT"
+  },
+  "Omnidata-v1": {
+    "adapter": "omnidata",
+    "args": [
+      "v1"
+    ],
+    "kind": "depth",
+    "camera": "RGB · DPT-Hybrid 384×384",
+    "source": "https://docs.omnidata.vision/pretrained.html"
+  },
+  "Omnidata-v2": {
+    "adapter": "omnidata",
+    "args": [
+      "v2"
+    ],
+    "kind": "depth",
+    "camera": "RGB · DPT-Hybrid 384×384",
+    "source": "https://docs.omnidata.vision/pretrained.html",
+    "reason": "Zenodo와 저자 Hugging Face 배포본의 모델 텐서 368개가 모두 일치. 원격 results/omnidata-checkpoint-equivalence.json."
+  },
+  "Video-DA-vits": {
+    "adapter": "video_depth",
+    "args": [
+      "vits",
+      false
+    ],
+    "kind": "invdepth",
+    "camera": "RGB (1프레임 정적 모드)",
+    "source": "https://github.com/DepthAnything/Video-Depth-Anything"
+  },
+  "Video-DA-vitb": {
+    "adapter": "video_depth",
+    "args": [
+      "vitb",
+      false
+    ],
+    "kind": "invdepth",
+    "camera": "RGB (1프레임 정적 모드)",
+    "source": "https://github.com/DepthAnything/Video-Depth-Anything"
+  },
+  "Video-DA-vitl": {
+    "adapter": "video_depth",
+    "args": [
+      "vitl",
+      false
+    ],
+    "kind": "invdepth",
+    "camera": "RGB (1프레임 정적 모드)",
+    "source": "https://github.com/DepthAnything/Video-Depth-Anything"
+  },
+  "Video-DA-vits-metric": {
+    "adapter": "video_depth",
+    "args": [
+      "vits",
+      true
+    ],
+    "kind": "metric",
+    "camera": "RGB (1프레임 정적 모드)",
+    "source": "https://github.com/DepthAnything/Video-Depth-Anything"
+  },
+  "Video-DA-vitl-metric": {
+    "adapter": "video_depth",
+    "args": [
+      "vitl",
+      true
+    ],
+    "kind": "metric",
+    "camera": "RGB (1프레임 정적 모드)",
+    "source": "https://github.com/DepthAnything/Video-Depth-Anything"
+  },
+  "VGGT-1B": {
+    "adapter": "vggt",
+    "args": [],
+    "kind": "depth",
+    "camera": "RGB (공식 단일 뷰)",
+    "source": "https://github.com/facebookresearch/vggt"
+  },
+  "AdaBins-nyu": {
+    "adapter": "adabins",
+    "args": [
+      "nyu"
+    ],
+    "kind": "metric",
+    "camera": "RGB + 좌우 반전 평균",
+    "source": "https://github.com/shariqfarooq123/AdaBins"
+  },
+  "AdaBins-kitti": {
+    "adapter": "adabins",
+    "args": [
+      "kitti"
+    ],
+    "kind": "metric",
+    "camera": "RGB + 좌우 반전 평균",
+    "source": "https://github.com/shariqfarooq123/AdaBins"
+  },
+  "Laina-NYU": {
+    "adapter": "laina",
+    "args": [
+      "NYU"
+    ],
+    "kind": "metric",
+    "camera": "RGB",
+    "source": "https://github.com/irolaina/FCRN-DepthPrediction",
+    "reason": "Intel Open Model Zoo가 제공한 원 저자 TensorFlow 아카이브를 SHA-384로 검증"
+  },
+  "Laina-Make3D": {
+    "adapter": "laina",
+    "args": [
+      "Make3D"
+    ],
+    "kind": "metric",
+    "camera": "RGB",
+    "source": "https://web.archive.org/web/20250310023405id_/https://campar.in.tum.de/files/rupprecht/depthpred/Make3D_ResNet-UpProj.zip",
+    "reason": "저자 원본 URL의 아카이브. MatConvNet 그래프를 PyTorch로 옮겨 CUDA에서 실행."
+  },
+  "CodeSLAM": {
+    "adapter": "codeslam",
+    "args": [],
+    "kind": "depth",
+    "camera": "RGB",
+    "source": "https://arxiv.org/abs/1804.00874",
+    "status": "공식 가중치 미확인",
+    "reason": "원 논문 저자 배포 체크포인트 미확인"
+  },
+  "MoD-SLAM-finetuned-ZoeDepth": {
+    "adapter": "modslam",
+    "args": [],
+    "kind": "metric",
+    "camera": "RGB",
+    "source": "https://arxiv.org/html/2402.03762#S3.SS2",
+    "status": "공식 가중치 미확인",
+    "reason": "ZoeDepth 기반 별도 미세조정 가중치에 해당"
+  },
+  "HI-SLAM prior": {
+    "adapter": "hislam",
+    "args": [],
+    "kind": "depth",
+    "camera": "RGB",
+    "source": "https://arxiv.org/html/2310.04787#S3.SS1",
+    "status": "Omnidata 계열 · 정확한 가중치 미확인",
+    "reason": "원문 §III-A와 참고문헌 24에 Omnidata가 명시됨. 공개 Omnidata v1·v2는 별도 행에서 평가."
+  },
+  "DeepFactors-ScanNet": {
+    "adapter": "deepfactors",
+    "args": [],
+    "kind": "metric",
+    "camera": "RGB→회색조 · zero code",
+    "source": "https://github.com/jczarnowski/DeepFactors"
+  },
+  "MASt3R-metric": {
+    "adapter": "mast3r",
+    "args": [],
+    "kind": "metric",
+    "camera": "RGB 1장을 동일 입력 쌍으로 복제",
+    "source": "https://github.com/naver/mast3r"
+  },
+  "Video-DA-vitb-metric": {
+    "adapter": "video_depth",
+    "args": [
+      "vitb",
+      true
+    ],
+    "kind": "metric",
+    "camera": "RGB (1프레임 정적 모드)",
+    "source": "https://github.com/DepthAnything/Video-Depth-Anything"
+  },
+  "DA-V1-Small": {
+    "adapter": "dav1",
+    "args": [
+      "LiheYoung--depth_anything_vits14"
+    ],
+    "kind": "invdepth",
+    "camera": "RGB",
+    "source": "https://github.com/LiheYoung/Depth-Anything"
+  },
+  "DA-V1-Base": {
+    "adapter": "dav1",
+    "args": [
+      "LiheYoung--depth_anything_vitb14"
+    ],
+    "kind": "invdepth",
+    "camera": "RGB",
+    "source": "https://github.com/LiheYoung/Depth-Anything"
+  },
+  "DA-V1-Large": {
+    "adapter": "dav1",
+    "args": [
+      "LiheYoung--depth_anything_vitl14"
+    ],
+    "kind": "invdepth",
+    "camera": "RGB",
+    "source": "https://github.com/LiheYoung/Depth-Anything"
+  },
+  "DA-V1-metric-indoor": {
+    "adapter": "dav1_metric",
+    "args": [
+      "indoor"
+    ],
+    "kind": "metric",
+    "camera": "RGB",
+    "source": "https://github.com/LiheYoung/Depth-Anything"
+  },
+  "DA-V1-metric-outdoor": {
+    "adapter": "dav1_metric",
+    "args": [
+      "outdoor"
+    ],
+    "kind": "metric",
+    "camera": "RGB",
+    "source": "https://github.com/LiheYoung/Depth-Anything"
+  },
+  "MiDaS-v2-MIX5": {
+    "adapter": "midas",
+    "args": [
+      "midas_v21_384",
+      "model-f46da743.pt"
+    ],
+    "kind": "invdepth",
+    "camera": "RGB",
+    "source": "https://github.com/isl-org/MiDaS/releases/tag/v2"
+  },
+  "unidepth-v2old-vits14": {
+    "adapter": "unidepth",
+    "args": [
+      "v2old",
+      "lpiccinelli--unidepth-v2old-vits14"
+    ],
+    "kind": "metric",
+    "camera": "RGB (자체 카메라 추정)",
+    "source": "https://github.com/lpiccinelli-eth/UniDepth"
+  },
+  "unidepth-v2old-vitl14": {
+    "adapter": "unidepth",
+    "args": [
+      "v2old",
+      "lpiccinelli--unidepth-v2old-vitl14"
+    ],
+    "kind": "metric",
+    "camera": "RGB (자체 카메라 추정)",
+    "source": "https://github.com/lpiccinelli-eth/UniDepth"
+  },
+  "DA-V2-Large-finetuned-nyu": {
+    "kind": "metric",
+    "camera": "RGB",
+    "source": "https://github.com/DepthAnything/Depth-Anything-V2/tree/main/metric_depth",
+    "status": "별도 공식 가중치 미확인",
+    "reason": "조사 문서 2.2의 미세조정 실험. 공식 배포 목록의 metric 모델은 Hypersim·Virtual KITTI 2 학습 변형."
+  },
+  "DA-V2-Large-finetuned-kitti": {
+    "kind": "metric",
+    "camera": "RGB",
+    "source": "https://github.com/DepthAnything/Depth-Anything-V2/tree/main/metric_depth",
+    "status": "별도 공식 가중치 미확인",
+    "reason": "조사 문서 2.2의 미세조정 실험. 공식 배포 목록의 metric 모델은 Hypersim·Virtual KITTI 2 학습 변형."
+  },
+  "unidepth-v2-vitl14-finetuned-nyu": {
+    "kind": "metric",
+    "camera": "RGB (자체 카메라 추정)",
+    "source": "https://arxiv.org/html/2502.20110#S4.T5",
+    "status": "별도 공식 가중치 미확인",
+    "reason": "조사 문서 2.2 및 UniDepthV2 표 V·VI의 미세조정 실험. 공식 허브 배포 가중치는 범용 변형."
+  },
+  "unidepth-v2-vitl14-finetuned-kitti": {
+    "kind": "metric",
+    "camera": "RGB (자체 카메라 추정)",
+    "source": "https://arxiv.org/html/2502.20110#S4.T5",
+    "status": "별도 공식 가중치 미확인",
+    "reason": "조사 문서 2.2 및 UniDepthV2 표 V·VI의 미세조정 실험. 공식 허브 배포 가중치는 범용 변형."
+  },
+  "Metric3D-V2-Large-finetuned-nyu": {
+    "kind": "metric",
+    "camera": "RGB + 제공 fx",
+    "source": "https://github.com/YvanYin/Metric3D/blob/main/training/README.md",
+    "status": "별도 공식 가중치 미확인",
+    "reason": "조사 문서 2.2와 Metric3D v2 표 I의 ViT-L 미세조정. 공식 다운로드는 범용 체크포인트."
+  },
+  "Metric3D-V2-Giant2-finetuned-nyu": {
+    "kind": "metric",
+    "camera": "RGB + 제공 fx",
+    "source": "https://github.com/YvanYin/Metric3D/blob/main/training/README.md",
+    "status": "별도 공식 가중치 미확인",
+    "reason": "Metric3D v2 표 I의 ViT-g 미세조정. 공식 다운로드는 범용 체크포인트."
+  },
+  "Metric3D-V2-Large-finetuned-kitti": {
+    "kind": "metric",
+    "camera": "RGB + 제공 fx",
+    "source": "https://github.com/YvanYin/Metric3D/blob/main/training/README.md",
+    "status": "별도 공식 가중치 미확인",
+    "reason": "조사 문서 2.2와 Metric3D v2 표 I의 ViT-L 미세조정. 공식 다운로드는 범용 체크포인트."
+  },
+  "Metric3D-V2-Giant2-finetuned-kitti": {
+    "kind": "metric",
+    "camera": "RGB + 제공 fx",
+    "source": "https://github.com/YvanYin/Metric3D/blob/main/training/README.md",
+    "status": "별도 공식 가중치 미확인",
+    "reason": "Metric3D v2 표 I의 ViT-g 미세조정. 공식 다운로드는 범용 체크포인트."
+  },
+  "VGGT-1B-Commercial": {
+    "kind": "depth",
+    "camera": "RGB (공식 단일 뷰)",
+    "source": "https://huggingface.co/facebook/VGGT-1B-Commercial/tree/main",
+    "status": "공식 가중치 공개·접근 제한",
+    "reason": "Meta의 별도 가중치. 공식 배포처에서 계정 정보 공유 동의 및 접근 권한을 요구함."
+  },
+  "Omnidata-DPT-Large": {
+    "kind": "depth",
+    "camera": "RGB",
+    "source": "https://github.com/EPFL-VILAB/omnidata/issues/57",
+    "status": "별도 공식 가중치 미확인",
+    "reason": "문서에 DPT-Large가 언급된다. Zenodo v1·v2의 텐서 키와 형상은 모두 DPT-Hybrid."
+  },
+  "DeepFactors-ScanNet-predicted-code": {
+    "adapter": "deepfactors",
+    "args": [
+      true
+    ],
+    "kind": "metric",
+    "camera": "RGB→회색조 · RGB 예측 코드",
+    "source": "https://github.com/jczarnowski/DeepFactors/blob/master/sources/tools/decode_image.cpp"
+  }
+}

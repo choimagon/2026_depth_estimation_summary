@@ -1,0 +1,1866 @@
+{
+  "AdaBins-nyu": {
+    "NYUv2": [
+      "사용 확인",
+      "AdaBins 공개 NYU 체크포인트",
+      "https://github.com/shariqfarooq123/AdaBins"
+    ]
+  },
+  "AdaBins-kitti": {
+    "KITTI": [
+      "사용 확인",
+      "AdaBins 공개 KITTI 체크포인트",
+      "https://github.com/shariqfarooq123/AdaBins"
+    ]
+  },
+  "ZoeDepth-N": {
+    "NYUv2": [
+      "사용 확인",
+      "ZoeDepth 표 8의 M12 사전학습 및 해당 데이터 미세조정",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ],
+    "KITTI": [
+      "사용 확인",
+      "ZoeDepth 표 8의 M12 사전학습",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "ZoeDepth 부록 표 8의 M12 및 미세조정 데이터",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "ZoeDepth 부록 표 8의 M12 및 미세조정 데이터",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "ZoeDepth 부록 표 8의 M12 및 미세조정 데이터",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "ZoeDepth 부록 표 8의 M12 및 미세조정 데이터",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "ZoeDepth 부록 표 8의 M12 및 미세조정 데이터",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "ZoeDepth 부록 표 8의 M12 및 미세조정 데이터",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ]
+  },
+  "ZoeDepth-K": {
+    "NYUv2": [
+      "사용 확인",
+      "ZoeDepth 표 8의 M12 사전학습",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ],
+    "KITTI": [
+      "사용 확인",
+      "ZoeDepth 표 8의 M12 사전학습 및 해당 데이터 미세조정",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "ZoeDepth 부록 표 8의 M12 및 미세조정 데이터",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "ZoeDepth 부록 표 8의 M12 및 미세조정 데이터",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "ZoeDepth 부록 표 8의 M12 및 미세조정 데이터",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "ZoeDepth 부록 표 8의 M12 및 미세조정 데이터",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "ZoeDepth 부록 표 8의 M12 및 미세조정 데이터",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "ZoeDepth 부록 표 8의 M12 및 미세조정 데이터",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ]
+  },
+  "ZoeDepth-NK": {
+    "NYUv2": [
+      "사용 확인",
+      "ZoeDepth 표 8의 M12 사전학습 및 해당 데이터 미세조정",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ],
+    "KITTI": [
+      "사용 확인",
+      "ZoeDepth 표 8의 M12 사전학습 및 해당 데이터 미세조정",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "ZoeDepth 부록 표 8의 M12 및 미세조정 데이터",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "ZoeDepth 부록 표 8의 M12 및 미세조정 데이터",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "ZoeDepth 부록 표 8의 M12 및 미세조정 데이터",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "ZoeDepth 부록 표 8의 M12 및 미세조정 데이터",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "ZoeDepth 부록 표 8의 M12 및 미세조정 데이터",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "ZoeDepth 부록 표 8의 M12 및 미세조정 데이터",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ]
+  },
+  "DPT-Hybrid-nyu": {
+    "NYUv2": [
+      "사용 확인",
+      "공식 NYU 전용 가중치",
+      "https://github.com/isl-org/DPT"
+    ]
+  },
+  "DPT-Hybrid-kitti": {
+    "KITTI": [
+      "사용 확인",
+      "공식 KITTI 전용 가중치",
+      "https://github.com/isl-org/DPT"
+    ]
+  },
+  "Metric3D-V1-*": {
+    "DDAD": [
+      "사용 확인",
+      "Metric3D v1 보충자료 표 1의 학습 원천",
+      "https://openaccess.thecvf.com/content/ICCV2023/supplemental/Yin_Metric3D_Towards_Zero-shot_ICCV_2023_supplemental.pdf"
+    ],
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "Metric3D v1 부록 표 1 학습 데이터",
+      "https://openaccess.thecvf.com/content/ICCV2023/supplemental/Yin_Metric3D_Towards_Zero-shot_ICCV_2023_supplemental.pdf#page=1"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "Metric3D v1 부록 표 1 학습 데이터",
+      "https://openaccess.thecvf.com/content/ICCV2023/supplemental/Yin_Metric3D_Towards_Zero-shot_ICCV_2023_supplemental.pdf#page=1"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "Metric3D v1 부록 표 1 학습 데이터",
+      "https://openaccess.thecvf.com/content/ICCV2023/supplemental/Yin_Metric3D_Towards_Zero-shot_ICCV_2023_supplemental.pdf#page=1"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "Metric3D v1 부록 표 1 학습 데이터",
+      "https://openaccess.thecvf.com/content/ICCV2023/supplemental/Yin_Metric3D_Towards_Zero-shot_ICCV_2023_supplemental.pdf#page=1"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "Metric3D v1 부록 표 1 학습 데이터",
+      "https://openaccess.thecvf.com/content/ICCV2023/supplemental/Yin_Metric3D_Towards_Zero-shot_ICCV_2023_supplemental.pdf#page=1"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "Metric3D v1 부록 표 1 학습 데이터",
+      "https://openaccess.thecvf.com/content/ICCV2023/supplemental/Yin_Metric3D_Towards_Zero-shot_ICCV_2023_supplemental.pdf#page=1"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "Metric3D v1 부록 표 1 학습 데이터",
+      "https://openaccess.thecvf.com/content/ICCV2023/supplemental/Yin_Metric3D_Towards_Zero-shot_ICCV_2023_supplemental.pdf#page=1"
+    ]
+  },
+  "Metric3D-V2-*": {
+    "DDAD": [
+      "사용 확인",
+      "Metric3D v2 표 V의 학습 원천",
+      "https://arxiv.org/html/2404.15506#S4.T5"
+    ]
+  },
+  "DA3METRIC-LARGE": {
+    "DDAD": [
+      "사용 확인",
+      "DA3 기술 보고서의 metric branch 학습 데이터",
+      "https://arxiv.org/html/2511.10647#S4.SS4"
+    ]
+  },
+  "DA3NESTED-*": {
+    "DDAD": [
+      "사용 확인",
+      "Nested의 metric branch 학습 데이터",
+      "https://arxiv.org/html/2511.10647#S4.SS4"
+    ]
+  },
+  "Laina-NYU": {
+    "NYUv2": [
+      "사용 확인",
+      "Laina NYU ResNet-UpProj",
+      "https://github.com/irolaina/FCRN-DepthPrediction"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "Laina 원 논문 §4의 NYUv2 및 Make3D 개별 모델 학습",
+      "https://arxiv.org/pdf/1606.00373#page=6"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "Laina 원 논문 §4의 NYUv2 및 Make3D 개별 모델 학습",
+      "https://arxiv.org/pdf/1606.00373#page=6"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "Laina 원 논문 §4의 NYUv2 및 Make3D 개별 모델 학습",
+      "https://arxiv.org/pdf/1606.00373#page=6"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "Laina 원 논문 §4의 NYUv2 및 Make3D 개별 모델 학습",
+      "https://arxiv.org/pdf/1606.00373#page=6"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "Laina 원 논문 §4의 NYUv2 및 Make3D 개별 모델 학습",
+      "https://arxiv.org/pdf/1606.00373#page=6"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "Laina 원 논문 §4의 NYUv2 및 Make3D 개별 모델 학습",
+      "https://arxiv.org/pdf/1606.00373#page=6"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "Laina 원 논문 §4의 NYUv2 및 Make3D 개별 모델 학습",
+      "https://arxiv.org/pdf/1606.00373#page=6"
+    ]
+  },
+  "MiDaS-dpt_beit*": {
+    "NYUv2": [
+      "사용 확인",
+      "MiDaS 3.1의 M12 학습 데이터",
+      "https://arxiv.org/abs/2307.14460"
+    ],
+    "KITTI": [
+      "사용 확인",
+      "MiDaS 3.1의 M12 학습 데이터",
+      "https://arxiv.org/abs/2307.14460"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 §3.3 및 표 1의 5+12 학습 데이터",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 §3.3 및 표 1의 5+12 학습 데이터",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 §3.3 및 표 1의 5+12 학습 데이터",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 §3.3 및 표 1의 5+12 학습 데이터",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 §3.3 및 표 1의 5+12 학습 데이터",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 §3.3 및 표 1의 5+12 학습 데이터",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ]
+  },
+  "MiDaS-dpt_swin*": {
+    "NYUv2": [
+      "사용 확인",
+      "MiDaS 3.1의 M12 학습 데이터",
+      "https://arxiv.org/abs/2307.14460"
+    ],
+    "KITTI": [
+      "사용 확인",
+      "MiDaS 3.1의 M12 학습 데이터",
+      "https://arxiv.org/abs/2307.14460"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 §3.3 및 표 1의 5+12 학습 데이터",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 §3.3 및 표 1의 5+12 학습 데이터",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 §3.3 및 표 1의 5+12 학습 데이터",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 §3.3 및 표 1의 5+12 학습 데이터",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 §3.3 및 표 1의 5+12 학습 데이터",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 §3.3 및 표 1의 5+12 학습 데이터",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ]
+  },
+  "MiDaS-dpt_next*": {
+    "NYUv2": [
+      "사용 확인",
+      "MiDaS 3.1의 M12 학습 데이터",
+      "https://arxiv.org/abs/2307.14460"
+    ],
+    "KITTI": [
+      "사용 확인",
+      "MiDaS 3.1의 M12 학습 데이터",
+      "https://arxiv.org/abs/2307.14460"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 §3.3 및 표 1의 5+12 학습 데이터",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 §3.3 및 표 1의 5+12 학습 데이터",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 §3.3 및 표 1의 5+12 학습 데이터",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 §3.3 및 표 1의 5+12 학습 데이터",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 §3.3 및 표 1의 5+12 학습 데이터",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 §3.3 및 표 1의 5+12 학습 데이터",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ]
+  },
+  "MiDaS-dpt_levit*": {
+    "NYUv2": [
+      "사용 확인",
+      "MiDaS 3.1의 M12 학습 데이터",
+      "https://arxiv.org/abs/2307.14460"
+    ],
+    "KITTI": [
+      "사용 확인",
+      "MiDaS 3.1의 M12 학습 데이터",
+      "https://arxiv.org/abs/2307.14460"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 §3.3 및 표 1의 5+12 학습 데이터",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 §3.3 및 표 1의 5+12 학습 데이터",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 §3.3 및 표 1의 5+12 학습 데이터",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 §3.3 및 표 1의 5+12 학습 데이터",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 §3.3 및 표 1의 5+12 학습 데이터",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 §3.3 및 표 1의 5+12 학습 데이터",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ]
+  },
+  "DA-V1-metric-indoor": {
+    "NYUv2": [
+      "사용 확인",
+      "Depth Anything V1 공식 미세조정",
+      "https://github.com/LiheYoung/Depth-Anything/tree/main/metric_depth"
+    ]
+  },
+  "DA-V1-metric-outdoor": {
+    "KITTI": [
+      "사용 확인",
+      "Depth Anything V1 공식 미세조정",
+      "https://github.com/LiheYoung/Depth-Anything/tree/main/metric_depth"
+    ]
+  },
+  "DA-V2-Large-finetuned-nyu": {
+    "NYUv2": [
+      "사용 확인",
+      "Depth Anything V2 표 4의 실제 데이터 미세조정 실험",
+      "https://arxiv.org/html/2406.09414#S7.T4"
+    ]
+  },
+  "DA-V2-Large-finetuned-kitti": {
+    "KITTI": [
+      "사용 확인",
+      "Depth Anything V2 표 4의 실제 데이터 미세조정 실험",
+      "https://arxiv.org/html/2406.09414#S7.T4"
+    ]
+  },
+  "unidepth-v2-vitl14-finetuned-nyu": {
+    "NYUv2": [
+      "사용 확인",
+      "조사 문서 2.2의 해당 데이터 미세조정 실험",
+      "https://arxiv.org/html/2502.20110#S4.T5"
+    ]
+  },
+  "unidepth-v2-vitl14-finetuned-kitti": {
+    "KITTI": [
+      "사용 확인",
+      "조사 문서 2.2의 해당 데이터 미세조정 실험",
+      "https://arxiv.org/html/2502.20110#S4.T5"
+    ]
+  },
+  "unidepth-v1-*": {
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "UniDepth v1 보충자료 표 12의 공개 학습 목록",
+      "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Piccinelli_UniDepth_Universal_Monocular_CVPR_2024_supplemental.pdf#page=3"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "UniDepth v1 보충자료 표 12의 공개 학습 목록",
+      "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Piccinelli_UniDepth_Universal_Monocular_CVPR_2024_supplemental.pdf#page=3"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "UniDepth v1 보충자료 표 12의 공개 학습 목록",
+      "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Piccinelli_UniDepth_Universal_Monocular_CVPR_2024_supplemental.pdf#page=3"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "UniDepth v1 보충자료 표 12의 공개 학습 목록",
+      "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Piccinelli_UniDepth_Universal_Monocular_CVPR_2024_supplemental.pdf#page=3"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "UniDepth v1 보충자료 표 12의 공개 학습 목록",
+      "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Piccinelli_UniDepth_Universal_Monocular_CVPR_2024_supplemental.pdf#page=3"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "UniDepth v1 보충자료 표 12의 공개 학습 목록",
+      "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Piccinelli_UniDepth_Universal_Monocular_CVPR_2024_supplemental.pdf#page=3"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "UniDepth v1 보충자료 표 12의 공개 학습 목록",
+      "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Piccinelli_UniDepth_Universal_Monocular_CVPR_2024_supplemental.pdf#page=3"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "UniDepth v1 보충자료 표 12의 공개 학습 목록",
+      "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Piccinelli_UniDepth_Universal_Monocular_CVPR_2024_supplemental.pdf#page=3"
+    ]
+  },
+  "unidepth-v2-vit*": {
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "UniDepth v2 §IV-A의 23개 공개 학습 데이터와 범용 체크포인트",
+      "https://arxiv.org/html/2502.20110#S4.SS1"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "UniDepth v2 §IV-A의 23개 공개 학습 데이터와 범용 체크포인트",
+      "https://arxiv.org/html/2502.20110#S4.SS1"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "UniDepth v2 §IV-A의 23개 공개 학습 데이터와 범용 체크포인트",
+      "https://arxiv.org/html/2502.20110#S4.SS1"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "UniDepth v2 §IV-A의 23개 공개 학습 데이터와 범용 체크포인트",
+      "https://arxiv.org/html/2502.20110#S4.SS1"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "UniDepth v2 §IV-A의 23개 공개 학습 데이터와 범용 체크포인트",
+      "https://arxiv.org/html/2502.20110#S4.SS1"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "UniDepth v2 §IV-A의 23개 공개 학습 데이터와 범용 체크포인트",
+      "https://arxiv.org/html/2502.20110#S4.SS1"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "UniDepth v2 §IV-A의 23개 공개 학습 데이터와 범용 체크포인트",
+      "https://arxiv.org/html/2502.20110#S4.SS1"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "UniDepth v2 §IV-A의 23개 공개 학습 데이터와 범용 체크포인트",
+      "https://arxiv.org/html/2502.20110#S4.SS1"
+    ]
+  },
+  "Depth-Pro-RGB": {
+    "NYUv2": [
+      "평가용 명시",
+      "Depth Pro 부록 C.3의 평가 데이터 목록",
+      "https://arxiv.org/html/2410.02073#A3.SS3"
+    ],
+    "KITTI": [
+      "평가용 명시",
+      "Depth Pro 부록 C.3의 평가 데이터 목록",
+      "https://arxiv.org/html/2410.02073#A3.SS3"
+    ],
+    "iBims-1": [
+      "평가용 명시",
+      "Depth Pro 부록 C.3의 평가 데이터 목록",
+      "https://arxiv.org/html/2410.02073#A3.SS3"
+    ],
+    "ETH3D": [
+      "평가용 명시",
+      "Depth Pro 부록 C.3의 평가 데이터 목록",
+      "https://arxiv.org/html/2410.02073#A3.SS3"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "Depth Pro 부록 표 16·17의 공개 학습 데이터",
+      "https://arxiv.org/html/2410.02073#A3.SS3"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "Depth Pro 부록 표 16·17의 공개 학습 데이터",
+      "https://arxiv.org/html/2410.02073#A3.SS3"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "Depth Pro 부록 표 16·17의 공개 학습 데이터",
+      "https://arxiv.org/html/2410.02073#A3.SS3"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "Depth Pro 부록 표 16·17의 공개 학습 데이터",
+      "https://arxiv.org/html/2410.02073#A3.SS3"
+    ]
+  },
+  "Metric3D-V2-Large-finetuned-nyu": {
+    "NYUv2": [
+      "사용 확인",
+      "Metric3D v2 표 I의 해당 데이터 미세조정 실험",
+      "https://arxiv.org/html/2404.15506#S4.T1"
+    ]
+  },
+  "Metric3D-V2-Giant2-finetuned-nyu": {
+    "NYUv2": [
+      "사용 확인",
+      "Metric3D v2 표 I의 해당 데이터 미세조정 실험",
+      "https://arxiv.org/html/2404.15506#S4.T1"
+    ]
+  },
+  "Metric3D-V2-Large-finetuned-kitti": {
+    "KITTI": [
+      "사용 확인",
+      "Metric3D v2 표 I의 해당 데이터 미세조정 실험",
+      "https://arxiv.org/html/2404.15506#S4.T1"
+    ]
+  },
+  "Metric3D-V2-Giant2-finetuned-kitti": {
+    "KITTI": [
+      "사용 확인",
+      "Metric3D v2 표 I의 해당 데이터 미세조정 실험",
+      "https://arxiv.org/html/2404.15506#S4.T1"
+    ]
+  },
+  "moge-vitl": {
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "MoGe 부록 B.1 표 5 학습 데이터",
+      "https://arxiv.org/html/2410.19115#A2.SS1"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "MoGe 부록 B.1 표 5 학습 데이터",
+      "https://arxiv.org/html/2410.19115#A2.SS1"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "MoGe 부록 B.1 표 5 학습 데이터",
+      "https://arxiv.org/html/2410.19115#A2.SS1"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "MoGe 부록 B.1 표 5 학습 데이터",
+      "https://arxiv.org/html/2410.19115#A2.SS1"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "MoGe 부록 B.1 표 5 학습 데이터",
+      "https://arxiv.org/html/2410.19115#A2.SS1"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "MoGe 부록 B.1 표 5 학습 데이터",
+      "https://arxiv.org/html/2410.19115#A2.SS1"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "MoGe 부록 B.1 표 5 학습 데이터",
+      "https://arxiv.org/html/2410.19115#A2.SS1"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "MoGe 부록 B.1 표 5 학습 데이터",
+      "https://arxiv.org/html/2410.19115#A2.SS1"
+    ]
+  },
+  "moge-2-*": {
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "MoGe-2 부록 A.2 표 A.1 학습 데이터",
+      "https://arxiv.org/html/2507.02546#A1.SS2"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "MoGe-2 부록 A.2 표 A.1 학습 데이터",
+      "https://arxiv.org/html/2507.02546#A1.SS2"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "MoGe-2 부록 A.2 표 A.1 학습 데이터",
+      "https://arxiv.org/html/2507.02546#A1.SS2"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "MoGe-2 부록 A.2 표 A.1 학습 데이터",
+      "https://arxiv.org/html/2507.02546#A1.SS2"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "MoGe-2 부록 A.2 표 A.1 학습 데이터",
+      "https://arxiv.org/html/2507.02546#A1.SS2"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "MoGe-2 부록 A.2 표 A.1 학습 데이터",
+      "https://arxiv.org/html/2507.02546#A1.SS2"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "MoGe-2 부록 A.2 표 A.1 학습 데이터",
+      "https://arxiv.org/html/2507.02546#A1.SS2"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "MoGe-2 부록 A.2 표 A.1 학습 데이터",
+      "https://arxiv.org/html/2507.02546#A1.SS2"
+    ]
+  },
+  "DA-V1-Small": {
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V1 표 1 깊이 학습 데이터",
+      "https://arxiv.org/html/2401.10891#S3.T1"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V1 표 1 깊이 학습 데이터",
+      "https://arxiv.org/html/2401.10891#S3.T1"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V1 표 1 깊이 학습 데이터",
+      "https://arxiv.org/html/2401.10891#S3.T1"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V1 표 1 깊이 학습 데이터",
+      "https://arxiv.org/html/2401.10891#S3.T1"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V1 표 1 깊이 학습 데이터",
+      "https://arxiv.org/html/2401.10891#S3.T1"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V1 표 1 깊이 학습 데이터",
+      "https://arxiv.org/html/2401.10891#S3.T1"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V1 표 1 깊이 학습 데이터",
+      "https://arxiv.org/html/2401.10891#S3.T1"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V1 표 1 깊이 학습 데이터",
+      "https://arxiv.org/html/2401.10891#S3.T1"
+    ]
+  },
+  "DA-V1-Base": {
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V1 표 1 깊이 학습 데이터",
+      "https://arxiv.org/html/2401.10891#S3.T1"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V1 표 1 깊이 학습 데이터",
+      "https://arxiv.org/html/2401.10891#S3.T1"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V1 표 1 깊이 학습 데이터",
+      "https://arxiv.org/html/2401.10891#S3.T1"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V1 표 1 깊이 학습 데이터",
+      "https://arxiv.org/html/2401.10891#S3.T1"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V1 표 1 깊이 학습 데이터",
+      "https://arxiv.org/html/2401.10891#S3.T1"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V1 표 1 깊이 학습 데이터",
+      "https://arxiv.org/html/2401.10891#S3.T1"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V1 표 1 깊이 학습 데이터",
+      "https://arxiv.org/html/2401.10891#S3.T1"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V1 표 1 깊이 학습 데이터",
+      "https://arxiv.org/html/2401.10891#S3.T1"
+    ]
+  },
+  "DA-V1-Large": {
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V1 표 1 깊이 학습 데이터",
+      "https://arxiv.org/html/2401.10891#S3.T1"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V1 표 1 깊이 학습 데이터",
+      "https://arxiv.org/html/2401.10891#S3.T1"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V1 표 1 깊이 학습 데이터",
+      "https://arxiv.org/html/2401.10891#S3.T1"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V1 표 1 깊이 학습 데이터",
+      "https://arxiv.org/html/2401.10891#S3.T1"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V1 표 1 깊이 학습 데이터",
+      "https://arxiv.org/html/2401.10891#S3.T1"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V1 표 1 깊이 학습 데이터",
+      "https://arxiv.org/html/2401.10891#S3.T1"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V1 표 1 깊이 학습 데이터",
+      "https://arxiv.org/html/2401.10891#S3.T1"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V1 표 1 깊이 학습 데이터",
+      "https://arxiv.org/html/2401.10891#S3.T1"
+    ]
+  },
+  "DA-V2-Giant": {
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터",
+      "https://arxiv.org/html/2406.09414#S5.SS2"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터",
+      "https://arxiv.org/html/2406.09414#S5.SS2"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터",
+      "https://arxiv.org/html/2406.09414#S5.SS2"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터",
+      "https://arxiv.org/html/2406.09414#S5.SS2"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터",
+      "https://arxiv.org/html/2406.09414#S5.SS2"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터",
+      "https://arxiv.org/html/2406.09414#S5.SS2"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터",
+      "https://arxiv.org/html/2406.09414#S5.SS2"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터",
+      "https://arxiv.org/html/2406.09414#S5.SS2"
+    ]
+  },
+  "Metric3D-V2-Small": {
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "Metric3D v2 부록 A 학습 데이터",
+      "https://arxiv.org/html/2404.15506#A1"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "Metric3D v2 부록 A 학습 데이터",
+      "https://arxiv.org/html/2404.15506#A1"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "Metric3D v2 부록 A 학습 데이터",
+      "https://arxiv.org/html/2404.15506#A1"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "Metric3D v2 부록 A 학습 데이터",
+      "https://arxiv.org/html/2404.15506#A1"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "Metric3D v2 부록 A 학습 데이터",
+      "https://arxiv.org/html/2404.15506#A1"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "Metric3D v2 부록 A 학습 데이터",
+      "https://arxiv.org/html/2404.15506#A1"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "Metric3D v2 부록 A 학습 데이터",
+      "https://arxiv.org/html/2404.15506#A1"
+    ]
+  },
+  "Metric3D-V2-Large": {
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "Metric3D v2 부록 A 학습 데이터",
+      "https://arxiv.org/html/2404.15506#A1"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "Metric3D v2 부록 A 학습 데이터",
+      "https://arxiv.org/html/2404.15506#A1"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "Metric3D v2 부록 A 학습 데이터",
+      "https://arxiv.org/html/2404.15506#A1"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "Metric3D v2 부록 A 학습 데이터",
+      "https://arxiv.org/html/2404.15506#A1"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "Metric3D v2 부록 A 학습 데이터",
+      "https://arxiv.org/html/2404.15506#A1"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "Metric3D v2 부록 A 학습 데이터",
+      "https://arxiv.org/html/2404.15506#A1"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "Metric3D v2 부록 A 학습 데이터",
+      "https://arxiv.org/html/2404.15506#A1"
+    ]
+  },
+  "Metric3D-V2-Giant2": {
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "Metric3D v2 부록 A 학습 데이터",
+      "https://arxiv.org/html/2404.15506#A1"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "Metric3D v2 부록 A 학습 데이터",
+      "https://arxiv.org/html/2404.15506#A1"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "Metric3D v2 부록 A 학습 데이터",
+      "https://arxiv.org/html/2404.15506#A1"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "Metric3D v2 부록 A 학습 데이터",
+      "https://arxiv.org/html/2404.15506#A1"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "Metric3D v2 부록 A 학습 데이터",
+      "https://arxiv.org/html/2404.15506#A1"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "Metric3D v2 부록 A 학습 데이터",
+      "https://arxiv.org/html/2404.15506#A1"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "Metric3D v2 부록 A 학습 데이터",
+      "https://arxiv.org/html/2404.15506#A1"
+    ]
+  },
+  "MiDaS-dpt_large_384": {
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 논문의 v3.0 3+10 데이터 목록",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 논문의 v3.0 3+10 데이터 목록",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 논문의 v3.0 3+10 데이터 목록",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 논문의 v3.0 3+10 데이터 목록",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 논문의 v3.0 3+10 데이터 목록",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 논문의 v3.0 3+10 데이터 목록",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 논문의 v3.0 3+10 데이터 목록",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 논문의 v3.0 3+10 데이터 목록",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ]
+  },
+  "MiDaS-dpt_hybrid_384": {
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 논문의 v3.0 3+10 데이터 목록",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 논문의 v3.0 3+10 데이터 목록",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 논문의 v3.0 3+10 데이터 목록",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 논문의 v3.0 3+10 데이터 목록",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 논문의 v3.0 3+10 데이터 목록",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 논문의 v3.0 3+10 데이터 목록",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 논문의 v3.0 3+10 데이터 목록",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "MiDaS v3.1 논문의 v3.0 3+10 데이터 목록",
+      "https://arxiv.org/html/2307.14460#S3.SS3"
+    ]
+  },
+  "DeepFactors-ScanNet*": {
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "DeepFactors 공식 배포 체크포인트의 ScanNet 학습 명시",
+      "https://github.com/jczarnowski/DeepFactors"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "DeepFactors 공식 배포 체크포인트의 ScanNet 학습 명시",
+      "https://github.com/jczarnowski/DeepFactors"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "DeepFactors 공식 배포 체크포인트의 ScanNet 학습 명시",
+      "https://github.com/jczarnowski/DeepFactors"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "DeepFactors 공식 배포 체크포인트의 ScanNet 학습 명시",
+      "https://github.com/jczarnowski/DeepFactors"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "DeepFactors 공식 배포 체크포인트의 ScanNet 학습 명시",
+      "https://github.com/jczarnowski/DeepFactors"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "DeepFactors 공식 배포 체크포인트의 ScanNet 학습 명시",
+      "https://github.com/jczarnowski/DeepFactors"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "DeepFactors 공식 배포 체크포인트의 ScanNet 학습 명시",
+      "https://github.com/jczarnowski/DeepFactors"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "DeepFactors 공식 배포 체크포인트의 ScanNet 학습 명시",
+      "https://github.com/jczarnowski/DeepFactors"
+    ]
+  },
+  "DA3*": {
+    "ETH3D": [
+      "저자가 ETH3D 학습 미사용 명시",
+      "Depth Anything 3 공식 평가 코드",
+      "https://github.com/ByteDance-Seed/Depth-Anything-3/blob/main/src/depth_anything_3/utils/constants.py"
+    ]
+  },
+  "VGGT-1B": {
+    "ETH3D": [
+      "평가용 명시",
+      "VGGT 본문 표 5의 ETH3D 평가",
+      "https://arxiv.org/html/2503.11651#S4.T5"
+    ]
+  },
+  "DA-V2-Small": {
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ]
+  },
+  "DA-V2-Small-hypersim": {
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ]
+  },
+  "DA-V2-Small-vkitti": {
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ]
+  },
+  "DA-V2-Base": {
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ]
+  },
+  "DA-V2-Base-hypersim": {
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ]
+  },
+  "DA-V2-Base-vkitti": {
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ]
+  },
+  "DA-V2-Large": {
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ]
+  },
+  "DA-V2-Large-hypersim": {
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ]
+  },
+  "DA-V2-Large-vkitti": {
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "Depth Anything V2 §5.2 학습 데이터와 §7.3의 공개 미터 모델 미세조정",
+      "https://arxiv.org/html/2406.09414#S7.SS3"
+    ]
+  },
+  "Omnidata-v1": {
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "Omnidata 공식 깊이 체크포인트의 v1 및 v2 학습 원천",
+      "https://docs.omnidata.vision/pretrained.html"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "Omnidata 공식 깊이 체크포인트의 v1 및 v2 학습 원천",
+      "https://docs.omnidata.vision/pretrained.html"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "Omnidata 공식 깊이 체크포인트의 v1 및 v2 학습 원천",
+      "https://docs.omnidata.vision/pretrained.html"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "Omnidata 공식 깊이 체크포인트의 v1 및 v2 학습 원천",
+      "https://docs.omnidata.vision/pretrained.html"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "Omnidata 공식 깊이 체크포인트의 v1 및 v2 학습 원천",
+      "https://docs.omnidata.vision/pretrained.html"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "Omnidata 공식 깊이 체크포인트의 v1 및 v2 학습 원천",
+      "https://docs.omnidata.vision/pretrained.html"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "Omnidata 공식 깊이 체크포인트의 v1 및 v2 학습 원천",
+      "https://docs.omnidata.vision/pretrained.html"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "Omnidata 공식 깊이 체크포인트의 v1 및 v2 학습 원천",
+      "https://docs.omnidata.vision/pretrained.html"
+    ]
+  },
+  "Omnidata-v2": {
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "Omnidata 공식 깊이 체크포인트의 v1 및 v2 학습 원천",
+      "https://docs.omnidata.vision/pretrained.html"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "Omnidata 공식 깊이 체크포인트의 v1 및 v2 학습 원천",
+      "https://docs.omnidata.vision/pretrained.html"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "Omnidata 공식 깊이 체크포인트의 v1 및 v2 학습 원천",
+      "https://docs.omnidata.vision/pretrained.html"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "Omnidata 공식 깊이 체크포인트의 v1 및 v2 학습 원천",
+      "https://docs.omnidata.vision/pretrained.html"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "Omnidata 공식 깊이 체크포인트의 v1 및 v2 학습 원천",
+      "https://docs.omnidata.vision/pretrained.html"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "Omnidata 공식 깊이 체크포인트의 v1 및 v2 학습 원천",
+      "https://docs.omnidata.vision/pretrained.html"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "Omnidata 공식 깊이 체크포인트의 v1 및 v2 학습 원천",
+      "https://docs.omnidata.vision/pretrained.html"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "Omnidata 공식 깊이 체크포인트의 v1 및 v2 학습 원천",
+      "https://docs.omnidata.vision/pretrained.html"
+    ]
+  },
+  "MiDaS-v2-MIX5": {
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "MiDaS v2 원 논문의 5종 혼합 학습 데이터",
+      "https://arxiv.org/html/1907.01341#S3"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "MiDaS v2 원 논문의 5종 혼합 학습 데이터",
+      "https://arxiv.org/html/1907.01341#S3"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "MiDaS v2 원 논문의 5종 혼합 학습 데이터",
+      "https://arxiv.org/html/1907.01341#S3"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "MiDaS v2 원 논문의 5종 혼합 학습 데이터",
+      "https://arxiv.org/html/1907.01341#S3"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "MiDaS v2 원 논문의 5종 혼합 학습 데이터",
+      "https://arxiv.org/html/1907.01341#S3"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "MiDaS v2 원 논문의 5종 혼합 학습 데이터",
+      "https://arxiv.org/html/1907.01341#S3"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "MiDaS v2 원 논문의 5종 혼합 학습 데이터",
+      "https://arxiv.org/html/1907.01341#S3"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "MiDaS v2 원 논문의 5종 혼합 학습 데이터",
+      "https://arxiv.org/html/1907.01341#S3"
+    ]
+  },
+  "MiDaS-midas_v21_384": {
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "MiDaS v2.1 공개 학습 데이터 및 저자 평가표",
+      "https://github.com/isl-org/MiDaS/tree/v2_1"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "MiDaS v2.1 공개 학습 데이터 및 저자 평가표",
+      "https://github.com/isl-org/MiDaS/tree/v2_1"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "MiDaS v2.1 공개 학습 데이터 및 저자 평가표",
+      "https://github.com/isl-org/MiDaS/tree/v2_1"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "MiDaS v2.1 공개 학습 데이터 및 저자 평가표",
+      "https://github.com/isl-org/MiDaS/tree/v2_1"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "MiDaS v2.1 공개 학습 데이터 및 저자 평가표",
+      "https://github.com/isl-org/MiDaS/tree/v2_1"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "MiDaS v2.1 공개 학습 데이터 및 저자 평가표",
+      "https://github.com/isl-org/MiDaS/tree/v2_1"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "MiDaS v2.1 공개 학습 데이터 및 저자 평가표",
+      "https://github.com/isl-org/MiDaS/tree/v2_1"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "MiDaS v2.1 공개 학습 데이터 및 저자 평가표",
+      "https://github.com/isl-org/MiDaS/tree/v2_1"
+    ]
+  },
+  "MiDaS-midas_v21_small_256": {
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "MiDaS v2.1 공개 학습 데이터 및 저자 평가표",
+      "https://github.com/isl-org/MiDaS/tree/v2_1"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "MiDaS v2.1 공개 학습 데이터 및 저자 평가표",
+      "https://github.com/isl-org/MiDaS/tree/v2_1"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "MiDaS v2.1 공개 학습 데이터 및 저자 평가표",
+      "https://github.com/isl-org/MiDaS/tree/v2_1"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "MiDaS v2.1 공개 학습 데이터 및 저자 평가표",
+      "https://github.com/isl-org/MiDaS/tree/v2_1"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "MiDaS v2.1 공개 학습 데이터 및 저자 평가표",
+      "https://github.com/isl-org/MiDaS/tree/v2_1"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "MiDaS v2.1 공개 학습 데이터 및 저자 평가표",
+      "https://github.com/isl-org/MiDaS/tree/v2_1"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "MiDaS v2.1 공개 학습 데이터 및 저자 평가표",
+      "https://github.com/isl-org/MiDaS/tree/v2_1"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "MiDaS v2.1 공개 학습 데이터 및 저자 평가표",
+      "https://github.com/isl-org/MiDaS/tree/v2_1"
+    ]
+  },
+  "Laina-Make3D": {
+    "NYUv2": [
+      "공개 학습 목록에 없음",
+      "Laina 원 논문 §4의 NYUv2 및 Make3D 개별 모델 학습",
+      "https://arxiv.org/pdf/1606.00373#page=6"
+    ],
+    "iBims-1": [
+      "공개 학습 목록에 없음",
+      "Laina 원 논문 §4의 NYUv2 및 Make3D 개별 모델 학습",
+      "https://arxiv.org/pdf/1606.00373#page=6"
+    ],
+    "HAMMER": [
+      "공개 학습 목록에 없음",
+      "Laina 원 논문 §4의 NYUv2 및 Make3D 개별 모델 학습",
+      "https://arxiv.org/pdf/1606.00373#page=6"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록에 없음",
+      "Laina 원 논문 §4의 NYUv2 및 Make3D 개별 모델 학습",
+      "https://arxiv.org/pdf/1606.00373#page=6"
+    ],
+    "KITTI": [
+      "공개 학습 목록에 없음",
+      "Laina 원 논문 §4의 NYUv2 및 Make3D 개별 모델 학습",
+      "https://arxiv.org/pdf/1606.00373#page=6"
+    ],
+    "DDAD": [
+      "공개 학습 목록에 없음",
+      "Laina 원 논문 §4의 NYUv2 및 Make3D 개별 모델 학습",
+      "https://arxiv.org/pdf/1606.00373#page=6"
+    ],
+    "DIODE": [
+      "공개 학습 목록에 없음",
+      "Laina 원 논문 §4의 NYUv2 및 Make3D 개별 모델 학습",
+      "https://arxiv.org/pdf/1606.00373#page=6"
+    ],
+    "ETH3D": [
+      "공개 학습 목록에 없음",
+      "Laina 원 논문 §4의 NYUv2 및 Make3D 개별 모델 학습",
+      "https://arxiv.org/pdf/1606.00373#page=6"
+    ]
+  },
+  "Video-DA-vits": {
+    "NYUv2": [
+      "평가용 명시",
+      "Video Depth Anything 본문 표 2의 정적 제로샷 평가",
+      "https://arxiv.org/html/2501.12375#S4.T2"
+    ],
+    "KITTI": [
+      "평가용 명시",
+      "Video Depth Anything 본문 표 2의 정적 제로샷 평가",
+      "https://arxiv.org/html/2501.12375#S4.T2"
+    ],
+    "DIODE": [
+      "평가용 명시",
+      "Video Depth Anything 본문 표 2의 정적 제로샷 평가",
+      "https://arxiv.org/html/2501.12375#S4.T2"
+    ],
+    "ETH3D": [
+      "평가용 명시",
+      "Video Depth Anything 본문 표 2의 정적 제로샷 평가",
+      "https://arxiv.org/html/2501.12375#S4.T2"
+    ]
+  },
+  "Video-DA-vitb": {
+    "NYUv2": [
+      "평가용 명시",
+      "Video Depth Anything 본문 표 2의 정적 제로샷 평가",
+      "https://arxiv.org/html/2501.12375#S4.T2"
+    ],
+    "KITTI": [
+      "평가용 명시",
+      "Video Depth Anything 본문 표 2의 정적 제로샷 평가",
+      "https://arxiv.org/html/2501.12375#S4.T2"
+    ],
+    "DIODE": [
+      "평가용 명시",
+      "Video Depth Anything 본문 표 2의 정적 제로샷 평가",
+      "https://arxiv.org/html/2501.12375#S4.T2"
+    ],
+    "ETH3D": [
+      "평가용 명시",
+      "Video Depth Anything 본문 표 2의 정적 제로샷 평가",
+      "https://arxiv.org/html/2501.12375#S4.T2"
+    ]
+  },
+  "Video-DA-vitl": {
+    "NYUv2": [
+      "평가용 명시",
+      "Video Depth Anything 본문 표 2의 정적 제로샷 평가",
+      "https://arxiv.org/html/2501.12375#S4.T2"
+    ],
+    "KITTI": [
+      "평가용 명시",
+      "Video Depth Anything 본문 표 2의 정적 제로샷 평가",
+      "https://arxiv.org/html/2501.12375#S4.T2"
+    ],
+    "DIODE": [
+      "평가용 명시",
+      "Video Depth Anything 본문 표 2의 정적 제로샷 평가",
+      "https://arxiv.org/html/2501.12375#S4.T2"
+    ],
+    "ETH3D": [
+      "평가용 명시",
+      "Video Depth Anything 본문 표 2의 정적 제로샷 평가",
+      "https://arxiv.org/html/2501.12375#S4.T2"
+    ]
+  },
+  "MASt3R-metric": {
+    "NYUv2": [
+      "미확인",
+      "MASt3R 훈련 절의 공개 목록과 내부 비공개 데이터 포함",
+      "https://arxiv.org/html/2406.09756"
+    ],
+    "iBims-1": [
+      "미확인",
+      "MASt3R 훈련 절의 공개 목록과 내부 비공개 데이터 포함",
+      "https://arxiv.org/html/2406.09756"
+    ],
+    "HAMMER": [
+      "미확인",
+      "MASt3R 훈련 절의 공개 목록과 내부 비공개 데이터 포함",
+      "https://arxiv.org/html/2406.09756"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "미확인",
+      "MASt3R 훈련 절의 공개 목록과 내부 비공개 데이터 포함",
+      "https://arxiv.org/html/2406.09756"
+    ],
+    "KITTI": [
+      "미확인",
+      "MASt3R 훈련 절의 공개 목록과 내부 비공개 데이터 포함",
+      "https://arxiv.org/html/2406.09756"
+    ],
+    "DDAD": [
+      "미확인",
+      "MASt3R 훈련 절의 공개 목록과 내부 비공개 데이터 포함",
+      "https://arxiv.org/html/2406.09756"
+    ],
+    "DIODE": [
+      "미확인",
+      "MASt3R 훈련 절의 공개 목록과 내부 비공개 데이터 포함",
+      "https://arxiv.org/html/2406.09756"
+    ],
+    "ETH3D": [
+      "미확인",
+      "MASt3R 훈련 절의 공개 목록과 내부 비공개 데이터 포함",
+      "https://arxiv.org/html/2406.09756"
+    ]
+  }
+}

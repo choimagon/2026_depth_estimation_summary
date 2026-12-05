@@ -1,0 +1,12 @@
+{
+  "methods": [
+    "기존 네 모델은 12월 4일의 FP16 또는 혼합 정밀도 설정을 사용했다. 12월 5일에 추가한 모델은 FP32 CUDA로 측정했다. 각 수치에는 해당 정밀도와 실행 방식의 차이도 반영된다.",
+    "FlexDepth-Nano와 Small은 640×192, FD-Depth-NYU는 320×256, FD-Depth-KITTI는 640×192, Delta는 384×384, DepthART-S-relative와 MobileNet은 448×448 네트워크 입력을 사용했다. Sailor Moon은 RGB를 640×480으로 맞춘 뒤 모델 내부에서 434×322로 조정한다.",
+    "ZipDepth는 짧은 변 384 기준으로 종횡비를 유지하고 32픽셀 단위로 조정한다. Distill-Any-Depth는 짧은 변 518 기준으로 14픽셀 단위로 조정한다. DepthART 실내·실외 모델은 입력 종횡비와 카메라 내부표정을 유지해 각각 640×480, 448×448을 하한으로 조정한다.",
+    "FlexDepth, Delta, DepthART-S-mobilenet은 원본 가중치로 변환한 TorchScript를 Nano에서 실행했다. DepthART의 TinyViM 모델은 저자 코드가 제공하는 PyTorch selective scan 경로를 사용했다.",
+    "DepthART 실내·실외 모델은 PyTorch 1.10에서 쿼리를 128개씩 나눠 어텐션을 계산했다. Distill-Any-Depth도 전체 어텐션 행렬을 한 번에 계산하면 KITTI에서 시스템 메모리 부족으로 종료되어 같은 방식으로 나눠 측정했다."
+  ],
+  "missing": {
+    "MG-Mono": "평가 프로젝트에 공식 체크포인트가 없고 저자 배포 링크가 오류 117을 반환해 미측정했다."
+  }
+}

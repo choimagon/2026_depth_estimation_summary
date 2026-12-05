@@ -1,0 +1,18 @@
+2026-12-05T20:15:40 NVIDIA Tegra X1 FlexDepth-Nano
+~/mcslam-jetson-depth/lib/torch/nn/modules/module.py:1102: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at  /media/nvidia/NVME/pytorch/pytorch-v1.10.0/aten/src/ATen/native/TensorShape.cpp:2157.)
+  return forward_call(*input, **kwargs)
+NYUv2 1745.3
+iBims-1 74.0
+HAMMER 124.7
+KITTI 80.8
+DDAD 144.6
+DIODE 103.2
+ETH3D 188.9
+TUM-fr3-walking_xyz 71.8
+320x240 71.3
+640x360 67.6
+640x480 71.9
+960x540 86.6
+1280x720 101.0
+1920x1080 145.5
+3840x2160 455.9

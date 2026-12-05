@@ -1,0 +1,17 @@
+{
+  "FD-Depth-NYU": {"confirmed":["NYUv2"],"note":"저자 NYU 학습 목록과 전용 체크포인트.","source":"https://github.com/starsleep/FD-Depth/blob/main/workspace/configs/NYUV2.yaml"},
+  "FD-Depth-KITTI": {"confirmed":["KITTI"],"note":"저자 KITTI Eigen 학습 목록과 전용 체크포인트. DDAD는 전이 평가로 사용.","source":"https://github.com/starsleep/FD-Depth/blob/main/workspace/configs/KITTI.yaml"},
+  "Depth-Pro-2-S": {"confirmed":[],"note":"논문 표 7의 공개 학습 구성과 별도 FOV 학습 절을 확인했다. 내부 이미지와 Flickr 개별 이미지의 중복은 미확인.","source":"https://arxiv.org/html/2611.26603v1"},
+  "ZipDepth": {"confirmed":[],"note":"논문 및 코드에서 공개한 학습 데이터와 Depth Anything V2 증류. 학습 이미지 단위 중복은 미확인.","source":"https://zipdepth.github.io/"},
+  "FlexDepth-Nano": {"confirmed":["KITTI"],"note":"저자 KITTI 학습 가중치.","source":"https://huggingface.co/StarNew/flexdepth/tree/main/kitti/flex_n"},
+  "FlexDepth-Small": {"confirmed":["KITTI"],"note":"저자 KITTI 학습 가중치.","source":"https://huggingface.co/StarNew/flexdepth/tree/main/kitti/flex_s"},
+  "DepthART-S-relative": {"confirmed":[],"note":"논문 §3.2의 Depth Anything V2 증류 단계. 학습 이미지 단위 중복은 미확인.","source":"https://arxiv.org/html/2607.17099v1"},
+  "DepthART-S-indoor": {"confirmed":["NYUv2"],"note":"논문 §3.3 및 §4의 NYUD v2 카메라 조건 미세조정.","source":"https://arxiv.org/html/2607.17099v1"},
+  "DepthART-S-outdoor": {"confirmed":["KITTI"],"note":"논문 §3.3 및 §4의 KITTI 카메라 조건 미세조정.","source":"https://arxiv.org/html/2607.17099v1"},
+  "DepthART-S-mobilenet": {"confirmed":[],"note":"저자 MobileNetV4-S 상대 모델. 이 체크포인트의 전체 학습 구성은 미확인.","source":"https://github.com/xuefeng-cvr/DepthART"},
+  "Distill-Any-Depth-Small": {"confirmed":[],"note":"공개 Small은 다중 교사 증류. 논문의 자체 무라벨 학습 소스와 교사 사용을 확인했다. 개별 Small 이미지 단위 중복은 미확인.","source":"https://arxiv.org/abs/2502.19204"},
+  "Delta": {"confirmed":[],"note":"공식 논문 및 코드의 Depth Anything V2 증류. 배포된 학생 가중치의 평가 이미지 중복은 미확인.","source":"https://doi.org/10.5281/zenodo.23856641"},
+  "MG-Mono": {"confirmed":["KITTI"],"note":"저자 공개 평가 모델 설명 및 KITTI 학습 코드. 실제 가중치 파일은 미확보.","source":"https://github.com/PENGFly2022/MGMono"},
+  "UniK3D-S": {"confirmed":[],"note":"CVPR 부록 표 12에 공개 ViT-S 계열의 학습 데이터가 명시된다. NYU·KITTI 별도 미세조정 실험과 공개 일반 모델을 구분했다.","source":"https://openaccess.thecvf.com/content/CVPR2025/supplemental/Piccinelli_UniK3D_Universal_Camera_CVPR_2025_supplemental.pdf"},
+  "LPCVC-Sailor-Moon": {"confirmed":[],"note":"대회 팀 저장소는 계열 및 해상도 변경을 공개했다. 팀 체크포인트 학습 목록은 미확인.","source":"https://github.com/chen7545/LPCVC2025_SailorMoon_Track3"}
+}

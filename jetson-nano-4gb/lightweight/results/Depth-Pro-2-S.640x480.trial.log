@@ -1,0 +1,47 @@
+2026-12-05T20:48:27 NVIDIA Tegra X1 Depth-Pro-2-S
+~/mcslam-jetson-depth/lib/torch/nn/modules/module.py:1102: UserWarning: floor_divide is deprecated, and will be removed in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values.
+To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor'). (Triggered internally at  /media/nvidia/NVME/pytorch/pytorch-v1.10.0/aten/src/ATen/native/BinaryOps.cpp:601.)
+  return forward_call(*input, **kwargs)
+640x480 RuntimeError('The following operation failed in the TorchScript interpreter.\nTraceback of TorchScript (most recent call last):\n  File "code/__torch__.py", line 406, in forward\n    tokens3 = torch.cat([_167, _169], 1)\n    tokens4 = torch.cat([_145, input12, _158, tokens3], -1)\n    _170 = (head).forward(tokens4, _126, _129, )\n            ~~~~~~~~~~~~~ <--- HERE\n    _171 = torch.mul(torch.sigmoid(_170), CONSTANTS.c9)\n    fov_deg = torch.add(_171, CONSTANTS.c7)\n  File "code/__torch__/depth_pro_2/network/fov.py", line 81, in forward\n    _30 = [query0, torch.add(prefix, prefix_embed), x2]\n    input4 = torch.cat(_30, 1)\n    _31 = (_1).forward((_0).forward(input4, ), )\n                        ~~~~~~~~~~~ <--- HERE\n    _32 = torch.slice(_31, 0, 0, 9223372036854775807)\n    input5 = torch.select(_32, 1, 0)\n  File "code/__torch__/timm/models/vision_transformer.py", line 24, in forward\n    attn = self.attn\n    norm1 = self.norm1\n    _0 = (attn).forward((norm1).forward(input, ), )\n                         ~~~~~~~~~~~~~~ <--- HERE\n    _1 = (ls1).forward()\n    _2 = (drop_path1).forward()\n  File "code/__torch__/timm/layers/norm/___torch_mangle_557.py", line 12, in forward\n    bias = self.bias\n    weight = self.weight\n    x = torch.layer_norm(input, [248], weight, bias, 9.9999999999999995e-07)\n        ~~~~~~~~~~~~~~~~ <--- HERE\n    return x\nRuntimeError: expected scalar type Double but found Float\n',)
+Traceback (most recent call last):
+  File "run.py", line 75, in <module>
+    for i in range(3 if group=="dataset" and name=="NYUv2" else 2 if size else 1):measure(rows[0],size)
+  File "run.py", line 38, in measure
+    if hasattr(infer,"prepare"):infer.prepare(rgb,k)
+  File "~/mcslam-light-1205/shaped.py", line 34, in prepare
+    for _ in range(2):call(rgb,k)
+  File "~/mcslam-light-1205/shaped.py", line 9, in call
+    def call(rgb,k):return loaded[1](torch.from_numpy(rgb).permute(2,0,1).cuda())
+  File "~/mcslam-jetson-depth/lib/torch/nn/modules/module.py", line 1102, in _call_impl
+    return forward_call(*input, **kwargs)
+RuntimeError: The following operation failed in the TorchScript interpreter.
+Traceback of TorchScript (most recent call last):
+  File "code/__torch__.py", line 406, in forward
+    tokens3 = torch.cat([_167, _169], 1)
+    tokens4 = torch.cat([_145, input12, _158, tokens3], -1)
+    _170 = (head).forward(tokens4, _126, _129, )
+            ~~~~~~~~~~~~~ <--- HERE
+    _171 = torch.mul(torch.sigmoid(_170), CONSTANTS.c9)
+    fov_deg = torch.add(_171, CONSTANTS.c7)
+  File "code/__torch__/depth_pro_2/network/fov.py", line 81, in forward
+    _30 = [query0, torch.add(prefix, prefix_embed), x2]
+    input4 = torch.cat(_30, 1)
+    _31 = (_1).forward((_0).forward(input4, ), )
+                        ~~~~~~~~~~~ <--- HERE
+    _32 = torch.slice(_31, 0, 0, 9223372036854775807)
+    input5 = torch.select(_32, 1, 0)
+  File "code/__torch__/timm/models/vision_transformer.py", line 24, in forward
+    attn = self.attn
+    norm1 = self.norm1
+    _0 = (attn).forward((norm1).forward(input, ), )
+                         ~~~~~~~~~~~~~~ <--- HERE
+    _1 = (ls1).forward()
+    _2 = (drop_path1).forward()
+  File "code/__torch__/timm/layers/norm/___torch_mangle_557.py", line 12, in forward
+    bias = self.bias
+    weight = self.weight
+    x = torch.layer_norm(input, [248], weight, bias, 9.9999999999999995e-07)
+        ~~~~~~~~~~~~~~~~ <--- HERE
+    return x
+RuntimeError: expected scalar type Double but found Float
+

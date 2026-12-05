@@ -1,0 +1,13 @@
+2026-12-05T20:19:50 NVIDIA Tegra X1 UniK3D-S
+Traceback (most recent call last):
+  File "run.py", line 17, in <module>
+    infer=make(model)
+  File "~/mcslam-light-1205/loading.py", line 19, in make
+    return load_other(name)
+  File "~/mcslam-light-1205/other_models.py", line 47, in load_other
+    return load_extra(name)
+  File "~/mcslam-light-1205/extra.py", line 14, in load_extra
+    net=torch.jit.load(str(root/(name+'.nano')),map_location='cuda:0').eval()
+  File "~/mcslam-jetson-depth/lib/torch/jit/_serialization.py", line 161, in load
+    cpp_module = torch._C.import_ir_module(cu, str(f), map_location, _extra_files)
+RuntimeError: version_ <= kMaxSupportedFileFormatVersionINTERNAL ASSERT FAILED at "/media/nvidia/NVME/pytorch/pytorch-v1.10.0/caffe2/serialize/inline_container.cc":147, please report a bug to PyTorch. Attempted to read a PyTorch file with version 10, but the maximum supported version for reading is 6. Your PyTorch installation may be too old.

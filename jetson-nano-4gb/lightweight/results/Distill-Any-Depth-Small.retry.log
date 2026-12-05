@@ -1,0 +1,15 @@
+2026-12-05T20:25:32 NVIDIA Tegra X1 Distill-Any-Depth-Small
+xFormers not available
+xFormers not available
+Traceback (most recent call last):
+  File "run.py", line 17, in <module>
+    infer=make(model)
+  File "~/mcslam-light-1205/loading.py", line 19, in make
+    return load_other(name)
+  File "~/mcslam-light-1205/other_models.py", line 38, in load_other
+    net=DepthAnythingV2(encoder='vits',features=64,out_channels=[48,96,192,384])
+  File "~/mcslam-light-1205/models/DistillAnyDepth/distillanydepth/depth_anything_v2/dpt.py", line 163, in __init__
+    self.depth_head = DPTHead(self.pretrained.embed_dim, features, use_bn, out_channels=out_channels, use_clstoken=use_clstoken)
+  File "~/mcslam-light-1205/models/DistillAnyDepth/distillanydepth/depth_anything_v2/dpt.py", line 88, in __init__
+    self.scratch.refinenet1 = _make_fusion_block(features, use_bn)
+NameError: name '_make_fusion_block' is not defined

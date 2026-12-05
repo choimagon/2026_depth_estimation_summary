@@ -1,0 +1,23 @@
+2026-12-05T20:19:20 NVIDIA Tegra X1 DepthART-S-indoor
+Traceback (most recent call last):
+  File "run.py", line 17, in <module>
+    infer=make(model)
+  File "~/mcslam-light-1205/loading.py", line 19, in make
+    return load_other(name)
+  File "~/mcslam-light-1205/other_models.py", line 47, in load_other
+    return load_extra(name)
+  File "~/mcslam-light-1205/extra.py", line 11, in load_extra
+    return load_art(name)
+  File "~/mcslam-light-1205/art.py", line 31, in load_art
+    from infer_image import load_model,preprocess
+  File "~/mcslam-light-1205/models/DepthART/metric/infer_image.py", line 14, in <module>
+    from model import load_model
+  File "~/mcslam-light-1205/models/DepthART/metric/model.py", line 11, in <module>
+    from network.dpt import DPTHead
+  File "~/mcslam-light-1205/models/DepthART/metric/network/dpt.py", line 7, in <module>
+    from .camera_embed import DenseCameraEmbedder
+  File "~/mcslam-light-1205/models/DepthART/metric/network/camera_embed.py", line 4, in <module>
+    from .util.geometric import generate_rays
+  File "~/mcslam-light-1205/models/DepthART/metric/network/util/geometric.py", line 5, in <module>
+    def generate_rays(camera_intrinsics: torch.Tensor, image_shape: tuple[int, int], noisy: bool = False):
+TypeError: 'type' object is not subscriptable

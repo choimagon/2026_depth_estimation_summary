@@ -1,0 +1,26 @@
+{
+  "DA-V2-Small": {
+    "state": "complete",
+    "settings": {
+      "DEPTH_FP16": "1",
+      "DEPTH_INPUT_SIZE": "392"
+    },
+    "datasets": [
+      "DDAD",
+      "DIODE"
+    ]
+  },
+  "DA-V2-Small-hypersim": {
+    "state": "complete",
+    "settings": {
+      "DEPTH_FP16": "1",
+      "DEPTH_INPUT_SIZE": "448",
+      "DEPTH_SIZE_REFERENCE": "longest"
+    },
+    "datasets": [
+      "NYUv2",
+      "iBims-1",
+      "HAMMER"
+    ]
+  }
+}

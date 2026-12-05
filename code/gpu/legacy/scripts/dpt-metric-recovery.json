@@ -1,0 +1,14 @@
+[
+  {
+    "path": "checkpoints/dpt_hybrid_kitti-cb926ef4.pt",
+    "url": "https://github.com/isl-org/DPT/releases/download/1_0/dpt_hybrid_kitti-cb926ef4.pt?download=1",
+    "size": 492747247,
+    "check_zip": true
+  },
+  {
+    "path": "checkpoints/dpt_hybrid_nyu-2ce69ec7.pt",
+    "url": "https://github.com/isl-org/DPT/releases/download/1_0/dpt_hybrid_nyu-2ce69ec7.pt?download=1",
+    "size": 492747999,
+    "check_zip": true
+  }
+]

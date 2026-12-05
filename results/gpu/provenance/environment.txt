@@ -1,0 +1,10 @@
+2026-12-05T17:57:40+09:00
+Linux 6.8.0-149-generic
+NVIDIA GeForce GTX 1660 SUPER, 595.99.02, 6144 MiB, 7.5
+{'torch': '2.7.1+cu118', 'torchvision': '0.22.1+cu118', 'numpy': '2.4.6', 'cv2': '4.12.0', 'PIL': '12.2.0', 'docx': '1.2.0'}
+3f132cfc9d63ec74daae9cbd88c40638af188a1eebf09f37ca8cbd65120e20f7  scripts/metrics.py
+3f132cfc9d63ec74daae9cbd88c40638af188a1eebf09f37ca8cbd65120e20f7  ~/depth_est_test/scripts/metrics.py
+6f1c265879ac431ea43f02866a024fbd4b99d65f9fa254b1dcb94051ad1a615d  results/data-manifest.json
+9db7f2e05c5028e85b8dbccac3a707d5f68906c5b3eadd9810dcf40bb22e610b  results/data-audit.json
+49e098c18f18aa08f1eecf17c3ad29253af79a7981633dc7a35e14d8094baaad  results/dataset-cameras.json
+3f132cfc9d63ec74daae9cbd88c40638af188a1eebf09f37ca8cbd65120e20f7  ~/depth_est_test/scripts/metrics.py

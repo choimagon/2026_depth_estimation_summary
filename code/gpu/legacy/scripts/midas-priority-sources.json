@@ -1,0 +1,16 @@
+[
+  {
+    "path": "checkpoints/dpt_swin2_tiny_256.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v3_1/dpt_swin2_tiny_256.pt?download=1",
+    "size": 172162911,
+    "reuse_prefix": true,
+    "check_zip": true
+  },
+  {
+    "path": "checkpoints/dpt_beit_base_384.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v3_1/dpt_beit_base_384.pt?download=1",
+    "size": 478198027,
+    "reuse_prefix": true,
+    "check_zip": true
+  }
+]

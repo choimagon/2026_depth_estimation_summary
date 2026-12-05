@@ -1,0 +1,54 @@
+[
+  {
+    "file": "priority/lpiccinelli--unidepth-v2-vits14/config.json",
+    "url": "https://huggingface.co/lpiccinelli/unidepth-v2-vits14/resolve/038c238f06c87b6c2f5b3749fd51fbf442b1f218/config.json"
+  },
+  {
+    "file": "priority/lpiccinelli--unidepth-v2-vits14/model.safetensors",
+    "url": "https://huggingface.co/lpiccinelli/unidepth-v2-vits14/resolve/038c238f06c87b6c2f5b3749fd51fbf442b1f218/model.safetensors",
+    "sha256": "93705cb3295dd7476b44911b8a55f5215bf74e8d5eccd27cecdb1b338270a648"
+  },
+  {
+    "file": "priority/depth-anything--DA3-SMALL/config.json",
+    "url": "https://huggingface.co/depth-anything/DA3-SMALL/resolve/e08cab65ca0ec38e7826075418411ab90cab4da3/config.json"
+  },
+  {
+    "file": "priority/depth-anything--DA3-SMALL/model.safetensors",
+    "url": "https://huggingface.co/depth-anything/DA3-SMALL/resolve/e08cab65ca0ec38e7826075418411ab90cab4da3/model.safetensors",
+    "sha256": "364492e38a3a06d221ac75da7f6621ada3f2361cd24fde11ba79091e9f40efcf"
+  },
+  {
+    "file": "priority/depth-anything--DA3METRIC-LARGE/config.json",
+    "url": "https://huggingface.co/depth-anything/DA3METRIC-LARGE/resolve/4010e39f3634a45bc60553321fb49fb760bd594e/config.json"
+  },
+  {
+    "file": "priority/depth-anything--DA3METRIC-LARGE/model.safetensors",
+    "url": "https://huggingface.co/depth-anything/DA3METRIC-LARGE/resolve/4010e39f3634a45bc60553321fb49fb760bd594e/model.safetensors",
+    "sha256": "bbea5b0b3ee389849cffa7ddae89de064a90abd2b055fc5aa99aac68db324776"
+  },
+  {
+    "file": "priority/Intel--zoedepth-nyu-kitti/config.json",
+    "url": "https://huggingface.co/Intel/zoedepth-nyu-kitti/resolve/f364d4c7936e91f465abba182208dd68142bf0ca/config.json"
+  },
+  {
+    "file": "priority/Intel--zoedepth-nyu-kitti/model.safetensors",
+    "url": "https://huggingface.co/Intel/zoedepth-nyu-kitti/resolve/f364d4c7936e91f465abba182208dd68142bf0ca/model.safetensors",
+    "sha256": "c5494fa0938f18d71e215e245472470c3aefebd7b434abd89750e5ae4008e2dc"
+  },
+  {
+    "file": "priority/Intel--zoedepth-nyu-kitti/preprocessor_config.json",
+    "url": "https://huggingface.co/Intel/zoedepth-nyu-kitti/resolve/f364d4c7936e91f465abba182208dd68142bf0ca/preprocessor_config.json"
+  },
+  {
+    "file": "priority/depth_pro.pt",
+    "url": "https://ml-site.cdn-apple.com/models/depth-pro/depth_pro.pt"
+  },
+  {
+    "file": "priority/omnidata_dpt_depth_v2.ckpt",
+    "url": "https://zenodo.org/records/10447888/files/omnidata_dpt_depth_v2.ckpt"
+  },
+  {
+    "file": "priority/omnidata_dpt_depth_v1.ckpt",
+    "url": "https://zenodo.org/records/10447888/files/omnidata_dpt_depth_v1.ckpt"
+  }
+]

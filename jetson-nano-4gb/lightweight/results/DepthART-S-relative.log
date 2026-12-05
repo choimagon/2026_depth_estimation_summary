@@ -1,0 +1,18 @@
+2026-12-05T20:11:51 NVIDIA Tegra X1 DepthART-S-relative
+~/mcslam-jetson-depth/lib/torch/nn/functional.py:3635: UserWarning: Default upsampling behavior when mode=bilinear is changed to align_corners=False since 0.4.0. Please specify align_corners=True if the old behavior is desired. See the documentation of nn.Upsample for details.
+  "See the documentation of nn.Upsample for details.".format(mode)
+NYUv2 565.0
+iBims-1 573.3
+HAMMER 579.1
+KITTI 514.5
+DDAD 739.2
+DIODE 534.3
+ETH3D 569.7
+TUM-fr3-walking_xyz 508.0
+320x240 502.8
+640x360 517.1
+640x480 522.3
+960x540 523.3
+1280x720 569.0
+1920x1080 557.6
+3840x2160 1980.8

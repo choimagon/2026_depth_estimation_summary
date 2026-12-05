@@ -1,0 +1,325 @@
+{
+  "AdaBins-nyu": {
+    "NYUv2": [
+      "사용 확인",
+      "AdaBins 공개 NYU 체크포인트",
+      "https://github.com/shariqfarooq123/AdaBins"
+    ]
+  },
+  "AdaBins-kitti": {
+    "KITTI": [
+      "사용 확인",
+      "AdaBins 공개 KITTI 체크포인트",
+      "https://github.com/shariqfarooq123/AdaBins"
+    ]
+  },
+  "ZoeDepth-N": {
+    "NYUv2": [
+      "사용 확인",
+      "ZoeDepth 표 8의 M12 사전학습 및 해당 데이터 미세조정",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ],
+    "KITTI": [
+      "사용 확인",
+      "ZoeDepth 표 8의 M12 사전학습",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ]
+  },
+  "ZoeDepth-K": {
+    "NYUv2": [
+      "사용 확인",
+      "ZoeDepth 표 8의 M12 사전학습",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ],
+    "KITTI": [
+      "사용 확인",
+      "ZoeDepth 표 8의 M12 사전학습 및 해당 데이터 미세조정",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ]
+  },
+  "ZoeDepth-NK": {
+    "NYUv2": [
+      "사용 확인",
+      "ZoeDepth 표 8의 M12 사전학습 및 해당 데이터 미세조정",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ],
+    "KITTI": [
+      "사용 확인",
+      "ZoeDepth 표 8의 M12 사전학습 및 해당 데이터 미세조정",
+      "https://arxiv.org/html/2302.12288#A2.SS2"
+    ]
+  },
+  "DPT-Hybrid-nyu": {
+    "NYUv2": [
+      "사용 확인",
+      "공식 NYU 전용 가중치",
+      "https://github.com/isl-org/DPT"
+    ]
+  },
+  "DPT-Hybrid-kitti": {
+    "KITTI": [
+      "사용 확인",
+      "공식 KITTI 전용 가중치",
+      "https://github.com/isl-org/DPT"
+    ]
+  },
+  "Metric3D-V1-*": {
+    "DDAD": [
+      "사용 확인",
+      "Metric3D v1 보충자료 표 1의 학습 원천",
+      "https://openaccess.thecvf.com/content/ICCV2023/supplemental/Yin_Metric3D_Towards_Zero-shot_ICCV_2023_supplemental.pdf"
+    ]
+  },
+  "Metric3D-V2-*": {
+    "DDAD": [
+      "사용 확인",
+      "Metric3D v2 표 I의 학습 원천",
+      "https://arxiv.org/abs/2404.15506"
+    ]
+  },
+  "DA3METRIC-LARGE": {
+    "DDAD": [
+      "사용 확인",
+      "DA3 기술 보고서의 metric branch 학습 데이터",
+      "https://depth-anything-3.github.io/assets/da3_tech_report_2025.pdf"
+    ]
+  },
+  "DA3NESTED-*": {
+    "DDAD": [
+      "사용 확인",
+      "Nested의 metric branch 학습 데이터",
+      "https://depth-anything-3.github.io/assets/da3_tech_report_2025.pdf"
+    ]
+  },
+  "Laina-NYU": {
+    "NYUv2": [
+      "사용 확인",
+      "Laina NYU ResNet-UpProj",
+      "https://github.com/irolaina/FCRN-DepthPrediction"
+    ]
+  },
+  "MiDaS-dpt_beit*": {
+    "NYUv2": [
+      "사용 확인",
+      "MiDaS 3.1의 M12 학습 데이터",
+      "https://arxiv.org/abs/2307.14460"
+    ],
+    "KITTI": [
+      "사용 확인",
+      "MiDaS 3.1의 M12 학습 데이터",
+      "https://arxiv.org/abs/2307.14460"
+    ]
+  },
+  "MiDaS-dpt_swin*": {
+    "NYUv2": [
+      "사용 확인",
+      "MiDaS 3.1의 M12 학습 데이터",
+      "https://arxiv.org/abs/2307.14460"
+    ],
+    "KITTI": [
+      "사용 확인",
+      "MiDaS 3.1의 M12 학습 데이터",
+      "https://arxiv.org/abs/2307.14460"
+    ]
+  },
+  "MiDaS-dpt_next*": {
+    "NYUv2": [
+      "사용 확인",
+      "MiDaS 3.1의 M12 학습 데이터",
+      "https://arxiv.org/abs/2307.14460"
+    ],
+    "KITTI": [
+      "사용 확인",
+      "MiDaS 3.1의 M12 학습 데이터",
+      "https://arxiv.org/abs/2307.14460"
+    ]
+  },
+  "MiDaS-dpt_levit*": {
+    "NYUv2": [
+      "사용 확인",
+      "MiDaS 3.1의 M12 학습 데이터",
+      "https://arxiv.org/abs/2307.14460"
+    ],
+    "KITTI": [
+      "사용 확인",
+      "MiDaS 3.1의 M12 학습 데이터",
+      "https://arxiv.org/abs/2307.14460"
+    ]
+  },
+  "DA-V1-metric-indoor": {
+    "NYUv2": [
+      "사용 확인",
+      "Depth Anything V1 공식 미세조정",
+      "https://github.com/LiheYoung/Depth-Anything/tree/main/metric_depth"
+    ]
+  },
+  "DA-V1-metric-outdoor": {
+    "KITTI": [
+      "사용 확인",
+      "Depth Anything V1 공식 미세조정",
+      "https://github.com/LiheYoung/Depth-Anything/tree/main/metric_depth"
+    ]
+  },
+  "DA-V2-Large-finetuned-nyu": {
+    "NYUv2": [
+      "사용 확인",
+      "조사 문서 2.2의 해당 데이터 미세조정 실험",
+      "https://arxiv.org/html/2502.20110#S4.T5"
+    ]
+  },
+  "DA-V2-Large-finetuned-kitti": {
+    "KITTI": [
+      "사용 확인",
+      "조사 문서 2.2의 해당 데이터 미세조정 실험",
+      "https://arxiv.org/html/2502.20110#S4.T5"
+    ]
+  },
+  "unidepth-v2-vitl14-finetuned-nyu": {
+    "NYUv2": [
+      "사용 확인",
+      "조사 문서 2.2의 해당 데이터 미세조정 실험",
+      "https://arxiv.org/html/2502.20110#S4.T5"
+    ]
+  },
+  "unidepth-v2-vitl14-finetuned-kitti": {
+    "KITTI": [
+      "사용 확인",
+      "조사 문서 2.2의 해당 데이터 미세조정 실험",
+      "https://arxiv.org/html/2502.20110#S4.T5"
+    ]
+  },
+  "unidepth-v1-*": {
+    "NYUv2": [
+      "공개 학습 목록 제외",
+      "UniDepth v1 보충자료 표 12의 공개 학습 목록",
+      "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Piccinelli_UniDepth_Universal_Monocular_CVPR_2024_supplemental.pdf#page=3"
+    ],
+    "iBims-1": [
+      "공개 학습 목록 제외",
+      "UniDepth v1 보충자료 표 12의 공개 학습 목록",
+      "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Piccinelli_UniDepth_Universal_Monocular_CVPR_2024_supplemental.pdf#page=3"
+    ],
+    "HAMMER": [
+      "공개 학습 목록 제외",
+      "UniDepth v1 보충자료 표 12의 공개 학습 목록",
+      "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Piccinelli_UniDepth_Universal_Monocular_CVPR_2024_supplemental.pdf#page=3"
+    ],
+    "KITTI": [
+      "공개 학습 목록 제외",
+      "UniDepth v1 보충자료 표 12의 공개 학습 목록",
+      "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Piccinelli_UniDepth_Universal_Monocular_CVPR_2024_supplemental.pdf#page=3"
+    ],
+    "DDAD": [
+      "공개 학습 목록 제외",
+      "UniDepth v1 보충자료 표 12의 공개 학습 목록",
+      "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Piccinelli_UniDepth_Universal_Monocular_CVPR_2024_supplemental.pdf#page=3"
+    ],
+    "DIODE": [
+      "공개 학습 목록 제외",
+      "UniDepth v1 보충자료 표 12의 공개 학습 목록",
+      "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Piccinelli_UniDepth_Universal_Monocular_CVPR_2024_supplemental.pdf#page=3"
+    ],
+    "ETH3D": [
+      "공개 학습 목록 제외",
+      "UniDepth v1 보충자료 표 12의 공개 학습 목록",
+      "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Piccinelli_UniDepth_Universal_Monocular_CVPR_2024_supplemental.pdf#page=3"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록 제외",
+      "UniDepth v1 보충자료 표 12의 공개 학습 목록",
+      "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Piccinelli_UniDepth_Universal_Monocular_CVPR_2024_supplemental.pdf#page=3"
+    ]
+  },
+  "unidepth-v2-vit*": {
+    "NYUv2": [
+      "공개 학습 목록 제외",
+      "UniDepth v2 §IV-A의 23개 공개 학습 데이터와 범용 체크포인트",
+      "https://arxiv.org/html/2502.20110#S4.SS1"
+    ],
+    "iBims-1": [
+      "공개 학습 목록 제외",
+      "UniDepth v2 §IV-A의 23개 공개 학습 데이터와 범용 체크포인트",
+      "https://arxiv.org/html/2502.20110#S4.SS1"
+    ],
+    "HAMMER": [
+      "공개 학습 목록 제외",
+      "UniDepth v2 §IV-A의 23개 공개 학습 데이터와 범용 체크포인트",
+      "https://arxiv.org/html/2502.20110#S4.SS1"
+    ],
+    "KITTI": [
+      "공개 학습 목록 제외",
+      "UniDepth v2 §IV-A의 23개 공개 학습 데이터와 범용 체크포인트",
+      "https://arxiv.org/html/2502.20110#S4.SS1"
+    ],
+    "DDAD": [
+      "공개 학습 목록 제외",
+      "UniDepth v2 §IV-A의 23개 공개 학습 데이터와 범용 체크포인트",
+      "https://arxiv.org/html/2502.20110#S4.SS1"
+    ],
+    "DIODE": [
+      "공개 학습 목록 제외",
+      "UniDepth v2 §IV-A의 23개 공개 학습 데이터와 범용 체크포인트",
+      "https://arxiv.org/html/2502.20110#S4.SS1"
+    ],
+    "ETH3D": [
+      "공개 학습 목록 제외",
+      "UniDepth v2 §IV-A의 23개 공개 학습 데이터와 범용 체크포인트",
+      "https://arxiv.org/html/2502.20110#S4.SS1"
+    ],
+    "TUM-fr3-walking_xyz": [
+      "공개 학습 목록 제외",
+      "UniDepth v2 §IV-A의 23개 공개 학습 데이터와 범용 체크포인트",
+      "https://arxiv.org/html/2502.20110#S4.SS1"
+    ]
+  },
+  "Depth-Pro-RGB": {
+    "NYUv2": [
+      "평가용 명시",
+      "Depth Pro 부록 C.3의 평가 데이터 목록",
+      "https://arxiv.org/html/2410.02073#A3.SS3"
+    ],
+    "KITTI": [
+      "평가용 명시",
+      "Depth Pro 부록 C.3의 평가 데이터 목록",
+      "https://arxiv.org/html/2410.02073#A3.SS3"
+    ],
+    "iBims-1": [
+      "평가용 명시",
+      "Depth Pro 부록 C.3의 평가 데이터 목록",
+      "https://arxiv.org/html/2410.02073#A3.SS3"
+    ],
+    "ETH3D": [
+      "평가용 명시",
+      "Depth Pro 부록 C.3의 평가 데이터 목록",
+      "https://arxiv.org/html/2410.02073#A3.SS3"
+    ]
+  },
+  "Metric3D-V2-Large-finetuned-nyu": {
+    "NYUv2": [
+      "사용 확인",
+      "Metric3D v2 표 I의 해당 데이터 미세조정 실험",
+      "https://arxiv.org/html/2404.15506#S4.T1"
+    ]
+  },
+  "Metric3D-V2-Giant2-finetuned-nyu": {
+    "NYUv2": [
+      "사용 확인",
+      "Metric3D v2 표 I의 해당 데이터 미세조정 실험",
+      "https://arxiv.org/html/2404.15506#S4.T1"
+    ]
+  },
+  "Metric3D-V2-Large-finetuned-kitti": {
+    "KITTI": [
+      "사용 확인",
+      "Metric3D v2 표 I의 해당 데이터 미세조정 실험",
+      "https://arxiv.org/html/2404.15506#S4.T1"
+    ]
+  },
+  "Metric3D-V2-Giant2-finetuned-kitti": {
+    "KITTI": [
+      "사용 확인",
+      "Metric3D v2 표 I의 해당 데이터 미세조정 실험",
+      "https://arxiv.org/html/2404.15506#S4.T1"
+    ]
+  }
+}

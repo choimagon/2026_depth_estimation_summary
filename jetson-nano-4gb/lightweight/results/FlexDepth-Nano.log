@@ -1,0 +1,31 @@
+2026-12-05T20:10:14 NVIDIA Tegra X1 FlexDepth-Nano
+terminate called after throwing an instance of 'c10::Error'
+  what():  isTuple()INTERNAL ASSERT FAILED at "/media/nvidia/NVME/pytorch/pytorch-v1.10.0/aten/src/ATen/core/ivalue_inl.h":1400, please report a bug to PyTorch. Expected Tuple but got String
+Exception raised from toTuple at /media/nvidia/NVME/pytorch/pytorch-v1.10.0/aten/src/ATen/core/ivalue_inl.h:1400 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xa0 (0x7f70dc0508 in ~/mcslam-jetson-depth/lib/torch/lib/libc10.so)
+frame #1: c10::detail::torchCheckFail(char const*, char const*, unsigned int, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) + 0xb4 (0x7f70dbc85c in ~/mcslam-jetson-depth/lib/torch/lib/libc10.so)
+frame #2: c10::detail::torchInternalAssertFail(char const*, char const*, unsigned int, char const*, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) + 0x5c (0x7f70dbe204 in ~/mcslam-jetson-depth/lib/torch/lib/libc10.so)
+frame #3: <unknown function> + 0x31e5ac8 (0x7f8b5c5ac8 in ~/mcslam-jetson-depth/lib/torch/lib/libtorch_cpu.so)
+frame #4: <unknown function> + 0x31e6f10 (0x7f8b5c6f10 in ~/mcslam-jetson-depth/lib/torch/lib/libtorch_cpu.so)
+frame #5: torch::jit::SourceRange::highlight(std::ostream&) const + 0x54 (0x7f88fca2e4 in ~/mcslam-jetson-depth/lib/torch/lib/libtorch_cpu.so)
+frame #6: torch::jit::ErrorReport::what() const + 0x254 (0x7f88fb0a34 in ~/mcslam-jetson-depth/lib/torch/lib/libtorch_cpu.so)
+frame #7: <unknown function> + 0x2a1100 (0x7f8d876100 in ~/mcslam-jetson-depth/lib/torch/lib/libtorch_python.so)
+frame #8: <unknown function> + 0x2b0628 (0x7f8d885628 in ~/mcslam-jetson-depth/lib/torch/lib/libtorch_python.so)
+<omitting python frames>
+frame #10: python3() [0x52ca48]
+frame #12: python3() [0x52c0e0]
+frame #13: python3() [0x52c674]
+frame #14: python3() [0x52c8cc]
+frame #16: python3() [0x52c0e0]
+frame #17: python3() [0x52c674]
+frame #18: python3() [0x52c8cc]
+frame #20: python3() [0x52c0e0]
+frame #21: python3() [0x52c674]
+frame #22: python3() [0x52c8cc]
+frame #24: python3() [0x52c0e0]
+frame #25: python3() [0x52c674]
+frame #26: python3() [0x52c8cc]
+frame #28: python3() [0x52c0e0]
+frame #33: __libc_start_main + 0xe0 (0x7fb0a91720 in /lib/aarch64-linux-gnu/libc.so.6)
+frame #34: python3() [0x420e94]
+

@@ -1,0 +1,106 @@
+{
+  "sha": "1d03336771fe09c5398ffdd211441e33941a97dc",
+  "node_id": "C_kwDOLH2h99oAKDFkMDMzMzY3NzFmZTA5YzUzOThmZmRkMjExNDQxZTMzOTQxYTk3ZGM",
+  "commit": {
+    "author": {
+      "name": "Lihe Yang",
+      "email": "lihe.yang.cs@gmail.com",
+      "date": "2024-07-07T12:13:28Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2024-07-07T12:13:28Z"
+    },
+    "message": "Merge pull request #213 from 1ssb/patch-1\n\nCreate point_cloud_on_trackbar.py",
+    "tree": {
+      "sha": "aa1e99d50c3a2cdde63e4c1534df60a3cb0d0595",
+      "url": "https://api.github.com/repos/LiheYoung/Depth-Anything/git/trees/aa1e99d50c3a2cdde63e4c1534df60a3cb0d0595"
+    },
+    "url": "https://api.github.com/repos/LiheYoung/Depth-Anything/git/commits/1d03336771fe09c5398ffdd211441e33941a97dc",
+    "comment_count": 0,
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJmioZoCRC1aQ7uu5UhlAAAStIQABt6TRHuzhgGvnpSAK5rQ3cU\nnHaM1+1EkRQWimzFQkKlNFeC8dDzemUNCSjq0CbHaaVWbUxy3m9W+vBGAofBxRQa\nqcJmYnHYgG/sHT8/fgxsm8fL59ur5kjnsWl80gCrpnZNeyknu8NHDwyDwenO5nUL\nEsQ6CFuG1BClf9OCWt4FOcxD5Oa9iFsRmDqnNW8iUYYl5EHUhIlAQku0vbN7eef9\njd8msi0YqM3yK33Be9o5wizieC2LCd8gvFAgiRNloMfTN931DcH6bCEAqAX1YOqo\nWtfMSViJXazB+QQFLDfo63O0MozJbuaYeQ+ZNQ81eQZ/iNX4xO/mxlJCzRV1IxRr\nr009Y2kHFn4qk6Mt4FUfg/brmjNjSotZZcerQ9G3DIEvztqM/KntZMbOBlgWRcrl\nTho9Z4FGqPvvFGu7dQbxyJM9yfYwZ3e/+PS7LsH+xLNlLG3+s2GRozGI8ziisnyi\n+VwUo8MAjdZ8Mn+GVGZgBdSWORJRAEJhDMR7AJg9aEXCmvJHkjah0xxKHos6veCl\nRpo+ycs6rlhdEqYASI7wXW2HEgPZ8VAaSozkpV91+vzt6AFh4haV1M1yRo+7W58o\n6TTx69wE6FyjoPQiogyeVTA/DmhLPKxwEmFC9WtrRUcSmE9sIGbcaiSF+LaPBvUm\nf61bajV+l880DQdly4HZ\n=KXZN\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree aa1e99d50c3a2cdde63e4c1534df60a3cb0d0595\nparent 5349363c8aeeb044814d6925db08cf7515e57b58\nparent 2e8ba333a014e4753d724dc40eb4f86d88b48c9d\nauthor Lihe Yang <lihe.yang.cs@gmail.com> 1720354408 +0800\ncommitter GitHub <noreply@github.com> 1720354408 +0800\n\nMerge pull request #213 from 1ssb/patch-1\n\nCreate point_cloud_on_trackbar.py",
+      "verified_at": "2024-11-07T16:01:18Z"
+    }
+  },
+  "url": "https://api.github.com/repos/LiheYoung/Depth-Anything/commits/1d03336771fe09c5398ffdd211441e33941a97dc",
+  "html_url": "https://github.com/LiheYoung/Depth-Anything/commit/1d03336771fe09c5398ffdd211441e33941a97dc",
+  "comments_url": "https://api.github.com/repos/LiheYoung/Depth-Anything/commits/1d03336771fe09c5398ffdd211441e33941a97dc/comments",
+  "author": {
+    "login": "LiheYoung",
+    "id": 47178369,
+    "node_id": "MDQ6VXNlcjQ3MTc4MzY5",
+    "avatar_url": "https://avatars.githubusercontent.com/u/47178369?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/LiheYoung",
+    "html_url": "https://github.com/LiheYoung",
+    "followers_url": "https://api.github.com/users/LiheYoung/followers",
+    "following_url": "https://api.github.com/users/LiheYoung/following{/other_user}",
+    "gists_url": "https://api.github.com/users/LiheYoung/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/LiheYoung/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/LiheYoung/subscriptions",
+    "organizations_url": "https://api.github.com/users/LiheYoung/orgs",
+    "repos_url": "https://api.github.com/users/LiheYoung/repos",
+    "events_url": "https://api.github.com/users/LiheYoung/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/LiheYoung/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "committer": {
+    "login": "web-flow",
+    "id": 19864447,
+    "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+    "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/web-flow",
+    "html_url": "https://github.com/web-flow",
+    "followers_url": "https://api.github.com/users/web-flow/followers",
+    "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+    "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+    "organizations_url": "https://api.github.com/users/web-flow/orgs",
+    "repos_url": "https://api.github.com/users/web-flow/repos",
+    "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/web-flow/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "parents": [
+    {
+      "sha": "5349363c8aeeb044814d6925db08cf7515e57b58",
+      "url": "https://api.github.com/repos/LiheYoung/Depth-Anything/commits/5349363c8aeeb044814d6925db08cf7515e57b58",
+      "html_url": "https://github.com/LiheYoung/Depth-Anything/commit/5349363c8aeeb044814d6925db08cf7515e57b58"
+    },
+    {
+      "sha": "2e8ba333a014e4753d724dc40eb4f86d88b48c9d",
+      "url": "https://api.github.com/repos/LiheYoung/Depth-Anything/commits/2e8ba333a014e4753d724dc40eb4f86d88b48c9d",
+      "html_url": "https://github.com/LiheYoung/Depth-Anything/commit/2e8ba333a014e4753d724dc40eb4f86d88b48c9d"
+    }
+  ],
+  "stats": {
+    "total": 168,
+    "additions": 168,
+    "deletions": 0
+  },
+  "files": [
+    {
+      "sha": "b8591ba2d923f270d8fb98c7272a63dca5217ead",
+      "filename": "metric_depth/point_cloud_on_trackbar.py",
+      "status": "added",
+      "additions": 168,
+      "deletions": 0,
+      "changes": 168,
+      "blob_url": "https://github.com/LiheYoung/Depth-Anything/blob/1d03336771fe09c5398ffdd211441e33941a97dc/metric_depth%2Fpoint_cloud_on_trackbar.py",
+      "raw_url": "https://github.com/LiheYoung/Depth-Anything/raw/1d03336771fe09c5398ffdd211441e33941a97dc/metric_depth%2Fpoint_cloud_on_trackbar.py",
+      "contents_url": "https://api.github.com/repos/LiheYoung/Depth-Anything/contents/metric_depth%2Fpoint_cloud_on_trackbar.py?ref=1d03336771fe09c5398ffdd211441e33941a97dc",
+      "patch": "@@ -0,0 +1,168 @@\n+\"\"\"\n+Born out of Depth Anything V2\n+Make sure you have the necessary libraries installed.\n+Code by @1ssb\n+\n+This script processes a video to generate depth maps and corresponding point clouds for each frame.\n+The resulting depth maps are saved in a video format, and the point clouds can be interactively generated for selected frames.\n+\n+Usage:\n+    python script.py --video-path path_to_video --input-size 518 --outdir output_directory --encoder vitl --focal-length-x 470.4 --focal-length-y 470.4 --pred-only --grayscale\n+\n+Arguments:\n+    --video-path: Path to the input video.\n+    --input-size: Size to which the input frame is resized for depth prediction.\n+    --outdir: Directory to save the output video and point clouds.\n+    --encoder: Model encoder to use. Choices are ['vits', 'vitb', 'vitl', 'vitg'].\n+    --focal-length-x: Focal length along the x-axis.\n+    --focal-length-y: Focal length along the y-axis.\n+    --pred-only: Only display the prediction without the original frame.\n+    --grayscale: Do not apply colorful palette to the depth map.\n+\"\"\"\n+\n+import argparse\n+import cv2\n+import glob\n+import matplotlib\n+import numpy as np\n+import os\n+import torch\n+import open3d as o3d\n+\n+from depth_anything_v2.dpt import DepthAnythingV2\n+\n+\n+def main():\n+    # Parse command-line arguments\n+    parser = argparse.ArgumentParser(description='Depth Anything V2 with Point Cloud Generation')\n+    parser.add_argument('--video-path', type=str, required=True, help='Path to the input video.')\n+    parser.add_argument('--input-size', type=int, default=518, help='Size to which the input frame is resized for depth prediction.')\n+    parser.add_argument('--outdir', type=str, default='./vis_video_depth', help='Directory to save the output video and point clouds.')\n+    parser.add_argument('--encoder', type=str, default='vitl', choices=['vits', 'vitb', 'vitl', 'vitg'], help='Model encoder to use.')\n+    parser.add_argument('--focal-length-x', default=470.4, type=float, help='Focal length along the x-axis.')\n+    parser.add_argument('--focal-length-y', default=470.4, type=float, help='Focal length along the y-axis.')\n+    parser.add_argument('--pred-only', dest='pred_only', action='store_true', help='Only display the prediction.')\n+    parser.add_argument('--grayscale', dest='grayscale', action='store_true', help='Do not apply colorful palette.')\n+\n+    args = parser.parse_args()\n+\n+    # Determine the device to use (CUDA, MPS, or CPU)\n+    DEVICE = 'cuda' if torch.cuda.is_available() else 'mps' if torch.backends.mps.is_available() else 'cpu'\n+\n+    # Model configuration based on the chosen encoder\n+    model_configs = {\n+        'vits': {'encoder': 'vits', 'features': 64, 'out_channels': [48, 96, 192, 384]},\n+        'vitb': {'encoder': 'vitb', 'features': 128, 'out_channels': [96, 192, 384, 768]},\n+        'vitl': {'encoder': 'vitl', 'features': 256, 'out_channels': [256, 512, 1024, 1024]},\n+        'vitg': {'encoder': 'vitg', 'features': 384, 'out_channels': [1536, 1536, 1536, 1536]}\n+    }\n+\n+    # Initialize the DepthAnythingV2 model with the specified configuration\n+    depth_anything = DepthAnythingV2(**model_configs[args.encoder])\n+    depth_anything.load_state_dict(torch.load(f'checkpoints/depth_anything_v2_{args.encoder}.pth', map_location='cpu'))\n+    depth_anything = depth_anything.to(DEVICE).eval()\n+\n+    # Get the list of video files to process\n+    if os.path.isfile(args.video_path):\n+        if args.video_path.endswith('txt'):\n+            with open(args.video_path, 'r') as f:\n+                lines = f.read().splitlines()\n+        else:\n+            filenames = [args.video_path]\n+    else:\n+        filenames = glob.glob(os.path.join(args.video_path, '**/*'), recursive=True)\n+\n+    # Create the output directory if it doesn't exist\n+    os.makedirs(args.outdir, exist_ok=True)\n+\n+    margin_width = 50\n+    cmap = matplotlib.colormaps.get_cmap('Spectral_r')\n+\n+    for k, filename in enumerate(filenames):\n+        print(f'Processing {k+1}/{len(filenames)}: {filename}')\n+\n+        raw_video = cv2.VideoCapture(filename)\n+        frame_width, frame_height = int(raw_video.get(cv2.CAP_PROP_FRAME_WIDTH)), int(raw_video.get(cv2.CAP_PROP_FRAME_HEIGHT))\n+        frame_rate = int(raw_video.get(cv2.CAP_PROP_FPS))\n+\n+        if args.pred_only:\n+            output_width = frame_width\n+        else:\n+            output_width = frame_width * 2 + margin_width\n+\n+        output_path = os.path.join(args.outdir, os.path.splitext(os.path.basename(filename))[0] + '.mp4')\n+        out = cv2.VideoWriter(output_path, cv2.VideoWriter_fourcc(*\"mp4v\"), frame_rate, (output_width, frame_height))\n+\n+        frame_index = 0\n+        frame_data = []\n+\n+        while raw_video.isOpened():\n+            ret, raw_frame = raw_video.read()\n+            if not ret:\n+                break\n+\n+            depth = depth_anything.infer_image(raw_frame, args.input_size)\n+\n+            depth_normalized = (depth - depth.min()) / (depth.max() - depth.min()) * 255.0\n+            depth_normalized = depth_normalized.astype(np.uint8)\n+\n+            if args.grayscale:\n+                depth_colored = np.repeat(depth_normalized[..., np.newaxis], 3, axis=-1)\n+            else:\n+                depth_colored = (cmap(depth_normalized)[:, :, :3] * 255)[:, :, ::-1].astype(np.uint8)\n+\n+            if args.pred_only:\n+                out.write(depth_colored)\n+            else:\n+                split_region = np.ones((frame_height, margin_width, 3), dtype=np.uint8) * 255\n+                combined_frame = cv2.hconcat([raw_frame, split_region, depth_colored])\n+                out.write(combined_frame)\n+\n+            frame_data.append((raw_frame, depth, depth_colored))\n+            frame_index += 1\n+\n+        raw_video.release()\n+        out.release()\n+\n+        # Function to create point cloud from depth map\n+        def create_point_cloud(raw_frame, depth_map, frame_index):\n+            height, width = raw_frame.shape[:2]\n+            focal_length_x = args.focal_length_x\n+            focal_length_y = args.focal_length_y\n+\n+            x, y = np.meshgrid(np.arange(width), np.arange(height))\n+            x = (x - width / 2) / focal_length_x\n+            y = (y - height / 2) / focal_length_y\n+            z = np.array(depth_map)\n+\n+            points = np.stack((np.multiply(x, z), np.multiply(y, z), z), axis=-1).reshape(-1, 3)\n+            colors = raw_frame.reshape(-1, 3) / 255.0\n+\n+            pcd = o3d.geometry.PointCloud()\n+            pcd.points = o3d.utility.Vector3dVector(points)\n+            pcd.colors = o3d.utility.Vector3dVector(colors)\n+\n+            pcd_path = os.path.join(args.outdir, f'frame_{frame_index}_point_cloud.ply')\n+            o3d.io.write_point_cloud(pcd_path, pcd)\n+            print(f'Point cloud saved to {pcd_path}')\n+\n+        # Interactive window to select a frame and generate its point cloud\n+        def on_trackbar(val):\n+            frame_index = val\n+            raw_frame, depth_map, _ = frame_data[frame_index]\n+            create_point_cloud(raw_frame, depth_map, frame_index)\n+\n+        if frame_data:\n+            cv2.namedWindow('Select Frame for Point Cloud')\n+            cv2.createTrackbar('Frame', 'Select Frame for Point Cloud', 0, frame_index - 1, on_trackbar)\n+\n+            while True:\n+                key = cv2.waitKey(1) & 0xFF\n+                if key == 27:  # Esc key to exit\n+                    break\n+\n+            cv2.destroyAllWindows()\n+\n+\n+if __name__ == '__main__':\n+    main()"
+    }
+  ]
+}

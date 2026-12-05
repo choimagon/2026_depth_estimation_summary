@@ -1,0 +1,75 @@
+2026-12-05T20:21:49 NVIDIA Tegra X1 Depth-Pro-2-S
+NYUv2 ValueError('no validated graph for 624x464',)
+Traceback (most recent call last):
+  File "run.py", line 67, in <module>
+    for i in range(3 if group=="dataset" and name=="NYUv2" else 2 if size else 1):measure(rows[0],size)
+  File "run.py", line 38, in measure
+    if hasattr(infer,"prepare"):infer.prepare(rgb,k)
+  File "~/mcslam-light-1205/shaped.py", line 17, in prepare
+    if not diff.exists():raise ValueError('no validated graph for '+shape)
+ValueError: no validated graph for 624x464
+~/mcslam-jetson-depth/lib/torch/nn/modules/module.py:1102: UserWarning: floor_divide is deprecated, and will be removed in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values.
+To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor'). (Triggered internally at  /media/nvidia/NVME/pytorch/pytorch-v1.10.0/aten/src/ATen/native/BinaryOps.cpp:601.)
+  return forward_call(*input, **kwargs)
+iBims-1 AssertionError(('invalid depth', (480, 640)),)
+Traceback (most recent call last):
+  File "run.py", line 68, in <module>
+    values=[measure(row,size) for row in rows[1:]]
+  File "run.py", line 68, in <listcomp>
+    values=[measure(row,size) for row in rows[1:]]
+  File "run.py", line 47, in measure
+    assert out.ndim==2 and np.isfinite(out).all() and np.ptp(out)>0, ('invalid depth',out.shape)
+AssertionError: ('invalid depth', (480, 640))
+HAMMER ValueError('no validated graph for 1856x832',)
+Traceback (most recent call last):
+  File "run.py", line 67, in <module>
+    for i in range(3 if group=="dataset" and name=="NYUv2" else 2 if size else 1):measure(rows[0],size)
+  File "run.py", line 38, in measure
+    if hasattr(infer,"prepare"):infer.prepare(rgb,k)
+  File "~/mcslam-light-1205/shaped.py", line 17, in prepare
+    if not diff.exists():raise ValueError('no validated graph for '+shape)
+ValueError: no validated graph for 1856x832
+KITTI OSError(12, 'Cannot allocate memory')
+Traceback (most recent call last):
+  File "run.py", line 67, in <module>
+    for i in range(3 if group=="dataset" and name=="NYUv2" else 2 if size else 1):measure(rows[0],size)
+  File "run.py", line 38, in measure
+    if hasattr(infer,"prepare"):infer.prepare(rgb,k)
+  File "~/mcslam-light-1205/shaped.py", line 22, in prepare
+    subprocess.check_call([sys.executable,'deltaarchive.py','unpack',str(root/(name+'.pt')),str(diff),str(src)])
+  File "/usr/lib/python3.6/subprocess.py", line 306, in check_call
+    retcode = call(*popenargs, **kwargs)
+  File "/usr/lib/python3.6/subprocess.py", line 287, in call
+    with Popen(*popenargs, **kwargs) as p:
+  File "/usr/lib/python3.6/subprocess.py", line 729, in __init__
+    restore_signals, start_new_session)
+  File "/usr/lib/python3.6/subprocess.py", line 1295, in _execute_child
+    restore_signals, start_new_session, preexec_fn)
+OSError: [Errno 12] Cannot allocate memory
+DDAD ValueError('no validated graph for 1936x973',)
+Traceback (most recent call last):
+  File "run.py", line 67, in <module>
+    for i in range(3 if group=="dataset" and name=="NYUv2" else 2 if size else 1):measure(rows[0],size)
+  File "run.py", line 38, in measure
+    if hasattr(infer,"prepare"):infer.prepare(rgb,k)
+  File "~/mcslam-light-1205/shaped.py", line 17, in prepare
+    if not diff.exists():raise ValueError('no validated graph for '+shape)
+ValueError: no validated graph for 1936x973
+DIODE ValueError('no validated graph for 1024x768',)
+Traceback (most recent call last):
+  File "run.py", line 67, in <module>
+    for i in range(3 if group=="dataset" and name=="NYUv2" else 2 if size else 1):measure(rows[0],size)
+  File "run.py", line 38, in measure
+    if hasattr(infer,"prepare"):infer.prepare(rgb,k)
+  File "~/mcslam-light-1205/shaped.py", line 17, in prepare
+    if not diff.exists():raise ValueError('no validated graph for '+shape)
+ValueError: no validated graph for 1024x768
+ETH3D ValueError('no validated graph for 2048x1365',)
+Traceback (most recent call last):
+  File "run.py", line 67, in <module>
+    for i in range(3 if group=="dataset" and name=="NYUv2" else 2 if size else 1):measure(rows[0],size)
+  File "run.py", line 38, in measure
+    if hasattr(infer,"prepare"):infer.prepare(rgb,k)
+  File "~/mcslam-light-1205/shaped.py", line 17, in prepare
+    if not diff.exists():raise ValueError('no validated graph for '+shape)
+ValueError: no validated graph for 2048x1365

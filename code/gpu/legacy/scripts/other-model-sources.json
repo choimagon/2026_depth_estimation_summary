@@ -1,0 +1,122 @@
+[
+  {
+    "file": "dpt_beit_base_384.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v3_1/dpt_beit_base_384.pt"
+  },
+  {
+    "file": "dpt_beit_large_384.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v3_1/dpt_beit_large_384.pt"
+  },
+  {
+    "file": "dpt_beit_large_512.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v3_1/dpt_beit_large_512.pt"
+  },
+  {
+    "file": "dpt_levit_224.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v3_1/dpt_levit_224.pt"
+  },
+  {
+    "file": "dpt_next_vit_large_384.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v3_1/dpt_next_vit_large_384.pt"
+  },
+  {
+    "file": "dpt_swin2_base_384.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v3_1/dpt_swin2_base_384.pt"
+  },
+  {
+    "file": "dpt_swin2_large_384.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v3_1/dpt_swin2_large_384.pt"
+  },
+  {
+    "file": "dpt_swin2_tiny_256.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v3_1/dpt_swin2_tiny_256.pt"
+  },
+  {
+    "file": "dpt_swin_large_384.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v3_1/dpt_swin_large_384.pt"
+  },
+  {
+    "file": "dpt_hybrid_384.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v3/dpt_hybrid_384.pt"
+  },
+  {
+    "file": "dpt_large_384.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v3/dpt_large_384.pt"
+  },
+  {
+    "file": "midas_v21-f6b98070.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v2_1/midas_v21-f6b98070.pt"
+  },
+  {
+    "file": "midas_v21_384.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v2_1/midas_v21_384.pt"
+  },
+  {
+    "file": "midas_v21_small-70d6b9c8.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v2_1/midas_v21_small-70d6b9c8.pt"
+  },
+  {
+    "file": "midas_v21_small_256.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v2_1/midas_v21_small_256.pt"
+  },
+  {
+    "file": "model-f6b98070.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v2_1/model-f6b98070.pt"
+  },
+  {
+    "file": "model-openvino.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v2_1/model-openvino.pt"
+  },
+  {
+    "file": "model-small-70d6b9c8.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v2_1/model-small-70d6b9c8.pt"
+  },
+  {
+    "file": "model-small-traced.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v2_1/model-small-traced.pt"
+  },
+  {
+    "file": "model-f46da743.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v2/model-f46da743.pt"
+  },
+  {
+    "file": "dpt_hybrid-ade20k-53898607.pt",
+    "url": "https://github.com/isl-org/DPT/releases/download/1_0/dpt_hybrid-ade20k-53898607.pt"
+  },
+  {
+    "file": "dpt_hybrid-midas-501f0c75.pt",
+    "url": "https://github.com/isl-org/DPT/releases/download/1_0/dpt_hybrid-midas-501f0c75.pt"
+  },
+  {
+    "file": "dpt_hybrid_kitti-cb926ef4.pt",
+    "url": "https://github.com/isl-org/DPT/releases/download/1_0/dpt_hybrid_kitti-cb926ef4.pt"
+  },
+  {
+    "file": "dpt_hybrid_nyu-2ce69ec7.pt",
+    "url": "https://github.com/isl-org/DPT/releases/download/1_0/dpt_hybrid_nyu-2ce69ec7.pt"
+  },
+  {
+    "file": "dpt_large-ade20k-b12dca68.pt",
+    "url": "https://github.com/isl-org/DPT/releases/download/1_0/dpt_large-ade20k-b12dca68.pt"
+  },
+  {
+    "file": "dpt_large-midas-2f21e586.pt",
+    "url": "https://github.com/isl-org/DPT/releases/download/1_0/dpt_large-midas-2f21e586.pt"
+  },
+  {
+    "file": "ZoeD_M12_K.pt",
+    "url": "https://github.com/isl-org/ZoeDepth/releases/download/v1.0/ZoeD_M12_K.pt"
+  },
+  {
+    "file": "ZoeD_M12_N.pt",
+    "url": "https://github.com/isl-org/ZoeDepth/releases/download/v1.0/ZoeD_M12_N.pt"
+  },
+  {
+    "file": "ZoeD_M12_NK.pt",
+    "url": "https://github.com/isl-org/ZoeDepth/releases/download/v1.0/ZoeD_M12_NK.pt"
+  },
+  {
+    "file": "depth_pro.pt",
+    "url": "https://ml-site.cdn-apple.com/models/depth-pro/depth_pro.pt"
+  }
+]

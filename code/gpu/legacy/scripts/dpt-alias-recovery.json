@@ -1,0 +1,14 @@
+[
+  {
+    "path": "checkpoints/dpt_hybrid-midas-501f0c75.pt",
+    "url": "https://github.com/isl-org/DPT/releases/download/1_0/dpt_hybrid-midas-501f0c75.pt?download=1",
+    "size": 492757791,
+    "check_zip": true
+  },
+  {
+    "path": "checkpoints/dpt_large-midas-2f21e586.pt",
+    "url": "https://github.com/isl-org/DPT/releases/download/1_0/dpt_large-midas-2f21e586.pt?download=1",
+    "size": 1376378527,
+    "check_zip": true
+  }
+]

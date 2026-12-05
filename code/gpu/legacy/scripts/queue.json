@@ -1,0 +1,1107 @@
+{
+  "DA-V2-Small": {
+    "requires": [
+      "checkpoints/depth_anything_v2_vits.pth"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "448",
+        "DEPTH_SIZE_REFERENCE": "longest"
+      },
+      {
+        "DEPTH_INPUT_SIZE": "448",
+        "DEPTH_SIZE_REFERENCE": "longest"
+      }
+    ]
+  },
+  "DA-V2-Small-hypersim": {
+    "requires": [
+      "checkpoints/depth_anything_v2_metric_hypersim_vits.pth"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "448",
+        "DEPTH_SIZE_REFERENCE": "longest"
+      },
+      {
+        "DEPTH_INPUT_SIZE": "448",
+        "DEPTH_SIZE_REFERENCE": "longest"
+      }
+    ]
+  },
+  "Metric3D-V2-Small": {
+    "requires": [
+      "models/Metric3D/hubconf.py",
+      "checkpoints/metric_depth_vit_small_800k.pth"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "448x784"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "336x588"
+      },
+      {
+        "DEPTH_INPUT_SIZE": "336x588"
+      }
+    ]
+  },
+  "moge-2-vits-normal": {
+    "requires": [
+      "checkpoints/Ruicheng--moge-2-vits-normal/model.pt"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "MOGE_RESOLUTION_LEVEL": "0"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "MOGE_NUM_TOKENS": "784"
+      },
+      {
+        "MOGE_RESOLUTION_LEVEL": "0"
+      }
+    ]
+  },
+  "unidepth-v2-vits14": {
+    "requires": [
+      "checkpoints/lpiccinelli--unidepth-v2-vits14/config.json",
+      "checkpoints/lpiccinelli--unidepth-v2-vits14/model.safetensors"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "UNIDEPTH_RESOLUTION_LEVEL": "2"
+      },
+      {
+        "UNIDEPTH_RESOLUTION_LEVEL": "1"
+      }
+    ]
+  },
+  "DA3METRIC-LARGE": {
+    "requires": [
+      "checkpoints/depth-anything--DA3METRIC-LARGE/config.json",
+      "checkpoints/depth-anything--DA3METRIC-LARGE/model.safetensors"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "392"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "280"
+      }
+    ]
+  },
+  "DA3-SMALL": {
+    "requires": [
+      "checkpoints/depth-anything--DA3-SMALL/config.json",
+      "checkpoints/depth-anything--DA3-SMALL/model.safetensors"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "392"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "280"
+      }
+    ]
+  },
+  "Omnidata-v2": {
+    "requires": [
+      "models/omnidata-inference/omnidata_tools/torch/demo.py",
+      "checkpoints/omnidata_dpt_depth_v2.ckpt"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1"
+      },
+      {}
+    ]
+  },
+  "ZoeDepth-NK": {
+    "requires": [
+      "checkpoints/Intel--zoedepth-nyu-kitti/config.json",
+      "checkpoints/Intel--zoedepth-nyu-kitti/model.safetensors",
+      "checkpoints/Intel--zoedepth-nyu-kitti/preprocessor_config.json"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1"
+      },
+      {}
+    ]
+  },
+  "Depth-Pro-RGB": {
+    "requires": [
+      "checkpoints/depth_pro.pt"
+    ],
+    "settings": [
+      {
+        "DEPTH_PATCH_BATCH": "4"
+      }
+    ],
+    "revision": 1
+  },
+  "DA-V2-Small-vkitti": {
+    "requires": [
+      "checkpoints/depth_anything_v2_metric_vkitti_vits.pth"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "448",
+        "DEPTH_SIZE_REFERENCE": "longest"
+      },
+      {
+        "DEPTH_INPUT_SIZE": "448",
+        "DEPTH_SIZE_REFERENCE": "longest"
+      }
+    ]
+  },
+  "MiDaS-dpt_swin2_tiny_256": {
+    "requires": [
+      "checkpoints/dpt_swin2_tiny_256.pt"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1"
+      },
+      {}
+    ]
+  },
+  "AdaBins-nyu": {
+    "requires": [
+      "models/gen-efficientnet/hubconf.py",
+      "checkpoints/AdaBins_nyu.pt"
+    ],
+    "settings": [
+      {
+        "DEPTH_INPUT_SIZE": "512",
+        "DEPTH_ADABINS_MIN_HEIGHT": "288"
+      }
+    ],
+    "revision": 1
+  },
+  "DA-V1-Small": {
+    "requires": [
+      "models/DAV1-inference/depth_anything/dpt.py",
+      "checkpoints/LiheYoung--depth_anything_vits14/pytorch_model.bin"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "350"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "280"
+      }
+    ]
+  },
+  "Laina-NYU": {
+    "requires": [
+      "checkpoints/Laina-NYU.ready",
+      "legacy-env/.cuda-verified"
+    ],
+    "settings": [
+      {}
+    ],
+    "environment": "legacy-env"
+  },
+  "DeepFactors-ScanNet": {
+    "requires": [
+      "checkpoints/DeepFactors.ready",
+      "legacy-env/.cuda-verified"
+    ],
+    "settings": [
+      {}
+    ],
+    "environment": "legacy-env"
+  },
+  "DeepFactors-ScanNet-predicted-code": {
+    "requires": [
+      "checkpoints/DeepFactors.ready",
+      "legacy-env/.cuda-verified"
+    ],
+    "settings": [
+      {}
+    ],
+    "environment": "legacy-env"
+  },
+  "DA-V2-Base": {
+    "requires": [
+      "checkpoints/depth_anything_v2_vitb.pth"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "392",
+        "DEPTH_SIZE_REFERENCE": "longest"
+      },
+      {
+        "DEPTH_INPUT_SIZE": "392",
+        "DEPTH_SIZE_REFERENCE": "longest"
+      }
+    ]
+  },
+  "DA-V2-Base-hypersim": {
+    "requires": [
+      "checkpoints/depth_anything_v2_metric_hypersim_vitb.pth"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "392",
+        "DEPTH_SIZE_REFERENCE": "longest"
+      },
+      {
+        "DEPTH_INPUT_SIZE": "392",
+        "DEPTH_SIZE_REFERENCE": "longest"
+      }
+    ]
+  },
+  "DA-V2-Base-vkitti": {
+    "requires": [
+      "checkpoints/depth_anything_v2_metric_vkitti_vitb.pth"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "392",
+        "DEPTH_SIZE_REFERENCE": "longest"
+      },
+      {
+        "DEPTH_INPUT_SIZE": "392",
+        "DEPTH_SIZE_REFERENCE": "longest"
+      }
+    ]
+  },
+  "DA-V2-Large": {
+    "requires": [
+      "checkpoints/depth_anything_v2_vitl.pth"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "392",
+        "DEPTH_SIZE_REFERENCE": "longest"
+      },
+      {
+        "DEPTH_INPUT_SIZE": "392",
+        "DEPTH_SIZE_REFERENCE": "longest"
+      }
+    ]
+  },
+  "DA-V2-Large-hypersim": {
+    "requires": [
+      "checkpoints/depth_anything_v2_metric_hypersim_vitl.pth"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "392",
+        "DEPTH_SIZE_REFERENCE": "longest"
+      },
+      {
+        "DEPTH_INPUT_SIZE": "392",
+        "DEPTH_SIZE_REFERENCE": "longest"
+      }
+    ]
+  },
+  "DA-V2-Large-vkitti": {
+    "requires": [
+      "checkpoints/depth_anything_v2_metric_vkitti_vitl.pth"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "392",
+        "DEPTH_SIZE_REFERENCE": "longest"
+      },
+      {
+        "DEPTH_INPUT_SIZE": "392",
+        "DEPTH_SIZE_REFERENCE": "longest"
+      }
+    ]
+  },
+  "ZoeDepth-N": {
+    "requires": [
+      "checkpoints/Intel--zoedepth-nyu/config.json",
+      "checkpoints/Intel--zoedepth-nyu/model.safetensors",
+      "checkpoints/Intel--zoedepth-nyu/preprocessor_config.json"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1"
+      },
+      {}
+    ]
+  },
+  "ZoeDepth-K": {
+    "requires": [
+      "checkpoints/Intel--zoedepth-kitti/config.json",
+      "checkpoints/Intel--zoedepth-kitti/model.safetensors",
+      "checkpoints/Intel--zoedepth-kitti/preprocessor_config.json"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1"
+      },
+      {}
+    ]
+  },
+  "Metric3D-V1-Tiny": {
+    "requires": [
+      "models/Metric3D/hubconf.py",
+      "checkpoints/convtiny_hourglass_v1.pth"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "384x864"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "320x704"
+      },
+      {
+        "DEPTH_INPUT_SIZE": "320x704"
+      }
+    ]
+  },
+  "Metric3D-V1-Large": {
+    "requires": [
+      "models/Metric3D/hubconf.py",
+      "checkpoints/convlarge_hourglass_0.3_150_step750k_v1.1.pth"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "384x864"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "320x704"
+      },
+      {
+        "DEPTH_INPUT_SIZE": "320x704"
+      }
+    ]
+  },
+  "Metric3D-V2-Large": {
+    "requires": [
+      "models/Metric3D/hubconf.py",
+      "checkpoints/metric_depth_vit_large_800k.pth"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "448x784"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "336x588"
+      },
+      {
+        "DEPTH_INPUT_SIZE": "336x588"
+      }
+    ]
+  },
+  "Metric3D-V2-Giant2": {
+    "requires": [
+      "models/Metric3D/hubconf.py",
+      "checkpoints/metric_depth_vit_giant2_800k.pth"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "448x784"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "336x588"
+      },
+      {
+        "DEPTH_INPUT_SIZE": "336x588"
+      }
+    ],
+    "revision": 1
+  },
+  "moge-vitl": {
+    "requires": [
+      "checkpoints/Ruicheng--moge-vitl/model.pt"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "MOGE_RESOLUTION_LEVEL": "0"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "MOGE_NUM_TOKENS": "784"
+      },
+      {
+        "MOGE_RESOLUTION_LEVEL": "0"
+      }
+    ]
+  },
+  "moge-2-vitb-normal": {
+    "requires": [
+      "checkpoints/Ruicheng--moge-2-vitb-normal/model.pt"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "MOGE_RESOLUTION_LEVEL": "0"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "MOGE_NUM_TOKENS": "784"
+      },
+      {
+        "MOGE_RESOLUTION_LEVEL": "0"
+      }
+    ]
+  },
+  "moge-2-vitl-normal": {
+    "requires": [
+      "checkpoints/Ruicheng--moge-2-vitl-normal/model.pt"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "MOGE_RESOLUTION_LEVEL": "0"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "MOGE_NUM_TOKENS": "784"
+      },
+      {
+        "MOGE_RESOLUTION_LEVEL": "0"
+      }
+    ]
+  },
+  "moge-2-vitl": {
+    "requires": [
+      "checkpoints/Ruicheng--moge-2-vitl/model.pt"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "MOGE_RESOLUTION_LEVEL": "0"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "MOGE_NUM_TOKENS": "784"
+      },
+      {
+        "MOGE_RESOLUTION_LEVEL": "0"
+      }
+    ]
+  },
+  "unidepth-v1-cnvnxtl": {
+    "requires": [
+      "checkpoints/lpiccinelli--unidepth-v1-cnvnxtl/config.json",
+      "checkpoints/lpiccinelli--unidepth-v1-cnvnxtl/model.safetensors"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "UNIDEPTH_RESOLUTION_LEVEL": "2"
+      },
+      {
+        "UNIDEPTH_RESOLUTION_LEVEL": "1"
+      }
+    ]
+  },
+  "unidepth-v1-vitl14": {
+    "requires": [
+      "checkpoints/lpiccinelli--unidepth-v1-vitl14/config.json",
+      "checkpoints/lpiccinelli--unidepth-v1-vitl14/model.safetensors"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "UNIDEPTH_USE_TORCH_SDPA": "1"
+      },
+      {
+        "UNIDEPTH_USE_TORCH_SDPA": "1"
+      }
+    ],
+    "revision": 1
+  },
+  "unidepth-v2-vitb14": {
+    "requires": [
+      "checkpoints/lpiccinelli--unidepth-v2-vitb14/config.json",
+      "checkpoints/lpiccinelli--unidepth-v2-vitb14/model.safetensors"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "UNIDEPTH_RESOLUTION_LEVEL": "2"
+      },
+      {
+        "UNIDEPTH_RESOLUTION_LEVEL": "1"
+      }
+    ]
+  },
+  "unidepth-v2-vitl14": {
+    "requires": [
+      "checkpoints/lpiccinelli--unidepth-v2-vitl14/config.json",
+      "checkpoints/lpiccinelli--unidepth-v2-vitl14/model.safetensors"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "UNIDEPTH_RESOLUTION_LEVEL": "2"
+      },
+      {
+        "UNIDEPTH_RESOLUTION_LEVEL": "1"
+      }
+    ]
+  },
+  "DA3-BASE": {
+    "requires": [
+      "checkpoints/depth-anything--DA3-BASE/config.json",
+      "checkpoints/depth-anything--DA3-BASE/model.safetensors"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "392"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "280"
+      }
+    ]
+  },
+  "DA3-LARGE-1.1": {
+    "requires": [
+      "checkpoints/depth-anything--DA3-LARGE-1.1/config.json",
+      "checkpoints/depth-anything--DA3-LARGE-1.1/model.safetensors"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "392"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "280"
+      }
+    ]
+  },
+  "DA3-LARGE": {
+    "requires": [
+      "checkpoints/depth-anything--DA3-LARGE/config.json",
+      "checkpoints/depth-anything--DA3-LARGE/model.safetensors"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "392"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "280"
+      }
+    ]
+  },
+  "DA3-GIANT-1.1": {
+    "requires": [
+      "checkpoints/depth-anything--DA3-GIANT-1.1/config.json",
+      "checkpoints/depth-anything--DA3-GIANT-1.1/model.safetensors"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "392"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "280"
+      }
+    ]
+  },
+  "DA3-GIANT": {
+    "requires": [
+      "checkpoints/depth-anything--DA3-GIANT/config.json",
+      "checkpoints/depth-anything--DA3-GIANT/model.safetensors"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "392"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "280"
+      }
+    ]
+  },
+  "DA3NESTED-GIANT-LARGE-1.1": {
+    "requires": [
+      "checkpoints/depth-anything--DA3NESTED-GIANT-LARGE-1.1/config.json",
+      "checkpoints/depth-anything--DA3NESTED-GIANT-LARGE-1.1/model.safetensors"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "392"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "280"
+      }
+    ]
+  },
+  "DA3NESTED-GIANT-LARGE": {
+    "requires": [
+      "checkpoints/depth-anything--DA3NESTED-GIANT-LARGE/config.json",
+      "checkpoints/depth-anything--DA3NESTED-GIANT-LARGE/model.safetensors"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "392"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "280"
+      }
+    ]
+  },
+  "DA3MONO-LARGE": {
+    "requires": [
+      "checkpoints/depth-anything--DA3MONO-LARGE/config.json",
+      "checkpoints/depth-anything--DA3MONO-LARGE/model.safetensors"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "392"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "280"
+      }
+    ]
+  },
+  "MiDaS-dpt_beit_large_512": {
+    "requires": [
+      "checkpoints/dpt_beit_large_512.pt"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1"
+      },
+      {}
+    ]
+  },
+  "MiDaS-dpt_beit_large_384": {
+    "requires": [
+      "checkpoints/dpt_beit_large_384.pt"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1"
+      },
+      {}
+    ]
+  },
+  "MiDaS-dpt_beit_base_384": {
+    "requires": [
+      "checkpoints/dpt_beit_base_384.pt"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1"
+      },
+      {}
+    ]
+  },
+  "MiDaS-dpt_swin2_large_384": {
+    "requires": [
+      "checkpoints/dpt_swin2_large_384.pt"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1"
+      },
+      {}
+    ]
+  },
+  "MiDaS-dpt_swin2_base_384": {
+    "requires": [
+      "checkpoints/dpt_swin2_base_384.pt"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1"
+      },
+      {}
+    ]
+  },
+  "MiDaS-dpt_swin_large_384": {
+    "requires": [
+      "checkpoints/dpt_swin_large_384.pt"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1"
+      },
+      {}
+    ]
+  },
+  "MiDaS-dpt_next_vit_large_384": {
+    "requires": [
+      "checkpoints/dpt_next_vit_large_384.pt"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1"
+      },
+      {}
+    ]
+  },
+  "MiDaS-dpt_levit_224": {
+    "requires": [
+      "checkpoints/dpt_levit_224.pt"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1"
+      },
+      {}
+    ]
+  },
+  "MiDaS-dpt_large_384": {
+    "requires": [
+      "checkpoints/dpt_large_384.pt"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1"
+      },
+      {}
+    ]
+  },
+  "MiDaS-dpt_hybrid_384": {
+    "requires": [
+      "checkpoints/dpt_hybrid_384.pt"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1"
+      },
+      {}
+    ]
+  },
+  "MiDaS-midas_v21_384": {
+    "requires": [
+      "checkpoints/midas_v21_384.pt"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1"
+      },
+      {}
+    ]
+  },
+  "MiDaS-midas_v21_small_256": {
+    "requires": [
+      "checkpoints/midas_v21_small_256.pt"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1"
+      },
+      {}
+    ]
+  },
+  "DPT-Hybrid-nyu": {
+    "requires": [
+      "checkpoints/dpt_hybrid_nyu-2ce69ec7.pt"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1"
+      },
+      {}
+    ]
+  },
+  "DPT-Hybrid-kitti": {
+    "requires": [
+      "checkpoints/dpt_hybrid_kitti-cb926ef4.pt"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1"
+      },
+      {}
+    ]
+  },
+  "Omnidata-v1": {
+    "requires": [
+      "models/omnidata-inference/omnidata_tools/torch/demo.py",
+      "checkpoints/omnidata_dpt_depth_v1.ckpt"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1"
+      },
+      {}
+    ]
+  },
+  "Video-DA-vits": {
+    "requires": [
+      "checkpoints/video_depth_anything_vits.pth"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "350"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "280"
+      }
+    ]
+  },
+  "Video-DA-vitb": {
+    "requires": [
+      "checkpoints/video_depth_anything_vitb.pth"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "350"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "280"
+      }
+    ]
+  },
+  "Video-DA-vitl": {
+    "requires": [
+      "checkpoints/video_depth_anything_vitl.pth"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "350"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "280"
+      }
+    ]
+  },
+  "Video-DA-vits-metric": {
+    "requires": [
+      "checkpoints/metric_video_depth_anything_vits.pth"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "350"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "280"
+      }
+    ]
+  },
+  "Video-DA-vitl-metric": {
+    "requires": [
+      "checkpoints/metric_video_depth_anything_vitl.pth"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "350"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "280"
+      }
+    ]
+  },
+  "VGGT-1B": {
+    "requires": [
+      "models/VGGT/vggt/models/vggt.py",
+      "checkpoints/vggt-1b.pt"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "350",
+        "DEPTH_SIZE_REFERENCE": "longest"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "280",
+        "DEPTH_SIZE_REFERENCE": "longest"
+      }
+    ]
+  },
+  "AdaBins-kitti": {
+    "requires": [
+      "models/gen-efficientnet/hubconf.py",
+      "checkpoints/AdaBins_kitti.pt"
+    ],
+    "settings": [
+      {
+        "DEPTH_INPUT_SIZE": "512",
+        "DEPTH_ADABINS_MIN_HEIGHT": "288"
+      }
+    ],
+    "revision": 1
+  },
+  "Laina-Make3D": {
+    "requires": [
+      "checkpoints/Laina-Make3D.ready"
+    ],
+    "settings": [
+      {}
+    ]
+  },
+  "MASt3R-metric": {
+    "requires": [
+      "models/MASt3R/mast3r/model.py",
+      "models/MASt3R/dust3r/dust3r/model.py",
+      "checkpoints/naver--MASt3R-metric/model.safetensors"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1"
+      },
+      {}
+    ]
+  },
+  "Video-DA-vitb-metric": {
+    "requires": [
+      "checkpoints/metric_video_depth_anything_vitb.pth"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "350"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "280"
+      }
+    ]
+  },
+  "DA-V1-Base": {
+    "requires": [
+      "models/DAV1-inference/depth_anything/dpt.py",
+      "checkpoints/LiheYoung--depth_anything_vitb14/pytorch_model.bin"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "350"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "280"
+      }
+    ]
+  },
+  "DA-V1-Large": {
+    "requires": [
+      "models/DAV1-inference/depth_anything/dpt.py",
+      "checkpoints/LiheYoung--depth_anything_vitl14/pytorch_model.bin"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "350"
+      },
+      {
+        "DEPTH_FP16": "1",
+        "DEPTH_INPUT_SIZE": "280"
+      }
+    ]
+  },
+  "DA-V1-metric-indoor": {
+    "requires": [
+      "models/DAV1-inference/metric_depth/zoedepth/models/builder.py",
+      "checkpoints/depth_anything_vitl14.pth",
+      "checkpoints/depth_anything_metric_depth_indoor.pt"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1"
+      },
+      {}
+    ]
+  },
+  "DA-V1-metric-outdoor": {
+    "requires": [
+      "models/DAV1-inference/metric_depth/zoedepth/models/builder.py",
+      "checkpoints/depth_anything_vitl14.pth",
+      "checkpoints/depth_anything_metric_depth_outdoor.pt"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1"
+      },
+      {}
+    ]
+  },
+  "MiDaS-v2-MIX5": {
+    "requires": [
+      "checkpoints/model-f46da743.pt"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1"
+      },
+      {}
+    ]
+  },
+  "unidepth-v2old-vits14": {
+    "requires": [
+      "checkpoints/lpiccinelli--unidepth-v2old-vits14/config.json",
+      "checkpoints/lpiccinelli--unidepth-v2old-vits14/model.safetensors"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "UNIDEPTH_RESOLUTION_LEVEL": "2"
+      },
+      {
+        "UNIDEPTH_RESOLUTION_LEVEL": "1"
+      }
+    ]
+  },
+  "unidepth-v2old-vitl14": {
+    "requires": [
+      "checkpoints/lpiccinelli--unidepth-v2old-vitl14/config.json",
+      "checkpoints/lpiccinelli--unidepth-v2old-vitl14/model.safetensors"
+    ],
+    "settings": [
+      {
+        "DEPTH_FP16": "1",
+        "UNIDEPTH_RESOLUTION_LEVEL": "2"
+      },
+      {
+        "UNIDEPTH_RESOLUTION_LEVEL": "1"
+      }
+    ]
+  }
+}

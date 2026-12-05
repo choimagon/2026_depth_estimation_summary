@@ -1,0 +1,26 @@
+{
+  "dpt_large_384.pt": {
+    "sha256": "2f21e586477d90cb9624c7eef5df7891edca49a1c4795ee2cb631fd4daa6ca69",
+    "bytes": 1376378527,
+    "alias_url": "https://github.com/isl-org/DPT/releases/download/1_0/dpt_large-midas-2f21e586.pt",
+    "verified_publisher_prefix": "2f21e586"
+  },
+  "dpt_hybrid_384.pt": {
+    "sha256": "501f0c75b3bca7daec6b3682c5054c09b366765aef6fa3a09d03a5cb4b230853",
+    "bytes": 492757791,
+    "alias_url": "https://github.com/isl-org/DPT/releases/download/1_0/dpt_hybrid-midas-501f0c75.pt",
+    "verified_publisher_prefix": "501f0c75"
+  },
+  "midas_v21_384.pt": {
+    "sha256": "f6b980704cfd7259c7cc2b058c2f160159c55e84b3b6c08331b4156a84629f70",
+    "bytes": 422509849,
+    "alias_url": "https://github.com/isl-org/MiDaS/releases/download/v2_1/midas_v21-f6b98070.pt",
+    "verified_publisher_prefix": "f6b98070"
+  },
+  "midas_v21_small_256.pt": {
+    "sha256": "70d6b9c891758c67f974a6097fb0c608c7ee67fb81ac3e5588847d5596d56fca",
+    "bytes": 85761505,
+    "alias_url": "https://github.com/isl-org/MiDaS/releases/download/v2_1/midas_v21_small-70d6b9c8.pt",
+    "verified_publisher_prefix": "70d6b9c8"
+  }
+}

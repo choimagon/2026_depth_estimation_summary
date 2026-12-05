@@ -1,0 +1,37 @@
+device NVIDIA Tegra X1 1.10.0
+xFormers not available
+xFormers not available
+~/mcslam-jetson-depth/lib/torch/nn/functional.py:3635: UserWarning: Default upsampling behavior when mode=bicubic is changed to align_corners=False since 0.4.0. Please specify align_corners=True if the old behavior is desired. See the documentation of nn.Upsample for details.
+  "See the documentation of nn.Upsample for details.".format(mode)
+~/mcslam-jetson-depth/lib/torch/nn/functional.py:3680: UserWarning: The default behavior for interpolate/upsample with float scale_factor changed in 1.6.0 to align with other frameworks/libraries, and now uses scale_factor directly, instead of relying on the computed output size. If you wish to restore the old behavior, please set recompute_scale_factor=True. See the documentation of nn.Upsample for details. 
+  "The default behavior for interpolate/upsample with float scale_factor changed "
+Traceback (most recent call last):
+  File "measure.py", line 90, in <module>
+    out=infer(rgb,cam)
+  File "measure.py", line 44, in infer
+    out=net.inference({'input':tensor})[0]
+  File "~/mcslam-jetson-depth/models/Metric3D/mono/model/monodepth_model.py", line 12, in inference
+    pred_depth, confidence, output_dict = self.forward(data)       
+  File "~/mcslam-jetson-depth/models/Metric3D/mono/model/model_pipelines/__base_model__.py", line 13, in forward
+    output = self.depth_model(**data)
+  File "~/mcslam-jetson-depth/lib/torch/nn/modules/module.py", line 1102, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "~/mcslam-jetson-depth/models/Metric3D/mono/model/model_pipelines/dense_pipeline.py", line 15, in forward
+    out = self.decoder(features, **kwargs)
+  File "~/mcslam-jetson-depth/lib/torch/nn/modules/module.py", line 1102, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "~/mcslam-jetson-depth/models/Metric3D/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py", line 904, in forward
+    encoder_features = self.token2feature(vit_features) # 1/14, 1/14, 1/7, 1/4
+  File "~/mcslam-jetson-depth/lib/torch/nn/modules/module.py", line 1102, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "~/mcslam-jetson-depth/models/Metric3D/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py", line 696, in forward
+    x0 = self.read_0(ref_feature[0]) # 1/4
+  File "~/mcslam-jetson-depth/lib/torch/nn/modules/module.py", line 1102, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "~/mcslam-jetson-depth/models/Metric3D/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py", line 677, in forward
+    x = interpolate_float32(x.float(), scale_factor=self.scale_factor, mode='nearest')
+  File "~/mcslam-jetson-depth/models/Metric3D/mono/model/decode_heads/RAFTDepthNormalDPTDecoder5.py", line 219, in interpolate_float32
+    with torch.autocast(device_type='cuda', dtype=torch.bfloat16, enabled=False):
+  File "~/mcslam-jetson-depth/lib/torch/autocast_mode.py", line 160, in __init__
+    raise RuntimeError('Current CUDA Device does not support bfloat16. Please switch dtype to float16.')
+RuntimeError: Current CUDA Device does not support bfloat16. Please switch dtype to float16.

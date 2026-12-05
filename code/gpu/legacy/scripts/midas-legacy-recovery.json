@@ -1,0 +1,32 @@
+[
+  {
+    "path": "checkpoints/midas_v21_small_256.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v2_1/midas_v21_small_256.pt?download=1",
+    "size": 85761505,
+    "check_zip": true
+  },
+  {
+    "path": "checkpoints/model-f46da743.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v2/model-f46da743.pt?download=1",
+    "size": 422388453,
+    "check_zip": true
+  },
+  {
+    "path": "checkpoints/midas_v21_384.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v2_1/midas_v21_384.pt?download=1",
+    "size": 422509849,
+    "check_zip": true
+  },
+  {
+    "path": "checkpoints/dpt_hybrid_384.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v3/dpt_hybrid_384.pt?download=1",
+    "size": 492757791,
+    "check_zip": true
+  },
+  {
+    "path": "checkpoints/dpt_large_384.pt",
+    "url": "https://github.com/isl-org/MiDaS/releases/download/v3/dpt_large_384.pt?download=1",
+    "size": 1376378527,
+    "check_zip": true
+  }
+]

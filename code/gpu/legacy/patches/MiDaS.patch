@@ -1,0 +1,33 @@
+diff --git a/midas/blocks.py b/midas/blocks.py
+index 6d87a00..0faca5b 100644
+--- a/midas/blocks.py
++++ b/midas/blocks.py
+@@ -1,3 +1,6 @@
++from pathlib import Path
++from torchvision.models import resnext101_32x8d
++
+ import torch
+ import torch.nn as nn
+ 
+@@ -165,9 +168,10 @@ def _make_scratch(in_shape, out_shape, groups=1, expand=False):
+ 
+ def _make_pretrained_efficientnet_lite3(use_pretrained, exportable=False):
+     efficientnet = torch.hub.load(
+-        "rwightman/gen-efficientnet-pytorch",
++        str(Path(__file__).resolve().parents[2] / "gen-efficientnet"),
+         "tf_efficientnet_lite3",
+-        pretrained=use_pretrained,
++        source="local",
++        pretrained=False,
+         exportable=exportable
+     )
+     return _make_efficientnet_backbone(efficientnet)
+@@ -200,7 +204,7 @@ def _make_resnet_backbone(resnet):
+ 
+ 
+ def _make_pretrained_resnext101_wsl(use_pretrained):
+-    resnet = torch.hub.load("facebookresearch/WSL-Images", "resnext101_32x8d_wsl")
++    resnet = resnext101_32x8d(weights=None)
+     return _make_resnet_backbone(resnet)
+ 
+ 

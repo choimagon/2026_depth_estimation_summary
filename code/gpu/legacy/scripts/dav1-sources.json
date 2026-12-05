@@ -1,0 +1,11 @@
+[
+{"file":"LiheYoung--depth_anything_vits14/config.json","url":"https://huggingface.co/LiheYoung/depth_anything_vits14/resolve/1bee667edbfec7f9b345abaffec8c9c2bd5293c2/config.json"},
+{"file":"LiheYoung--depth_anything_vits14/pytorch_model.bin","url":"https://huggingface.co/LiheYoung/depth_anything_vits14/resolve/1bee667edbfec7f9b345abaffec8c9c2bd5293c2/pytorch_model.bin"},
+{"file":"LiheYoung--depth_anything_vitb14/config.json","url":"https://huggingface.co/LiheYoung/depth_anything_vitb14/resolve/a7dff65359777209cb99e1361df8a76144f87e49/config.json"},
+{"file":"LiheYoung--depth_anything_vitb14/pytorch_model.bin","url":"https://huggingface.co/LiheYoung/depth_anything_vitb14/resolve/a7dff65359777209cb99e1361df8a76144f87e49/pytorch_model.bin"},
+{"file":"LiheYoung--depth_anything_vitl14/config.json","url":"https://huggingface.co/LiheYoung/depth_anything_vitl14/resolve/973948530e4e4f4afd6d1913f670d9f96071dcaa/config.json"},
+{"file":"LiheYoung--depth_anything_vitl14/pytorch_model.bin","url":"https://huggingface.co/LiheYoung/depth_anything_vitl14/resolve/973948530e4e4f4afd6d1913f670d9f96071dcaa/pytorch_model.bin"},
+{"file":"depth_anything_vitl14.pth","url":"https://huggingface.co/spaces/LiheYoung/Depth-Anything/resolve/7f1457e21e74e7aa001c88fc15da5c74598aa3fa/checkpoints/depth_anything_vitl14.pth"},
+{"file":"depth_anything_metric_depth_indoor.pt","url":"https://huggingface.co/spaces/LiheYoung/Depth-Anything/resolve/7f1457e21e74e7aa001c88fc15da5c74598aa3fa/checkpoints_metric_depth/depth_anything_metric_depth_indoor.pt"},
+{"file":"depth_anything_metric_depth_outdoor.pt","url":"https://huggingface.co/spaces/LiheYoung/Depth-Anything/resolve/7f1457e21e74e7aa001c88fc15da5c74598aa3fa/checkpoints_metric_depth/depth_anything_metric_depth_outdoor.pt"}
+]

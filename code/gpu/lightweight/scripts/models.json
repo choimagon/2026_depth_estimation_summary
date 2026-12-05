@@ -1,0 +1,236 @@
+{
+  "FD-Depth-NYU": {
+    "family": "FD-Depth",
+    "repo": "FD-Depth",
+    "adapter": "fd_depth",
+    "kind": "metric",
+    "source": "https://github.com/starsleep/FD-Depth",
+    "checkpoint": [
+      "models/FD-Depth/workspace/checkpoint/NYU/FDDepth.pth"
+    ],
+    "args": [
+      "NYU"
+    ],
+    "gate": null,
+    "notes": "저자 NYU 헤드. 입력 256×320. 평가 목록의 RGB 전체를 저자 입력 크기에 맞췄다. 공개 인코더 초기화가 NYU 크기에 누락된 커널 설정을 다른 공식 입력과 동일하게 적용했고, 체크포인트 텐서 일치를 엄격히 확인한다.",
+    "camera": "RGB",
+    "revision": 1
+  },
+  "FD-Depth-KITTI": {
+    "family": "FD-Depth",
+    "repo": "FD-Depth",
+    "adapter": "fd_depth",
+    "kind": "metric",
+    "source": "https://github.com/starsleep/FD-Depth",
+    "checkpoint": [
+      "models/FD-Depth/workspace/checkpoint/KITTI/FDDepth.pth"
+    ],
+    "args": [
+      "KITTI"
+    ],
+    "gate": null,
+    "notes": "저자 KITTI 헤드. 입력 192×640. DDAD 전이에 논문이 사용한 체크포인트다.",
+    "camera": "RGB",
+    "revision": 1
+  },
+  "Depth-Pro-2-S": {
+    "family": "Depth Pro 2-S",
+    "repo": "DepthPro2",
+    "adapter": "depth_pro_2",
+    "kind": "metric",
+    "source": "https://github.com/apple-aiml-research/ml-depth-pro-2",
+    "checkpoint": [
+      "checkpoints/depthpro2-s-bgcc6f8bg3.pt",
+      "checkpoints/depthpro2-fov-ew55zg4kq7.pt"
+    ],
+    "args": [],
+    "gate": null,
+    "notes": "GT 해상도 RGB, 32의 배수 복제 패딩, FP32, 프레임 독립 추론. GT 유효 위치에서 무한값을 반환한 프레임은 공통 규칙에 따라 실패로 집계한다.",
+    "camera": "RGB + 자체 초점거리 추정",
+    "revision": 1
+  },
+  "ZipDepth": {
+    "family": "ZipDepth",
+    "repo": "ZipDepth",
+    "adapter": "zip_depth",
+    "kind": "invdepth",
+    "source": "https://github.com/fabiotosi92/ZipDepth",
+    "checkpoint": [
+      "models/ZipDepth/checkpoints/zipdepth_base.pth"
+    ],
+    "args": [],
+    "gate": null,
+    "notes": "공식 GPU용 unfold 가중치. 짧은 변 384, 종횡비 유지 후 32의 배수로 조정.",
+    "camera": "RGB"
+  },
+  "FlexDepth-Nano": {
+    "family": "FlexDepth",
+    "repo": "FlexDepth",
+    "adapter": "flex_depth",
+    "kind": "invdepth",
+    "source": "https://github.com/startnew/flexdepth",
+    "checkpoint": [
+      "checkpoints/flexdepth/kitti/flex_n/encoder.pth",
+      "checkpoints/flexdepth/kitti/flex_n/depth.pth"
+    ],
+    "args": [
+      "n"
+    ],
+    "gate": "provenance/flex.ready",
+    "notes": "저자 KITTI 자기지도 체크포인트. 학습 입력 크기로 RGB 전체를 리사이즈한다.",
+    "camera": "RGB"
+  },
+  "FlexDepth-Small": {
+    "family": "FlexDepth",
+    "repo": "FlexDepth",
+    "adapter": "flex_depth",
+    "kind": "invdepth",
+    "source": "https://github.com/startnew/flexdepth",
+    "checkpoint": [
+      "checkpoints/flexdepth/kitti/flex_s/encoder.pth",
+      "checkpoints/flexdepth/kitti/flex_s/depth.pth"
+    ],
+    "args": [
+      "s"
+    ],
+    "gate": "provenance/flex.ready",
+    "notes": "저자 KITTI 자기지도 체크포인트. 학습 입력 크기로 RGB 전체를 리사이즈한다.",
+    "camera": "RGB"
+  },
+  "DepthART-S-relative": {
+    "family": "DepthART-S",
+    "repo": "DepthART",
+    "adapter": "depth_art",
+    "kind": "invdepth",
+    "source": "https://github.com/xuefeng-cvr/DepthART",
+    "checkpoint": [
+      "checkpoints/depthart/relative/depthart_relative_s_448.pth"
+    ],
+    "args": [
+      "relative"
+    ],
+    "gate": "provenance/depthart.ready",
+    "notes": "448×448 공식 TinyViM 상대 모델, 저자 CUDA Selective Scan.",
+    "camera": "RGB"
+  },
+  "DepthART-S-indoor": {
+    "family": "DepthART-S",
+    "repo": "DepthART",
+    "adapter": "depth_art",
+    "kind": "metric",
+    "source": "https://github.com/xuefeng-cvr/DepthART",
+    "checkpoint": [
+      "checkpoints/depthart/metric/depthart_metric_indoor_s_448.pth"
+    ],
+    "args": [
+      "indoor"
+    ],
+    "gate": "provenance/depthart.ready",
+    "notes": "S448 가중치. 저자 단일 이미지 기본 목표 H×W 480×640, 종횡비 유지 및 K 재계산.",
+    "camera": "RGB + 배포 카메라 내부표정"
+  },
+  "DepthART-S-outdoor": {
+    "family": "DepthART-S",
+    "repo": "DepthART",
+    "adapter": "depth_art",
+    "kind": "metric",
+    "source": "https://github.com/xuefeng-cvr/DepthART",
+    "checkpoint": [
+      "checkpoints/depthart/metric/depthart_metric_outdoor_s_448.pth"
+    ],
+    "args": [
+      "outdoor"
+    ],
+    "gate": "provenance/depthart.ready",
+    "notes": "S448 가중치. 저자 단일 이미지 기본 목표 H×W 448×448, 종횡비 유지 및 K 재계산.",
+    "camera": "RGB + 배포 카메라 내부표정"
+  },
+  "DepthART-S-mobilenet": {
+    "family": "DepthART-S",
+    "repo": "DepthART",
+    "adapter": "depth_art",
+    "kind": "invdepth",
+    "source": "https://github.com/xuefeng-cvr/DepthART",
+    "checkpoint": [
+      "checkpoints/depthart/relative/depthart_relative_mnv4s_448.pth"
+    ],
+    "args": [
+      "mobilenet"
+    ],
+    "gate": "provenance/depthart.ready",
+    "notes": "448×448 공식 MobileNetV4-S 상대 변형.",
+    "camera": "RGB"
+  },
+  "Distill-Any-Depth-Small": {
+    "family": "Distill Any Depth Small",
+    "repo": "DistillAnyDepth",
+    "adapter": "distill_depth",
+    "kind": "invdepth",
+    "source": "https://github.com/Westlake-AGI-Lab/Distill-Any-Depth",
+    "checkpoint": [
+      "checkpoints/distill/small/model.safetensors"
+    ],
+    "args": [],
+    "gate": "provenance/distill.ready",
+    "notes": "저자 모델의 짧은 변 518 전처리. 공식 forward 반환값 중 disparity를 사용한다.",
+    "camera": "RGB"
+  },
+  "Delta": {
+    "family": "Delta",
+    "repo": "Delta",
+    "adapter": "delta_depth",
+    "kind": "invdepth",
+    "source": "https://github.com/GitGud-f/Delta",
+    "checkpoint": [
+      "models/Delta/model/checkpoints/Delta.pth"
+    ],
+    "args": [],
+    "gate": "provenance/delta.ready",
+    "notes": "저자 PyTorch MobileViT-XS 전체 가중치. 원 평가 시야를 보존하도록 전체 RGB를 384×384에 맞춘 뒤 저자 정규화를 적용한다.",
+    "camera": "RGB"
+  },
+  "MG-Mono": {
+    "family": "MG-Mono",
+    "repo": "MGMono",
+    "adapter": "mg_mono",
+    "kind": "invdepth",
+    "source": "https://github.com/PENGFly2022/MGMono",
+    "checkpoint": [],
+    "args": [],
+    "gate": "provenance/mgmono.ready",
+    "notes": "",
+    "camera": "RGB",
+    "excluded": "missing-weights",
+    "reason": "저자 Baidu 공유에서 링크 없음 화면과 오류 117을 반환했다. 공식 저장소에도 다운로드 가능한 릴리스가 없다.",
+    "proof": "provenance/mg-check.txt"
+  },
+  "UniK3D-S": {
+    "family": "UniK3D",
+    "repo": "UniK3D",
+    "adapter": "unik3d",
+    "kind": "metric",
+    "source": "https://github.com/lpiccinelli-eth/UniK3D",
+    "checkpoint": [
+      "checkpoints/unik3d/config.json",
+      "checkpoints/unik3d/model.safetensors"
+    ],
+    "args": [],
+    "gate": "provenance/unik3d.ready",
+    "notes": "저자 해상도 레벨 9, 카메라 자체 추정, 기본 CUDA FP16 자동 혼합 정밀도. 3D 점의 카메라 z 성분을 미터로 사용한다.",
+    "camera": "RGB + 자체 카메라 추정"
+  },
+  "LPCVC-Sailor-Moon": {
+    "family": "LPCVC Sailor Moon",
+    "repo": "SailorMoon",
+    "adapter": "sailor_moon",
+    "kind": "reldepth",
+    "source": "https://github.com/chen7545/LPCVC2025_SailorMoon_Track3",
+    "checkpoint": [
+      "models/SailorMoon/DepthAnythingV2/checkpoints/depth_anything_v2_SailorMoon_vits.pth"
+    ],
+    "args": [],
+    "gate": "provenance/sailor.ready",
+    "notes": "대회 팀 체크포인트와 공식 480×640 RGB 바이트값 입력, 내부 322×434. 대회 상대 과제로 공개된 깊이 방향 출력이다.",
+    "camera": "RGB"
+  }
+}

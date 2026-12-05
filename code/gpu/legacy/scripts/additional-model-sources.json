@@ -1,0 +1,70 @@
+[
+  {
+    "file": "convtiny_hourglass_v1.pth",
+    "url": "https://huggingface.co/JUGGHM/Metric3D/resolve/main/convtiny_hourglass_v1.pth"
+  },
+  {
+    "file": "metric_depth_vit_small_800k.pth",
+    "url": "https://huggingface.co/JUGGHM/Metric3D/resolve/main/metric_depth_vit_small_800k.pth"
+  },
+  {
+    "file": "convlarge_hourglass_0.3_150_step750k_v1.1.pth",
+    "url": "https://huggingface.co/JUGGHM/Metric3D/resolve/main/convlarge_hourglass_0.3_150_step750k_v1.1.pth"
+  },
+  {
+    "file": "metric_depth_vit_large_800k.pth",
+    "url": "https://huggingface.co/JUGGHM/Metric3D/resolve/main/metric_depth_vit_large_800k.pth"
+  },
+  {
+    "file": "metric_depth_vit_giant2_800k.pth",
+    "url": "https://huggingface.co/JUGGHM/Metric3D/resolve/main/metric_depth_vit_giant2_800k.pth"
+  },
+  {
+    "file": "omnidata_dpt_depth_v2.ckpt",
+    "url": "https://zenodo.org/records/10447888/files/omnidata_dpt_depth_v2.ckpt?download=1"
+  },
+  {
+    "file": "omnidata_dpt_depth_v1.ckpt",
+    "url": "https://zenodo.org/records/10447888/files/omnidata_dpt_depth_v1.ckpt?download=1"
+  },
+  {
+    "file": "video_depth_anything_vits.pth",
+    "url": "https://huggingface.co/depth-anything/Video-Depth-Anything-Small/resolve/main/video_depth_anything_vits.pth"
+  },
+  {
+    "file": "video_depth_anything_vitb.pth",
+    "url": "https://huggingface.co/depth-anything/Video-Depth-Anything-Base/resolve/main/video_depth_anything_vitb.pth"
+  },
+  {
+    "file": "video_depth_anything_vitl.pth",
+    "url": "https://huggingface.co/depth-anything/Video-Depth-Anything-Large/resolve/main/video_depth_anything_vitl.pth"
+  },
+  {
+    "file": "metric_video_depth_anything_vits.pth",
+    "url": "https://huggingface.co/depth-anything/Metric-Video-Depth-Anything-Small/resolve/main/metric_video_depth_anything_vits.pth"
+  },
+  {
+    "file": "metric_video_depth_anything_vitb.pth",
+    "url": "https://huggingface.co/depth-anything/Metric-Video-Depth-Anything-Base/resolve/main/metric_video_depth_anything_vitb.pth"
+  },
+  {
+    "file": "metric_video_depth_anything_vitl.pth",
+    "url": "https://huggingface.co/depth-anything/Metric-Video-Depth-Anything-Large/resolve/main/metric_video_depth_anything_vitl.pth"
+  },
+  {
+    "file": "vggt-1b.pt",
+    "url": "https://huggingface.co/facebook/VGGT-1B/resolve/main/model.pt"
+  },
+  {
+    "file": "Laina-NYU-TF.zip",
+    "url": "https://campar.in.tum.de/files/rupprecht/depthpred/NYU_FCRN-checkpoint.zip"
+  },
+  {
+    "file": "Laina-Make3D.zip",
+    "url": "https://campar.in.tum.de/files/rupprecht/depthpred/Make3D_ResNet-UpProj.zip"
+  },
+  {
+    "file": "DeepFactors-ScanNet.tar.gz",
+    "url": "https://drive.usercontent.google.com/download?id=1CQetOB7yVUl8MZ2_hNBnJh3G4bPGGdr6&export=download&confirm=t"
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "file": "Intel--zoedepth-nyu/config.json",
+    "url": "https://huggingface.co/Intel/zoedepth-nyu/resolve/52ae69caf7896c927909b3ceab4249c235e16dc1/config.json"
+  },
+  {
+    "file": "Intel--zoedepth-nyu/model.safetensors",
+    "url": "https://huggingface.co/Intel/zoedepth-nyu/resolve/52ae69caf7896c927909b3ceab4249c235e16dc1/model.safetensors",
+    "sha256": "b616e347efc30e64822be28d2464c2fcd0b665b5fdbc9a135d53d168c31c77ab"
+  },
+  {
+    "file": "Intel--zoedepth-nyu/preprocessor_config.json",
+    "url": "https://huggingface.co/Intel/zoedepth-nyu/resolve/52ae69caf7896c927909b3ceab4249c235e16dc1/preprocessor_config.json"
+  },
+  {
+    "file": "Intel--zoedepth-kitti/config.json",
+    "url": "https://huggingface.co/Intel/zoedepth-kitti/resolve/0347db85b019f309d5544c70ad2ac998ad570899/config.json"
+  },
+  {
+    "file": "Intel--zoedepth-kitti/model.safetensors",
+    "url": "https://huggingface.co/Intel/zoedepth-kitti/resolve/0347db85b019f309d5544c70ad2ac998ad570899/model.safetensors",
+    "sha256": "8427d1e398736f909cc7432276981417b2e7ec698b4d70786022142def78fe38"
+  },
+  {
+    "file": "Intel--zoedepth-kitti/preprocessor_config.json",
+    "url": "https://huggingface.co/Intel/zoedepth-kitti/resolve/0347db85b019f309d5544c70ad2ac998ad570899/preprocessor_config.json"
+  }
+]

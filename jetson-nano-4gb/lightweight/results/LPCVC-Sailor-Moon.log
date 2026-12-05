@@ -1,0 +1,22 @@
+2026-12-05T20:05:55 NVIDIA Tegra X1 LPCVC-Sailor-Moon
+xFormers not available
+xFormers not available
+~/mcslam-jetson-depth/lib/torch/nn/functional.py:3635: UserWarning: Default upsampling behavior when mode=bicubic is changed to align_corners=False since 0.4.0. Please specify align_corners=True if the old behavior is desired. See the documentation of nn.Upsample for details.
+  "See the documentation of nn.Upsample for details.".format(mode)
+~/mcslam-jetson-depth/lib/torch/nn/functional.py:3680: UserWarning: The default behavior for interpolate/upsample with float scale_factor changed in 1.6.0 to align with other frameworks/libraries, and now uses scale_factor directly, instead of relying on the computed output size. If you wish to restore the old behavior, please set recompute_scale_factor=True. See the documentation of nn.Upsample for details. 
+  "The default behavior for interpolate/upsample with float scale_factor changed "
+NYUv2 1151.7
+iBims-1 474.7
+HAMMER 483.4
+KITTI 479.0
+DDAD 484.2
+DIODE 483.0
+ETH3D 486.4
+TUM-fr3-walking_xyz 474.5
+320x240 480.4
+640x360 481.5
+640x480 476.6
+960x540 482.3
+1280x720 483.3
+1920x1080 486.1
+3840x2160 487.4

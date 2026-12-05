@@ -1,0 +1,201 @@
+[
+  {
+    "file": "Ruicheng--moge-vitl/model.pt",
+    "url": "https://huggingface.co/Ruicheng/moge-vitl/resolve/ad326bfb61facd6c52b5a825bc1e34d7c97d9672/model.pt",
+    "sha256": "da96b09a0485a3c45a5aa455e67743c8b4efc4dd8437c1f2aa93c2b4303d957f"
+  },
+  {
+    "file": "Ruicheng--moge-2-vits-normal/model.pt",
+    "url": "https://huggingface.co/Ruicheng/moge-2-vits-normal/resolve/26b477f41595707c5db6770294c0d1721e8ed4ed/model.pt",
+    "sha256": "79a16621928c2bf0ed04659218c55c01075e950507f40bb3332fb4c873d3e1dc"
+  },
+  {
+    "file": "Ruicheng--moge-2-vitb-normal/model.pt",
+    "url": "https://huggingface.co/Ruicheng/moge-2-vitb-normal/resolve/ca5f0e07ff01d3e5a364c1d954ed12ee1814b368/model.pt",
+    "sha256": "16b8110e86d5dc5a849db120ca96ef3a223fd30b0c9146d1d81db504073da5f6"
+  },
+  {
+    "file": "Ruicheng--moge-2-vitl-normal/model.pt",
+    "url": "https://huggingface.co/Ruicheng/moge-2-vitl-normal/resolve/cb0e8bbd6b1e243589717c78e750b1ba4c093acf/model.pt",
+    "sha256": "280741fd09bc3f403ccff9967784c2a391b52d2c0742ae3efdb21d9f90cc1a01"
+  },
+  {
+    "file": "Ruicheng--moge-2-vitl/model.pt",
+    "url": "https://huggingface.co/Ruicheng/moge-2-vitl/resolve/39c4d5e957afe587e04eec59dc2bcc3be5ecd968/model.pt",
+    "sha256": "3eefd4abb2102f38f12b2d1992e5ff15e4923e5431c67dd494afe157e0111cd5"
+  },
+  {
+    "file": "lpiccinelli--unidepth-v1-cnvnxtl/config.json",
+    "url": "https://huggingface.co/lpiccinelli/unidepth-v1-cnvnxtl/resolve/50ff1ce3c6e930e7010dda49667b7e58013976d0/config.json"
+  },
+  {
+    "file": "lpiccinelli--unidepth-v1-cnvnxtl/model.safetensors",
+    "url": "https://huggingface.co/lpiccinelli/unidepth-v1-cnvnxtl/resolve/50ff1ce3c6e930e7010dda49667b7e58013976d0/model.safetensors",
+    "sha256": "9267ad4fc5b9739134a43e0084c7e2eecc08be195c4e21f9434e601e01f58f56"
+  },
+  {
+    "file": "lpiccinelli--unidepth-v1-vitl14/config.json",
+    "url": "https://huggingface.co/lpiccinelli/unidepth-v1-vitl14/resolve/1937d33086564a8cbb71adb7aaa546400083f8ea/config.json"
+  },
+  {
+    "file": "lpiccinelli--unidepth-v1-vitl14/model.safetensors",
+    "url": "https://huggingface.co/lpiccinelli/unidepth-v1-vitl14/resolve/1937d33086564a8cbb71adb7aaa546400083f8ea/model.safetensors",
+    "sha256": "7661713e1e48d99353eb9119705d5d58dbfc2706064c5033f52bdcbc656df6a2"
+  },
+  {
+    "file": "lpiccinelli--unidepth-v2-vits14/config.json",
+    "url": "https://huggingface.co/lpiccinelli/unidepth-v2-vits14/resolve/038c238f06c87b6c2f5b3749fd51fbf442b1f218/config.json"
+  },
+  {
+    "file": "lpiccinelli--unidepth-v2-vits14/model.safetensors",
+    "url": "https://huggingface.co/lpiccinelli/unidepth-v2-vits14/resolve/038c238f06c87b6c2f5b3749fd51fbf442b1f218/model.safetensors",
+    "sha256": "93705cb3295dd7476b44911b8a55f5215bf74e8d5eccd27cecdb1b338270a648"
+  },
+  {
+    "file": "lpiccinelli--unidepth-v2-vitb14/config.json",
+    "url": "https://huggingface.co/lpiccinelli/unidepth-v2-vitb14/resolve/6830c15e415da7f94babbe0e83b46e1a04bc28ea/config.json"
+  },
+  {
+    "file": "lpiccinelli--unidepth-v2-vitb14/model.safetensors",
+    "url": "https://huggingface.co/lpiccinelli/unidepth-v2-vitb14/resolve/6830c15e415da7f94babbe0e83b46e1a04bc28ea/model.safetensors",
+    "sha256": "871289bd6464fc1a8088fcd2a9bbe39f7746aa40cfa562c608f8e928bf053597"
+  },
+  {
+    "file": "lpiccinelli--unidepth-v2-vitl14/config.json",
+    "url": "https://huggingface.co/lpiccinelli/unidepth-v2-vitl14/resolve/52b349b514bd8b47642f67ac78cb7b5dc5c51dd9/config.json"
+  },
+  {
+    "file": "lpiccinelli--unidepth-v2-vitl14/model.safetensors",
+    "url": "https://huggingface.co/lpiccinelli/unidepth-v2-vitl14/resolve/52b349b514bd8b47642f67ac78cb7b5dc5c51dd9/model.safetensors",
+    "sha256": "ba73d3de735302ccc64a50f1e557122050c4b1893e6060b28dba05d6af3e67c6"
+  },
+  {
+    "file": "depth-anything--DA3-SMALL/config.json",
+    "url": "https://huggingface.co/depth-anything/DA3-SMALL/resolve/e08cab65ca0ec38e7826075418411ab90cab4da3/config.json"
+  },
+  {
+    "file": "depth-anything--DA3-SMALL/model.safetensors",
+    "url": "https://huggingface.co/depth-anything/DA3-SMALL/resolve/e08cab65ca0ec38e7826075418411ab90cab4da3/model.safetensors",
+    "sha256": "364492e38a3a06d221ac75da7f6621ada3f2361cd24fde11ba79091e9f40efcf"
+  },
+  {
+    "file": "depth-anything--DA3METRIC-LARGE/config.json",
+    "url": "https://huggingface.co/depth-anything/DA3METRIC-LARGE/resolve/4010e39f3634a45bc60553321fb49fb760bd594e/config.json"
+  },
+  {
+    "file": "depth-anything--DA3METRIC-LARGE/model.safetensors",
+    "url": "https://huggingface.co/depth-anything/DA3METRIC-LARGE/resolve/4010e39f3634a45bc60553321fb49fb760bd594e/model.safetensors",
+    "sha256": "bbea5b0b3ee389849cffa7ddae89de064a90abd2b055fc5aa99aac68db324776"
+  },
+  {
+    "file": "depth-anything--DA3-BASE/config.json",
+    "url": "https://huggingface.co/depth-anything/DA3-BASE/resolve/f4a6c9b3c95e41c82048423d3493a81ec3fa810e/config.json"
+  },
+  {
+    "file": "depth-anything--DA3-BASE/model.safetensors",
+    "url": "https://huggingface.co/depth-anything/DA3-BASE/resolve/f4a6c9b3c95e41c82048423d3493a81ec3fa810e/model.safetensors",
+    "sha256": "e01067dc1659613083d9145a9a2547ccdbe6ccbbf83c4fe7b3e8a4e2bdae78b5"
+  },
+  {
+    "file": "depth-anything--DA3MONO-LARGE/config.json",
+    "url": "https://huggingface.co/depth-anything/DA3MONO-LARGE/resolve/f465978e618db8cc79c83b8bbf24964857db1875/config.json"
+  },
+  {
+    "file": "depth-anything--DA3MONO-LARGE/model.safetensors",
+    "url": "https://huggingface.co/depth-anything/DA3MONO-LARGE/resolve/f465978e618db8cc79c83b8bbf24964857db1875/model.safetensors",
+    "sha256": "7a799a7f95eb8d4c404c2ca8be3dc3276b350a417ddc4420db72ba850cc0e960"
+  },
+  {
+    "file": "depth-anything--DA3-LARGE-1.1/config.json",
+    "url": "https://huggingface.co/depth-anything/DA3-LARGE-1.1/resolve/0e109ae307c5982f319a67cf6f9f99ccdc0ec97c/config.json"
+  },
+  {
+    "file": "depth-anything--DA3-LARGE-1.1/model.safetensors",
+    "url": "https://huggingface.co/depth-anything/DA3-LARGE-1.1/resolve/0e109ae307c5982f319a67cf6f9f99ccdc0ec97c/model.safetensors",
+    "sha256": "739905c423cf0d6ccaf9e61a8401d82ba1ac32d7f4d3ee6dca8f92b377633f64"
+  },
+  {
+    "file": "depth-anything--DA3-LARGE/config.json",
+    "url": "https://huggingface.co/depth-anything/DA3-LARGE/resolve/c54c26b16ec04d218e8d584ecf4bce082a9fcc20/config.json"
+  },
+  {
+    "file": "depth-anything--DA3-LARGE/model.safetensors",
+    "url": "https://huggingface.co/depth-anything/DA3-LARGE/resolve/c54c26b16ec04d218e8d584ecf4bce082a9fcc20/model.safetensors",
+    "sha256": "eaf2ae06df55889ad23eb245c82e2dd2a30c0cbf7e3d873a118fa5ed27a3e421"
+  },
+  {
+    "file": "depth-anything--DA3-GIANT-1.1/config.json",
+    "url": "https://huggingface.co/depth-anything/DA3-GIANT-1.1/resolve/72ee9f89ce4e50d704e9d55ee9c646ec8dc25a19/config.json"
+  },
+  {
+    "file": "depth-anything--DA3-GIANT-1.1/model.safetensors",
+    "url": "https://huggingface.co/depth-anything/DA3-GIANT-1.1/resolve/72ee9f89ce4e50d704e9d55ee9c646ec8dc25a19/model.safetensors",
+    "sha256": "1e47a08338ca73a6d6a21d37fd060b26b993b672bc6ddf6295fe474df2592001"
+  },
+  {
+    "file": "depth-anything--DA3-GIANT/config.json",
+    "url": "https://huggingface.co/depth-anything/DA3-GIANT/resolve/7cd62ae9315b9dff094d2d300e4ad012640607dd/config.json"
+  },
+  {
+    "file": "depth-anything--DA3-GIANT/model.safetensors",
+    "url": "https://huggingface.co/depth-anything/DA3-GIANT/resolve/7cd62ae9315b9dff094d2d300e4ad012640607dd/model.safetensors",
+    "sha256": "1e47a08338ca73a6d6a21d37fd060b26b993b672bc6ddf6295fe474df2592001"
+  },
+  {
+    "file": "depth-anything--DA3NESTED-GIANT-LARGE-1.1/config.json",
+    "url": "https://huggingface.co/depth-anything/DA3NESTED-GIANT-LARGE-1.1/resolve/b2359bdf726fb44ef62acca04d629dcf158053e7/config.json"
+  },
+  {
+    "file": "depth-anything--DA3NESTED-GIANT-LARGE-1.1/model.safetensors",
+    "url": "https://huggingface.co/depth-anything/DA3NESTED-GIANT-LARGE-1.1/resolve/b2359bdf726fb44ef62acca04d629dcf158053e7/model.safetensors",
+    "sha256": "8ebe871a022ed58d2fc8fdfb2ebdb31d57b60fe39611c849095851a7b7c6020c"
+  },
+  {
+    "file": "depth-anything--DA3NESTED-GIANT-LARGE/config.json",
+    "url": "https://huggingface.co/depth-anything/DA3NESTED-GIANT-LARGE/resolve/8615eefb62f2db4f8d6ebaa59160086981672829/config.json"
+  },
+  {
+    "file": "depth-anything--DA3NESTED-GIANT-LARGE/model.safetensors",
+    "url": "https://huggingface.co/depth-anything/DA3NESTED-GIANT-LARGE/resolve/8615eefb62f2db4f8d6ebaa59160086981672829/model.safetensors",
+    "sha256": "8899faf998dedbc230261ab736fa57015280727399429122d44d4f9e7aac2ddd"
+  },
+  {
+    "file": "Intel--zoedepth-nyu/config.json",
+    "url": "https://huggingface.co/Intel/zoedepth-nyu/resolve/52ae69caf7896c927909b3ceab4249c235e16dc1/config.json"
+  },
+  {
+    "file": "Intel--zoedepth-nyu/model.safetensors",
+    "url": "https://huggingface.co/Intel/zoedepth-nyu/resolve/52ae69caf7896c927909b3ceab4249c235e16dc1/model.safetensors",
+    "sha256": "b616e347efc30e64822be28d2464c2fcd0b665b5fdbc9a135d53d168c31c77ab"
+  },
+  {
+    "file": "Intel--zoedepth-nyu/preprocessor_config.json",
+    "url": "https://huggingface.co/Intel/zoedepth-nyu/resolve/52ae69caf7896c927909b3ceab4249c235e16dc1/preprocessor_config.json"
+  },
+  {
+    "file": "Intel--zoedepth-kitti/config.json",
+    "url": "https://huggingface.co/Intel/zoedepth-kitti/resolve/0347db85b019f309d5544c70ad2ac998ad570899/config.json"
+  },
+  {
+    "file": "Intel--zoedepth-kitti/model.safetensors",
+    "url": "https://huggingface.co/Intel/zoedepth-kitti/resolve/0347db85b019f309d5544c70ad2ac998ad570899/model.safetensors",
+    "sha256": "8427d1e398736f909cc7432276981417b2e7ec698b4d70786022142def78fe38"
+  },
+  {
+    "file": "Intel--zoedepth-kitti/preprocessor_config.json",
+    "url": "https://huggingface.co/Intel/zoedepth-kitti/resolve/0347db85b019f309d5544c70ad2ac998ad570899/preprocessor_config.json"
+  },
+  {
+    "file": "Intel--zoedepth-nyu-kitti/config.json",
+    "url": "https://huggingface.co/Intel/zoedepth-nyu-kitti/resolve/f364d4c7936e91f465abba182208dd68142bf0ca/config.json"
+  },
+  {
+    "file": "Intel--zoedepth-nyu-kitti/model.safetensors",
+    "url": "https://huggingface.co/Intel/zoedepth-nyu-kitti/resolve/f364d4c7936e91f465abba182208dd68142bf0ca/model.safetensors",
+    "sha256": "c5494fa0938f18d71e215e245472470c3aefebd7b434abd89750e5ae4008e2dc"
+  },
+  {
+    "file": "Intel--zoedepth-nyu-kitti/preprocessor_config.json",
+    "url": "https://huggingface.co/Intel/zoedepth-nyu-kitti/resolve/f364d4c7936e91f465abba182208dd68142bf0ca/preprocessor_config.json"
+  }
+]
